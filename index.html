@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>asukey 0.2.0 — gestionnaire de mots de passe pour Windows 11</title>
+<title>asukey 0.2.1 — gestionnaire de mots de passe pour Windows 11</title>
 <style>
   :root { color-scheme: light dark; --accent: #1a6bd8; }
   body { font: 16px/1.55 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; }
@@ -14,9 +14,9 @@
 </style>
 </head>
 <body>
-<h1>asukey 0.2.0</h1>
+<h1>asukey 0.2.1</h1>
 <p class="sub">Gestionnaire de mots de passe local pour Windows 11, chiffré de bout en bout, sans compte en ligne.</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9PNJ014KZP63">Installer depuis le Microsoft Store</a><a class="btn" href="https://github.com/sierrda-dev/asukey/releases/download/v0.2.0/asukey-0.2.0-kit.zip">Télécharger le kit d'installation</a>
+<a class="btn" href="https://apps.microsoft.com/detail/9PNJ014KZP63">Installer depuis le Microsoft Store</a><a class="btn" href="https://github.com/sierrda-dev/asukey/releases/download/v0.2.1/asukey-0.2.1-kit.zip">Télécharger le kit d'installation</a>
 
 
 <section>
@@ -33,31 +33,22 @@
 <section>
 <h2>Nouveautés</h2>
 <ul>
-<li>Couleur et ic&#244;ne des coffres : clic droit sur un coffre › Couleur et ic&#244;ne… (8 couleurs, 12 ic&#244;nes, avec aper&#231;u). La couleur se retrouve partout : tuile et s…</li>
-<li>Recherche rapide (ex-Acc&#232;s rapide) : le raccourci global (Ctrl+Maj+Espace), depuis n&#39;importe quelle application, sans ouvrir asukey. Dans asukey, une seule r…</li>
-<li>Fiche plus confortable : un clic sur un champ le copie, avec &#171; ✓ Copi&#233; &#187; &#224; la place de son intitul&#233; ; les sites web rejoignent la carte de l&#39;identifiant et d…</li>
-<li>R&#233;glages : rubriques regroup&#233;es sous &#171; Protection &#187;, &#171; Donn&#233;es &#187; et &#171; Application &#187;, une ic&#244;ne par carte de r&#233;glage.</li>
-<li>Zone de droite quand rien n&#39;est s&#233;lectionn&#233; : deux raccourcis cliquables (Ctrl+N, Ctrl+F) et les &#233;l&#233;ments ouverts r&#233;cemment. Aide devient un bouton rond disc…</li>
-<li>Sentinelle : pastille de gravit&#233; sur chaque carte (Urgent, &#192; faire, Conseil, Rangement) et ic&#244;ne dans sa couleur ; la derni&#232;re carte d&#39;une ligne incompl&#232;te p…</li>
-<li>Page Partage : ta photo partout o&#249; tu apparais (activit&#233;, membres), boutons Inviter, Ouvrir et G&#233;rer c&#244;te &#224; c&#244;te, activit&#233; limit&#233;e aux 5 derni&#232;res modificati…</li>
-<li>Confidentialit&#233; (R&#233;glages › Protection) : tout ce qui peut passer par Internet au m&#234;me endroit (logos des sites, v&#233;rification des fuites, mises &#224; jour, synch…</li>
-<li>&#171; Se connecte avec &#187; pour les identifiants : Google, Apple, Microsoft, Facebook, GitHub… (ou saisie libre), pour se souvenir par o&#249; l&#39;on s&#39;est inscrit. Affic…</li>
-<li>Extension : &#171; Continuer avec Google &#187; : quand tu te connectes &#224; un site avec Google, Apple, Microsoft, Facebook ou GitHub, l&#39;extension propose au retour sur…</li>
-<li>Initiales des &#233;l&#233;ments sans logo : deux lettres sur un fond pastel propre &#224; chaque site, plus lisibles qu&#39;une seule lettre sur une couleur vive.</li>
-<li>Survol d&#39;un champ (identifiant, mot de passe, site…) : la ligne se teinte, &#171; Copier &#187; appara&#238;t &#224; droite (un clic n&#39;importe o&#249; sur la ligne copie) et un chevr…</li>
-<li>Passkeys dans la fiche : une ligne &#171; passkey &#183; cr&#233;&#233;e hier &#187; dans la carte de l&#39;identifiant, &#224; c&#244;t&#233; du nom d&#39;utilisateur, au lieu d&#39;une section &#224; part.</li>
-<li>Filtre de cat&#233;gories : seulement les cat&#233;gories pr&#233;sentes, avec leur nombre align&#233; &#224; droite et une coche sur celle choisie, &#224; jour &#224; chaque ouverture.</li>
-<li>&#201;diteur : le coffre de destination, &#224; c&#244;t&#233; d&#39;&#171; Enregistrer &#187;, prend la couleur et l&#39;ic&#244;ne du coffre.</li>
-<li>pCloud : pas de connexion directe (pCloud a refus&#233; l&#39;acc&#232;s &#224; son API) ; code correspondant retir&#233;. pCloud reste utilisable par son application pCloud Drive.</li>
-<li>Publication s&#233;curis&#233;e (apr&#232;s l&#39;incident 1Password de novembre 2026) : aucun identifiant cloud dans le code public (CloudApps.Local.cs, fichier local de l&#39;&#233;di…</li>
-<li>All&#232;gement : retrait des fonctions d&#233;veloppeur masqu&#233;es depuis la 0.1.5.1 (ligne de commande, &#171; Copier la r&#233;f&#233;rence &#187;, serveur MCP, extension VS Code, analys…</li>
-<li>Mode pr&#233;sentation (menu du compte, Ctrl+Maj+P, ou la recherche rapide) : pour une r&#233;union, un tutoriel ou une capture. asukey redevient visible dans les part…</li>
+<li>Extension dans les boutiques : &#171; Installer l&#39;extension &#187; ouvre d&#233;sormais la boutique du navigateur : Chrome Web Store (Chrome, Brave), Edge Add-ons ou Firefo…</li>
+<li>Textes plus directs : pr&#232;s de 230 textes de l&#39;application r&#233;&#233;crits, plus courts et plus factuels (r&#233;glages, Sentinelle, partage, synchronisation, accueil).</li>
+<li>Nouvel accueil : la premi&#232;re configuration change de visage. Un grand panneau vivant (aurore de couleurs, anneaux autour du logo, &#233;toiles) pr&#233;sente asukey, p…</li>
+<li>Copier au clavier : Tab arrive sur chaque champ de la fiche, Entr&#233;e ou Espace le copie ; Tab suivant va &#224; la fl&#232;che des autres actions.</li>
+<li>Code 2FA et passkeys au m&#234;me survol que les autres champs ; la suppression d&#39;une passkey passe dans le menu de sa fl&#232;che.</li>
+<li>Fin du nom &#171; Coffre &#187; : les donn&#233;es d&#39;asukey sont d&#233;sormais dans %LOCALAPPDATA%\asukey (journal : asukey.log). L&#39;ancien dossier est recopi&#233; une fois, sans ri…</li>
+<li>Raccourci clavier Ctrl+Maj+L (extension) : ouvre la bulle de remplissage sur le champ actif, ou sur le premier champ de connexion de la page.</li>
+<li>Menu contextuel (extension) : clic droit dans un champ › Remplir avec asukey, G&#233;n&#233;rer un mot de passe, G&#233;n&#233;rer un nom d&#39;utilisateur.</li>
+<li>Textes de l&#39;extension plus courts et plus directs.</li>
+<li>Code d&#39;association (R&#233;glages › Navigateur) : affich&#233; dans une pastille qui le copie d&#39;un clic, avec le temps restant et &#171; Nouveau code &#187;.</li>
 </ul>
 </section>
 
 <section>
 <h2>Sécurité</h2>
-<p>Les paquets sont signés par le certificat <a href="Coffre.cer">Coffre.cer</a> (éditeur sierrda-dev, certificat <code>CN=sierrda-dev</code> depuis la 0.1.6.1 ; <code>CN=Erc</code> avant). Windows refuse toute mise à jour signée par un autre certificat. Ce site ne reçoit aucune donnée de ton coffre : asukey y lit seulement <a href="version.json">version.json</a>.</p>
+<p>Les paquets sont signés par le certificat <a href="asukey.cer">asukey.cer</a> (éditeur sierrda-dev, certificat <code>CN=sierrda-dev</code> depuis la 0.1.6.1 ; <code>CN=Erc</code> avant). Windows refuse toute mise à jour signée par un autre certificat. Ce site ne reçoit aucune donnée de ton coffre : asukey y lit seulement <a href="version.json">version.json</a>.</p>
 </section>
 </body>
 </html>

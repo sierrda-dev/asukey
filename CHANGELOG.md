@@ -1,6 +1,19 @@
 # Journal des versions
 
-## 0.2.0 — en cours
+## 0.2.1
+
+- **Extension dans les boutiques** : « Installer l'extension » ouvre désormais la boutique du navigateur : Chrome Web Store (Chrome, Brave), Edge Add-ons ou Firefox Add-ons, sans mode développeur ni avertissement du navigateur.
+- **Textes plus directs** : près de 230 textes de l'application réécrits, plus courts et plus factuels (réglages, Sentinelle, partage, synchronisation, accueil).
+- **Nouvel accueil** : la première configuration change de visage. Un grand panneau vivant (aurore de couleurs, anneaux autour du logo, étoiles) présente asukey, puis suit tes étapes ; chaque étape entre en douceur, et la création du coffre se fête d'une coche. Dans une fenêtre étroite, le panneau se replie.
+- **Copier au clavier** : Tab arrive sur chaque champ de la fiche, Entrée ou Espace le copie ; Tab suivant va à la flèche des autres actions.
+- **Code 2FA et passkeys** au même survol que les autres champs ; la suppression d'une passkey passe dans le menu de sa flèche.
+- **Fin du nom « Coffre »** : les données d'asukey sont désormais dans %LOCALAPPDATA%\asukey (journal : asukey.log). L'ancien dossier est recopié une fois, sans rien effacer. Les fichiers de partage, d'accès d'urgence et de voyage gardent leur extension, pour rester compatibles avec les autres appareils.
+- **Raccourci clavier Ctrl+Maj+L** (extension) : ouvre la bulle de remplissage sur le champ actif, ou sur le premier champ de connexion de la page.
+- **Menu contextuel** (extension) : clic droit dans un champ › Remplir avec asukey, Générer un mot de passe, Générer un nom d'utilisateur.
+- **Textes de l'extension** plus courts et plus directs.
+- **Code d'association** (Réglages › Navigateur) : affiché dans une pastille qui le copie d'un clic, avec le temps restant et « Nouveau code ».
+
+## 0.2.0
 
 - **Couleur et icône des coffres** : clic droit sur un coffre › Couleur et icône… (8 couleurs, 12 icônes, avec aperçu). La couleur se retrouve partout : tuile et sélection dans la barre latérale, pastille sur les éléments quand la liste mélange plusieurs coffres, étiquette teintée dans la fiche, loupe de la recherche. Pour un coffre partagé, seul le propriétaire change la couleur ; l'icône, chacun la choisit pour soi. Masqué en contraste élevé (Windows impose ses couleurs).
 - **Recherche rapide** (ex-Accès rapide) : le raccourci global (Ctrl+Maj+Espace), depuis n'importe quelle application, sans ouvrir asukey. Dans asukey, une seule recherche : la barre du haut (Ctrl+F ou Ctrl+K), avec ses suggestions. Sélection au style Windows 11, coffre de chaque élément, et des actions : générer un mot de passe (copié), mode présentation, ouvrir ou verrouiller asukey.
