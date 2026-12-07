@@ -1,22 +1,24 @@
 {
-    "version":  "0.2.1",
-    "date":  "2026-11-30",
+    "version":  "0.3.0",
+    "date":  "2026-12-07",
     "notes":  [
-                  "Extension dans les boutiques : « Installer l\u0027extension » ouvre désormais la boutique du navigateur : Chrome Web Store (Chrome, Brave), Edge Add-ons ou Firefo…",
-                  "Textes plus directs : près de 230 textes de l\u0027application réécrits, plus courts et plus factuels (réglages, Sentinelle, partage, synchronisation, accueil).",
-                  "Nouvel accueil : la première configuration change de visage. Un grand panneau vivant (aurore de couleurs, anneaux autour du logo, étoiles) présente asukey, p…",
-                  "Copier au clavier : Tab arrive sur chaque champ de la fiche, Entrée ou Espace le copie ; Tab suivant va à la flèche des autres actions.",
-                  "Code 2FA et passkeys au même survol que les autres champs ; la suppression d\u0027une passkey passe dans le menu de sa flèche.",
-                  "Fin du nom « Coffre » : les données d\u0027asukey sont désormais dans %LOCALAPPDATA%\\asukey (journal : asukey.log). L\u0027ancien dossier est recopié une fois, sans ri…",
-                  "Raccourci clavier Ctrl+Maj+L (extension) : ouvre la bulle de remplissage sur le champ actif, ou sur le premier champ de connexion de la page.",
-                  "Menu contextuel (extension) : clic droit dans un champ › Remplir avec asukey, Générer un mot de passe, Générer un nom d\u0027utilisateur.",
-                  "Textes de l\u0027extension plus courts et plus directs.",
-                  "Code d\u0027association (Réglages › Navigateur) : affiché dans une pastille qui le copie d\u0027un clic, avec le temps restant et « Nouveau code »."
+                  "Écran de verrouillage et accueil : les anneaux animés n\u0027occupent plus l\u0027interface en continu (pendant Windows Hello, l\u0027anneau tournait sur le fil de l\u0027interf…",
+                  "Thème de Windows suivi en direct : avec « Comme Windows », asukey passe au clair ou au sombre en même temps que Windows, sans redémarrer (sur l\u0027écran de verr…",
+                  "Fond Mica : la fenêtre principale prend le fond Mica des applications de Windows 11 (teinte du fond d\u0027écran), à la place d\u0027Acrylique.",
+                  "Typographie : police de l\u0027interface déclarée pour toute l\u0027app (Segoe UI Variable), styles de texte de Fluent 2 ; liste, barre latérale, bandeaux et notificat…",
+                  "Formes : quelques coins remis sur les rayons de Windows 11 (4 px pour les contrôles, 8 px pour les cartes, pastilles rondes).",
+                  "Tous les écrans sur l\u0027échelle de Windows 11 : éditeur, fiche, accueil, écran de verrouillage, Sentinelle, profil, partage, réglages et dialogues utilisent le…",
+                  "Bandeaux natifs : les bandeaux d\u0027information (brouillon non enregistré, synchronisation, passkeys, partage…) sont des InfoBar de Windows, avec leurs icônes e…",
+                  "Pastille d\u0027alertes de la barre latérale : InfoBadge de Windows.",
+                  "Copie confirmée sur place : dans la fiche, « Copier » devient « Copié » en vert pendant 1,5 s, seulement si la copie a réussi.",
+                  "Mouvement : le passage verrouillé ↔ ouvert et le changement de page (Sentinelle, Profil, Partage, Réglages) se font en fondu avec un léger glissement ; la no…",
+                  "Fenêtres de dialogue : deux largeurs au lieu de quatre (640 et 820 px).",
+                  "Recherche : le raccourci « Ctrl+F » s\u0027affiche comme une touche de clavier."
               ],
-    "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.2.1/asukey-0.2.1-kit.zip",
+    "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.3.0/asukey-0.3.0-kit.zip",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
     "sha256":  {
-                   "asukey-0.2.1-kit.zip":  "63fb672f2ec2a8c56ada6119085476dd3cfbd29da86be0047a78047b3d9204ed"
+                   "asukey-0.3.0-kit.zip":  "30f141a967e80406b511228cbabccfe5e901b00d4222a0a4e3fc2b577cbb10cd"
                }
 }
