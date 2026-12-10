@@ -1,4 +1,40 @@
-# Journal des versions
+﻿# Journal des versions
+
+## 0.3.1
+
+- **Nouvel écran de démarrage** : la première configuration ressemble désormais au reste d'asukey. Une seule surface Mica, claire ou sombre comme Windows, à la place du panneau spatial ; une colonne centrée, mise en page comme l'écran de verrouillage, avec le logo d'asukey ; les promesses, la protection et « Bien démarrer » dans des cartes au style des Réglages.
+- **Repère d'étape** : « Étape 2 sur 4 · Mot de passe maître » et quatre traits en haut de chaque étape (profil, mot de passe maître, protection, bien démarrer) ; « Retour » à gauche, l'action principale à droite.
+- **Mot de passe maître** : jauge de solidité en quatre segments, avec le niveau et le temps estimé dans la même couleur.
+- **Protection** : le kit d'urgence et Windows Hello sur une même carte, chacun avec son bouton ; le résultat s'affiche à la place de la description.
+- **Plus rien ne tourne en continu** pendant la configuration (aurore, étoiles et anneaux retirés) : seule la coche de « Ton coffre est créé » s'anime, une fois.
+- Textes de la configuration raccourcis (23 anciens textes retirés, 20 nouveaux traduits en anglais).
+- **Liste des éléments** : sélection en trois états, comme dans les listes de Windows. Dès que le bouton de la souris s'enfonce, la ligne prend la couleur d'accent pleine, celle des boutons « Nouvel élément » et « Modifier » (texte blanc) ; une autre ligne survolée, à la souris ou en faisant défiler, prend une version atténuée de ce bleu ; dès qu'on clique ailleurs (fiche, recherche, autre fenêtre), la sélection passe en gris. Coins de 8 px, nom du site ou titre en gras.
+- **Séparation liste | fiche** : un trait net sépare la liste de la fiche (presque noir en sombre, gris en clair).
+- **Barre de défilement fine** : dans la liste, la barre latérale, la fiche, l'éditeur, la Sentinelle, le partage, le profil, les réglages et la recherche rapide, une pastille gris clair de 6 px aux bouts arrondis, courte (un dixième de la hauteur, 48 px au plus) et décollée des bords, sans flèches ; elle n'apparaît, en fondu, que quand la souris est dans la zone, s'élargit au survol et se fait glisser. La molette, le clavier et le Narrateur font défiler comme avant.
+- **Emplacement d'un élément** : le propriétaire et le coffre forment une seule étiquette sans fond en haut de la fiche, aux mêmes coins que « Modifier » et « ⋯ ». Un clic ouvre le panneau « Emplacement » : propriétaire, coffre avec le bouton « Déplacer », et qui d'autre y a accès.
+- **Déplacer vers un autre coffre** : « Déplacer » affiche, dans le panneau « Emplacement » lui-même, « Déplacer cet élément dans : » avec une recherche et la liste des coffres (le coffre actuel et ceux en lecture seule sont grisés, avec la raison) ; un coffre partagé demande confirmation sur place. Pour plusieurs éléments à la fois, la même liste s'ouvre dans une fenêtre. « Annuler » reste possible juste après.
+- **Nouvel élément** : la fenêtre « Que souhaites-tu ajouter ? » prend un fond légèrement teinté de la couleur d'accent ; les cartes de catégories s'encadrent d'accent au survol ; la bande « Plus de catégories » montre ses tuiles en éventail.
+- **Barre latérale repliable** : un bouton de volet, à côté du ⋮, masque la barre latérale en la faisant glisser vers la gauche ; la liste prend la place et affiche en haut le titre de la vue (« Tous les éléments », nom du coffre…), et ⋮ + volet passent en haut à gauche pour la rouvrir. asukey s'en souvient au prochain lancement.
+- **Pastilles plus lisibles** : le nombre d'alertes de la barre latérale passe sur une pastille rouge foncé plus grande, chiffre blanc en gras ; la robustesse d'un mot de passe dans la fiche (« Excellent »…) s'affiche en gras dans une pastille teintée, avec une jauge de quatre traits pleins à la place de l'anneau fin.
+- **Synchronisation avec Dropbox** : connexion directe par le navigateur, comme OneDrive et Google Drive, sans application à installer. asukey n'a accès qu'à son dossier Applications/asukey. Activé dès que l'App key est renseignée dans le fichier local CloudApps.Dropbox.Local.cs (docs/CLOUD.md).
+- **Synchronisation WebDAV** : Nextcloud, ownCloud, kDrive, pCloud, Koofr, NAS Synology ou QNAP, avec l'adresse WebDAV, l'identifiant et un mot de passe d'application. Le mot de passe est chiffré par Windows. https exigé, sauf sur le réseau local. Écritures conditionnelles (ETag) : deux appareils qui écrivent en même temps sont fusionnés.
+- **Liste et fiche plus blanches** : sur le fond Mica, la couche de la liste et de la fiche est presque opaque (94 % en clair, 70 % en sombre, au lieu de 50 % et 30 %). La teinte du fond d'écran ne colore plus que la barre latérale et la barre du haut ; les cartes de la fiche sont en blanc pur en thème clair.
+- **Texte un peu plus grand** : légendes à 13 px et texte courant à 15 px (au lieu de 12 et 14), barre latérale à 16 px ; boutons, champs et menus suivent. Les titres ne changent pas.
+- **Fiche** : « Modifier » et « ⋯ » deviennent des boutons discrets comme « Partager » (icône et texte, sans fond ni contour, survol seulement).
+- **Toutes les catégories** : nouvelle icône (pile de calques dans la couleur d'accent) à la place de la grille de quatre carrés.
+- **Nouvelles icônes** : tout asukey passe au jeu d'icônes Lucide (licence ISC, mention dans À propos), au trait fin et arrondi, à la place de Segoe Fluent Icons. La police (Assets/Fonts/asukey-icons.ttf, 40 Ko) ne contient que les 107 icônes utilisées, placées sur les mêmes codes qu'avant ; une icône manquante retombe sur Segoe. L'étoile pleine des favoris reste celle de Windows. Pour en ajouter une : tools/icons/map.py puis tools/icons/build.py.
+- **Sécurité de connexion** : dans la fiche d'un identifiant, un seul bloc compact sur une ligne : une jauge à trois segments (mot de passe, 2FA, clé d'accès), le niveau (« Connexion simple » en orange, « renforcée » ou « maximale » en vert) et deux pastilles d'icônes, clé d'accès et 2FA (vertes si en place, bleues si le site les accepte, grises sinon). Le détail s'affiche au survol ou au clic. Une seule action discrète, seulement s'il manque quelque chose que le site accepte : « Ajouter une clé d'accès », sinon « Activer le 2FA » (clic droit : « Ne plus proposer »). Rien à proposer au niveau maximal. Il remplace l'encadré « Clé d'accès disponible » et la mention « 2FA disponible » du bandeau d'alertes ; dans la liste, le point de couleur ne signale plus que les vrais problèmes. La Sentinelle garde ses deux tuiles, qui listent ces sites.
+- **Fiche plus lisible** : libellés des champs en indigo au-dessus de leur valeur ; la carte ne garde que l'identifiant, le mot de passe et le code 2FA, les sites web passent dessous sans cadre ; titres de section en petites capitales (« DÉTAILS », « QUI A ACCÈS »), comme les mois de la liste ; grande icône de 64 px à côté du titre.
+- **Aide** : lien texte « Aide » dans la couleur d'accent, à la place du bouton rond « ? ».
+- **Netteté** : les icônes sont ramenées à des tailles paires (10, 12, 14, 16, 20, 24…) ; les tailles impaires ou fractionnaires (13, 15, 18 px…) les rendaient floues.
+- **Recherche sans accents** : « ecole » trouve « École », dans la liste, la recherche rapide et « Nouvel élément ».
+- **Fenêtre** : asukey rouvre à la même taille, à la même place et agrandie si elle l'était (taille par défaut au centre si l'écran a été débranché).
+- **Liste vide** : boutons « Nouvel élément » et « Importer » directement sous le message.
+- **Écran de verrouillage** : le menu ⋮ ne montre plus les cinq actions grisées qui demandaient le coffre ouvert.
+- **Tutoiement partout** : les quatre derniers textes au « vous » (nouvel élément, remarques) passent au « tu ».
+- **Nouveau bleu d'asukey** : #0570EB par défaut, toujours réglable dans Réglages › Apparence. Le même bleu partout, en clair comme en sombre : boutons d'accent (« Nouvel élément », « Modifier », « OK » des fenêtres), sélection de la liste, interrupteurs et cases à cocher (Windows éclaircissait l'accent en thème sombre). Texte blanc sur ce bleu.
+- **Liste publique des sites à clés d'accès** : en plus du catalogue intégré, asukey utilise la liste communautaire de passkeys.2fa.directory (2factorauth, licence CC BY 4.0). Elle est téléchargée en entier au plus une fois par semaine et gardée sur l'ordinateur : la même pour tout le monde, aucun site de l'utilisateur n'est envoyé. Réglage dans Confidentialité ; mention de la source dans À propos et dans la politique de confidentialité.
+- **Compilation sans avertissement CsWinRT1032** : les listes de champs (FieldDefs), le choix d'un dossier synchronisé et deux listes vides utilisent des tableaux ou listes concrets au lieu d'expressions de collection vers IReadOnlyList.
 
 ## 0.3.0
 
@@ -22,7 +58,7 @@
 - **Nouvel accueil** : la première configuration change de visage. Un grand panneau vivant (aurore de couleurs, anneaux autour du logo, étoiles) présente asukey, puis suit tes étapes ; chaque étape entre en douceur, et la création du coffre se fête d'une coche. Dans une fenêtre étroite, le panneau se replie.
 - **Copier au clavier** : Tab arrive sur chaque champ de la fiche, Entrée ou Espace le copie ; Tab suivant va à la flèche des autres actions.
 - **Code 2FA et passkeys** au même survol que les autres champs ; la suppression d'une passkey passe dans le menu de sa flèche.
-- **Fin du nom « Coffre »** : les données d'asukey sont désormais dans %LOCALAPPDATA%\\asukey (journal : asukey.log). L'ancien dossier est recopié une fois, sans rien effacer. Les fichiers de partage, d'accès d'urgence et de voyage gardent leur extension, pour rester compatibles avec les autres appareils.
+- **Fin du nom « Coffre »** : les données d'asukey sont désormais dans %LOCALAPPDATA%\asukey (journal : asukey.log). L'ancien dossier est recopié une fois, sans rien effacer. Les fichiers de partage, d'accès d'urgence et de voyage gardent leur extension, pour rester compatibles avec les autres appareils.
 - **Raccourci clavier Ctrl+Maj+L** (extension) : ouvre la bulle de remplissage sur le champ actif, ou sur le premier champ de connexion de la page.
 - **Menu contextuel** (extension) : clic droit dans un champ › Remplir avec asukey, Générer un mot de passe, Générer un nom d'utilisateur.
 - **Textes de l'extension** plus courts et plus directs.
@@ -57,7 +93,6 @@
 **Publication GitHub** : le Microsoft Store est proposé en premier (site, README du dépôt, notes de version) dès que son identifiant est dans `packaging/microsoft-store.txt` ; la ligne de commande `asukey.exe` est jointe à chaque version (`asukey-<version>-ligne-de-commande.zip`), à côté du kit.
 
 **Design Windows 11 (Fluent 2)**
-
 - Couleurs de Fluent : texte principal et secondaire, couleurs d'état (succès, attention, erreur) de WinUI.
 - **Contraste élevé** de Windows respecté : couleurs du thème de contraste choisi, sans transparence.
 - Échelle typographique de Fluent partout (12 légende, 14 corps, 18, 20 sous-titre, 28 titre) et police Segoe UI Variable.
@@ -68,14 +103,12 @@
 - **Réglages comme l'application Paramètres de Windows 11** : une carte par réglage (espacées de 4 px), titres de groupe en semi-gras, titre de page en 28 px, navigation à icônes colorées avec la barre d'accent sur la rubrique ouverte.
 
 **Productivité**
-
 - **Sélection multiple et actions groupées** : Ctrl+clic, Maj+clic ou Ctrl+A dans la liste, puis favoris, tag, déplacement vers un coffre, archives ou corbeille en une fois (restauration et suppression définitive dans la corbeille). Annulable comme une action simple ; les éléments en lecture seule d'un coffre partagé ne sont pas touchés.
 - **Création assistée** : recherche des services sans tenir compte des accents ni des espaces (« credit agri »), catalogue élargi à plus de 180 services, logo du site dans les résultats ; une adresse tapée (« exemple.fr ») crée directement la connexion avec son titre. Dans l'éditeur, le titre se remplit d'après l'adresse, et un identifiant oublié est signalé avant l'enregistrement.
 - Extension : plus aucun `innerHTML` (fenêtres, icônes) ; l'outil de vérification de Mozilla ne signale plus aucun avertissement.
 - **Extension : asukey seul gestionnaire du navigateur** : un bandeau propose de couper l'enregistrement des mots de passe intégré à Chrome, Edge ou Firefox (et le remplissage des cartes et adresses dans Chrome et Edge), pour ne plus avoir deux propositions à chaque connexion. Autorisation facultative « privacy », demandée seulement à ce moment.
 
 **Synchronisation directe**
-
 - **OneDrive en connexion directe** : Réglages › Synchronisation › OneDrive › « Se connecter… » ; rien à installer, asukey envoie lui-même ton coffre chiffré (comptes Microsoft personnels et professionnels).
 - Connexion au compte corrigée : elle pouvait rester bloquée après l'autorisation dans le navigateur (le navigateur ouvre des connexions à l'avance sans rien y envoyer ; asukey attendait sur l'une d'elles).
 - Connexion aux services en IPv6 et IPv4 en parallèle : quand l'IPv6 de la box ou de l'opérateur ne mène nulle part, asukey passe aussitôt par l'IPv4 (l'échange du code avec Microsoft dépassait son délai).
@@ -87,30 +120,25 @@
 ## 0.1.8 — 23 novembre 2026
 
 **asukey, gestionnaire de passkeys de Windows 11**
-
 - asukey peut devenir le **gestionnaire de passkeys de Windows** : les sites, dans tous les navigateurs, et les applications enregistrent et utilisent leurs passkeys dans asukey, avec Windows Hello, sans l'extension. Réglages › **Passkeys**, puis choisis asukey dans Paramètres › Comptes › Passkeys › Options avancées. Nécessite Windows 11 avec la mise à jour de sécurité de novembre 2025 ou plus récente ; désactivé par défaut.
 - Coffre verrouillé : asukey s'ouvre et attend ton mot de passe ou Windows Hello, puis termine la connexion. Plusieurs coffres ou plusieurs comptes : asukey te demande lequel utiliser.
 - Les passkeys enregistrées par l'extension et par Windows sont les mêmes : une passkey créée d'un côté fonctionne de l'autre. Une passkey déjà enregistrée pour un compte n'est pas créée une seconde fois.
 - Windows propose tes passkeys dans les navigateurs grâce à une liste sans aucune clé privée (site, nom d'utilisateur), effacée si tu désactives l'option. Chaque demande de Windows est vérifiée par sa signature avant d'être traitée.
 
 **Extension : plus de formulaires remplis**
-
 - **Formulaires intégrés** : connexion ou paiement dans un cadre (iframe), par exemple un formulaire de carte bancaire hébergé par le prestataire de paiement. Un cadre ne reçoit que les identifiants de son propre site, et asukey indique quand le formulaire vient d'un autre site que la page. Les cadres minuscules (pixels espions) sont ignorés, et les passkeys restent réservées à la page principale.
 - **Connexion en plusieurs étapes sur la même page** : après avoir choisi l'identifiant à la première étape, le mot de passe puis le code 2FA sont remplis dès que leur champ apparaît (deux minutes au plus).
 - **Codes 2FA** : remplis aussi dans les codes découpés en cases d'un chiffre, détectés plus largement (code d'authentification, de sécurité…), et proposés sur la page suivante quand la connexion change de page.
 - « Remplir » dans la fenêtre de l'extension atteint aussi les formulaires intégrés.
 
 **Extension : prête pour les boutiques**
-
 - `tools\webstore.ps1` vérifie l'extension et crée les paquets du **Chrome Web Store**, d'**Edge Add-ons** et de **Firefox** ; `docs/WEBSTORE.md` contient les fiches en français et en anglais et les justifications des autorisations. La publication suivra.
 - Firefox : identifiant définitif et déclaration des données traitées, désormais obligatoire. Description raccourcie à la limite des boutiques.
 
 **Premier lancement**
-
 - Nouvelle étape **Bien démarrer** : importer ses mots de passe (1Password, Bitwarden, KeePass, navigateurs), choisir si asukey affiche les logos des sites (la seule connexion qu'il fait de lui-même), installer l'extension et, si Windows le permet, activer les passkeys de Windows.
 
 **Interface**
-
 - Menu ⋯ réorganisé : coffres et partage, extension, réglages, aide (guide, mises à jour, à propos), puis verrouiller et quitter ; les raccourcis s'affichent à droite.
 - Le bouton ⋯ d'une fiche a la même hauteur que « Modifier ».
 - Menu du compte réorganisé (compte, infos de remplissage, autre appareil, changer de compte, thème, verrouiller) ; thème clair, sombre ou comme Windows directement depuis ce menu.
@@ -121,7 +149,6 @@
 - La fenêtre est toujours en Acrylique (le choix Mica / sans transparence est retiré) ; le mode sans échec ne coupe plus la transparence. Windows affiche toujours un fond uni si les effets de transparence sont désactivés.
 
 **Fiabilité**
-
 - La liste des suffixes publics est mise à jour automatiquement à chaque version, pour l'application et l'extension (`tools\psl\update.ps1`, sans Python).
 - 14 nouveaux tests du cœur (127 au total) (gestionnaire de passkeys : requêtes CTAP2 et réponses vérifiées avec python-fido2, signatures de Windows, structures natives et objet COM ; extension et liste des suffixes) et 8 vérifications de bout en bout dans Chrome (cadres, étapes, codes en cases).
 - Code réorganisé : le coffre ouvert et la fenêtre principale sont découpés en fichiers plus courts.
@@ -129,7 +156,6 @@
 ## 0.1.7 — 22 novembre 2026
 
 **Première version pour le Microsoft Store**
-
 - asukey arrive sur le **Microsoft Store** : installation en un clic, sans certificat à approuver, mises à jour par le Store. La version du kit sur GitHub reste disponible, avec les mêmes fonctions.
 - Passer du kit au Store est sans perte : au premier lancement, la version du Store reprend tes réglages, puis propose d'ouvrir la page de l'ancienne version dans les Paramètres de Windows pour la désinstaller. Ton coffre, dans Documents, ne bouge pas.
 - Dans la version du Store, les messages qui parlaient du kit d'installation renvoient vers le Microsoft Store (installer asukey sur un autre ordinateur, réinstaller l'extension).
@@ -143,36 +169,30 @@
 **Fiabilité et préparation au Microsoft Store**
 
 **Nouvel éditeur : sierrda-dev**
-
 - asukey est désormais signé au nom de **sierrda-dev** (certificat `CN=sierrda-dev`, paquet `sierrda-dev.asukey`). Pour Windows, c'est une nouvelle application : la mise à jour automatique depuis la 0.1.6 ne peut pas se faire, asukey te propose alors de télécharger le kit.
 - **« Installer asukey » s'occupe de tout** : il installe la nouvelle version, qui reprend au premier lancement les réglages de l'ancienne (comptes, apparence, navigateurs associés, clé secrète mémorisée, synchronisation, sauvegardes, logos), puis il retire l'ancienne. Ton coffre, dans Documents, n'est pas touché. Seul **Windows Hello est à réactiver** (Réglages › Sécurité) : sa clé appartenait à l'ancienne application, asukey te le rappelle.
 - La même reprise servira au passage à la version du Microsoft Store.
 
 **Un seul fichier à télécharger**
-
 - La version GitHub ne contient plus que le **kit** (`asukey-<version>-kit.zip`) : « Installer asukey », LISEZ-MOI et le paquet signé avec son certificat. Plus de version portable, plus d'extensions ni de guide en double : l'extension de navigateur et le guide sont dans l'application.
 - **Mises à jour** : asukey télécharge lui-même ce kit, vérifie son empreinte (signée par l'éditeur dans l'annonce de version : un zip modifié est refusé), en extrait le paquet et l'installe. Windows ne met plus à jour asukey en arrière-plan ; asukey vérifie à l'ouverture et une fois par jour, comme avant.
 
 **Remplissage plus sûr**
-
 - asukey utilise maintenant la **liste officielle des suffixes publics** (publicsuffix.org, plus de 10 000 règles) pour savoir si deux adresses sont le même site. Deux boutiques `….myshopify.com`, deux pages `….github.io`, deux sites `….co.uk` ou deux espaces `….s3.amazonaws.com` sont des sites différents : un identifiant de l'un n'est plus jamais proposé sur l'autre. Avant, seule une cinquantaine de cas étaient connus.
 - L'extension de navigateur applique la même règle pour les connexions en deux pages et l'enregistrement des identifiants (elle se contentait des deux derniers morceaux de l'adresse).
 - Sentinelle : un service connu en `.co.uk` ne couvre plus tous les sites `.co.uk` (2FA et passkeys disponibles).
 
 **Sécurité**
-
 - **Logos des sites** : asukey vérifie l'adresse réellement contactée, redirections comprises, et ne joint jamais ton réseau local (box, NAS, imprimante), même si un site y renvoie.
 - **Pont de l'extension** : 32 connexions simultanées au plus, et une requête doit arriver en 10 secondes ; un programme de l'ordinateur ne peut plus l'encombrer.
 - Les primitives cryptographiques écrites dans asukey (BLAKE2b, Argon2, X25519, Ed25519) sont désormais vérifiées par les vecteurs de **Project Wycheproof** (728 cas d'attaque connus) et par des centaines d'entrées aléatoires comparées à OpenSSL et hash-wasm, sur Windows comme sur Mac. Aucun écart trouvé.
 
 **Microsoft Store**
-
 - Politique de confidentialité complétée (synchronisation directe avec OneDrive, Google Drive et pCloud ; emplacement exact des réglages).
 - Revue de conformité des fonctions sensibles (docs/STORE.md) et notes prêtes pour la certification.
 - Dès que l'extension sera publiée dans les boutiques des navigateurs, « Installer l'extension » y mènera directement (plus de mode développeur).
 
 **Qualité**
-
 - 18 nouveaux tests du cœur (112 au total, avec plus de 1 300 vecteurs cryptographiques), plus un test de l'extension et deux du Mac ; la CI lance aussi les tests JavaScript et `swift test`.
 - `tools\tests.ps1` lance tous les tests en une commande (`-E2E` pour ceux dans Chrome).
 - Les numéros de version (application, extensions, VS Code, README) sont alignés automatiquement à la publication, et un test le vérifie.
@@ -180,7 +200,6 @@
 ## 0.1.6 — 19 novembre 2026
 
 **Nouveau look Windows 11 (Fluent)**
-
 - **Fenêtre transparente** : la barre latérale et la barre du haut forment un seul bloc translucide (Acrylique : le bureau se voit, flouté, derrière la fenêtre) ; la liste et la fiche sont posées sur une couche claire au coin arrondi. Réglages › Apparence › **Transparence** : Acrylique, Mica (teinte du fond d'écran) ou Aucune (fonds unis comme avant). Le mode sans échec coupe la transparence. Une couleur de barre latérale choisie devient une teinte translucide.
 - **Barre latérale de Windows 11** : rubriques à icônes simples, barre de la couleur d'accent sur la rubrique active, sections « Coffres », « Catégories », « Tags » en petit titre, catégories en petites tuiles colorées. Le **profil passe en bas** (« Profil et réglages », état de la synchronisation, roue dentée pour les réglages ; clic droit : nouveau coffre, partage, verrouiller, quitter).
 - **Recherche** centrée dans la barre du haut, dans un encadré bien visible, loupe à gauche et raccourci « Ctrl+F » à droite. Raccourcis dans les info-bulles (Nouvel élément : Ctrl+N, Aide : F1, nouveau) et dans les menus (Verrouiller : Ctrl+L, Quitter : Ctrl+Q).
@@ -192,10 +211,10 @@
 - Fiche : titres plus grands, libellés des champs en gris discret. Liste plus aérée (lignes plus hautes, textes plus grands) ; les logos des sites occupent toute la tuile.
 - Prépare la publication sur le Microsoft Store (numéro de version à trois chiffres).
 - **Comptes** : en bas de la barre latérale, ta photo et ton nom ouvrent le menu du compte (gérer le compte, gérer les comptes, configurer un autre appareil, nouveau coffre, réglages, verrouiller, quitter).
-    - « **Comptes** » liste les coffres déjà ouverts sur cet ordinateur : passe de l'un à l'autre (asukey se verrouille et demande le mot de passe de l'autre coffre), ajoute un compte (coffre existant ou nouveau), retire un compte de la liste.
-    - « **Gérer le compte** » : photo, prénom, nom, **adresse e-mail** (nouveau) et téléphone ; connexion et récupération (mot de passe maître, Windows Hello, clé secrète, kit d'urgence) ; appareils et synchronisation. La rubrique « Profil » des réglages disparaît.
-    - « **Configurer un autre appareil** » : les étapes pour ouvrir le même coffre sur un autre ordinateur ou sur iPhone, selon ta synchronisation.
-    - Raccourci **Ctrl+,** pour ouvrir les réglages.
+  - « **Comptes** » liste les coffres déjà ouverts sur cet ordinateur : passe de l'un à l'autre (asukey se verrouille et demande le mot de passe de l'autre coffre), ajoute un compte (coffre existant ou nouveau), retire un compte de la liste.
+  - « **Gérer le compte** » : photo, prénom, nom, **adresse e-mail** (nouveau) et téléphone ; connexion et récupération (mot de passe maître, Windows Hello, clé secrète, kit d'urgence) ; appareils et synchronisation. La rubrique « Profil » des réglages disparaît.
+  - « **Configurer un autre appareil** » : les étapes pour ouvrir le même coffre sur un autre ordinateur ou sur iPhone, selon ta synchronisation.
+  - Raccourci **Ctrl+,** pour ouvrir les réglages.
 - **Nouvel écran Réglages › À propos** : bandeau illustré aux couleurs d'asukey, logo et version, mode d'installation (kit, Microsoft Store), date de la dernière vérification avec « Rechercher une mise à jour » et « Nouveautés de cette version », vérification quotidienne, puis conditions d'utilisation, politique de confidentialité, journal des versions et guide.
 - Un coffre dont le contenu déchiffré n'est pas du texte valide est refusé à l'ouverture (au lieu de s'ouvrir puis d'échouer à l'enregistrement).
 - Corrige l'erreur « Aucun composant installé n'a été détecté » après « Vérifier les fuites maintenant » (ou après avoir ignoré une alerte) dans la Sentinelle.
@@ -204,9 +223,8 @@
 ## 0.1.5.2 — 19 novembre 2026
 
 **Partage : plus simple et plus convivial**
-
 - **Nouvelle page Partage** (barre latérale) : une page d'accueil explique le partage en trois étapes ; ensuite, chaque coffre partagé y a sa carte avec les membres (pastilles, rôle, empreinte en info-bulle), les invitations en cours, l'état du fichier (« À jour · dernière modification il y a 5 min », « Fichier introuvable » avec « Retrouver le fichier… ») et des boutons Inviter, Ouvrir, Gérer. En bas, l'**activité récente** : « Marie a modifié « Netflix » · il y a 2 h ».
-- **Assistant « Nouveau coffre partagé »** : un modèle (Famille, Couple, Équipe, Autre), un nom, puis l'endroit où le ranger parmi les services détectés (OneDrive, Google Drive, Dropbox, iCloud, pCloud — dans « asukey\\Partagés ») ou un autre dossier, sans fenêtre « Enregistrer sous ». L'invitation suit directement.
+- **Assistant « Nouveau coffre partagé »** : un modèle (Famille, Couple, Équipe, Autre), un nom, puis l'endroit où le ranger parmi les services détectés (OneDrive, Google Drive, Dropbox, iCloud, pCloud — dans « asukey\Partagés ») ou un autre dossier, sans fenêtre « Enregistrer sous ». L'invitation suit directement.
 - **Invitation en une étape** : tu indiques un prénom et ce que la personne pourra faire (ajouter et modifier, ou voir et copier). asukey dépose l'invitation dans le dossier partagé et te donne un **code de six mots** (« tigre · velours · nuage… »), avec un message prêt à envoyer (copier, ou e-mail). Plus besoin d'échanger des codes « COFFRE1-… » : l'ancienne méthode reste disponible dans « Gérer » › avancé.
 - **« J'ai reçu une invitation »** : asukey trouve tout seul les invitations dans tes dossiers synchronisés ; tu tapes le code (majuscules, tirets et accents ignorés) et tu vois le coffre aussitôt, en lecture seule. La confirmation est automatique : dès que le propriétaire ouvre asukey, la personne devient membre (avec ses propres clés) et il reçoit « Marie a rejoint « Famille » ».
 - **Identité en emojis** : chaque personne a une empreinte de six emojis (🐢 🍋 🚲 🌙 …) à comparer de vive voix, plus simple que l'empreinte hexadécimale (toujours visible en info-bulle).
@@ -216,7 +234,6 @@
 - Invitations limitées dans le temps (3 à 30 jours) et annulables ; annuler change la clé du coffre. La clé du coffre contenue dans une invitation est chiffrée avec une clé tirée du code par Argon2id (64 Mio) : sans le code, le fichier d'invitation ne sert à rien.
 
 **Démarrage fiabilisé**
-
 - Corrige asukey qui ne se lançait plus (sans aucun message) après avoir choisi une couleur d'accent dans Réglages › Apparence.
 - Une erreur de thème ou de couleur au lancement est ignorée et notée dans le journal, au lieu d'empêcher l'ouverture.
 - Mode sans échec : si asukey n'arrive pas à démarrer deux fois de suite, l'apparence est remise par défaut au lancement suivant, avec un message pour l'expliquer.
@@ -226,14 +243,12 @@
 ## 0.1.5.1 — 16 novembre 2026
 
 **Coffre s'appelle désormais asukey**
-
 - Nouveau nom partout : fenêtre, menu Démarrer, barre des tâches, extension de navigateur, extension VS Code et ligne de commande. La mise à jour s'installe par-dessus l'ancienne version comme d'habitude : ton coffre, tes réglages, Windows Hello, la clé secrète et l'extension déjà associée sont conservés.
 - Rien ne bouge sur le disque : un coffre existant reste dans `Documents\Coffre`. Les nouvelles installations utilisent `Documents\asukey\asukey.vault`, et les nouvelles sauvegardes s'appellent `asukey-sauvegarde-…` (les anciennes restent listées et restaurables).
 - Ligne de commande : la commande s'appelle `asukey` (`asukey run`, `asukey read`, `asukey mcp`…). L'installateur du kit installe aussi `coffre` pour que tes scripts continuent de marcher, et retire l'ancien dossier du PATH (si tu as configuré la signature Git, relance `asukey git setup`).
 - Les références de secrets s'écrivent `asukey://Coffre/Élément/champ` ; les anciennes références `coffre://…` restent reconnues partout (ligne de commande, fichiers .env, modèles, extension VS Code).
 
 **Apparence personnalisable**
-
 - **Nouvelle icône** : disque bleu-violet avec trou de serrure, entouré d'un anneau, sur Windows (barre des tâches, menu Démarrer, Store) et dans l'extension de navigateur. Aux petites tailles, seul le disque est gardé pour rester net.
 - Nouvelle rubrique **Réglages › Apparence** : thème (comme Windows, clair, sombre), densité **Confortable** ou **Compact** (lignes de la liste et de la barre latérale plus serrées), taille de l'interface de 80 à 150 % (boutons − et +, ou Ctrl+= et Ctrl+−, Ctrl+0 pour revenir à 100 %), et « Rétablir les valeurs par défaut ». Tout s'applique immédiatement, sans redémarrer.
 - **Barre latérale** : choisis les rubriques toujours affichées (Catégories, Tags) et, en option, le nombre d'éléments à côté de chaque rubrique.
@@ -252,14 +267,12 @@
 ## 0.1.5 — 16 novembre 2026
 
 **Sécurité des données**
-
 - **Mises à jour signées** : l'annonce de chaque version (version.json) est signée avec une clé gardée sur le PC de publication, et contient l'empreinte de chaque fichier publié. Coffre refuse toute mise à jour dont la signature ne correspond pas : un compte GitHub piraté ne suffirait plus à diffuser un faux Coffre.
 - **Protection contre les anciennes copies** : chaque appareil retient la version la plus récente de ton coffre qu'il a vue. Si le fichier est remplacé par une copie plus ancienne (dossier synchronisé compromis, historique de OneDrive…), Coffre prévient et ne l'ouvre qu'avec ton accord. Une ancienne copie ne peut plus remettre en place un ancien mot de passe maître lors de la synchronisation. Restaurer une sauvegarde depuis les réglages ne déclenche pas l'alerte.
 - **Mot de passe maître mieux protégé** : la dérivation Argon2id utilise jusqu'à 256 Mio de mémoire (au lieu de 64), selon ce que ton appareil calcule en environ une seconde. Un vol du fichier coûte jusqu'à quatre fois plus cher à attaquer. Ton coffre est mis à niveau tout seul au prochain déverrouillage par mot de passe ; Windows Hello, Touch ID, la clé secrète et la clé de récupération continuent de fonctionner, et les autres appareils suivent automatiquement.
 - **Fichiers endommagés ou piégés** : des milliers de fichiers de coffre, contenus, imports (CSV, Bitwarden, 1Password, KeePass) et annonces de version modifiés au hasard sont testés à chaque version. Les cas trouvés (base64 invalide, valeurs nulles, types inattendus) donnent maintenant un message clair au lieu d'une erreur imprévue.
 
 **Optimisation et préparation au Microsoft Store**
-
 - La Sentinelle est environ six fois plus rapide sur un gros coffre (5 000 éléments : 0,6 s → 0,1 s, puis quelques centièmes de seconde) : le catalogue des services est indexé une fois, l'hôte de chaque adresse et la robustesse de chaque mot de passe sont mémorisés (oubliés au verrouillage).
 - La liste ne se recrée plus quand seul le contenu d'éléments change (favori, renommage sans changement d'ordre) : seules les lignes visibles sont redessinées.
 - Les rubriques des réglages déjà ouvertes s'affichent sans être reconstruites.
@@ -273,11 +286,10 @@
 ## 0.1.4 — 13 novembre 2026
 
 **Plus rapide, nouvel écran de verrouillage, éditeur et réglages revus**
-
 - La liste des éléments ne crée plus que les lignes visibles (une vingtaine), recyclées en défilant, au lieu d'une ligne par élément : ouverture, défilement et changement de coffre ou de filtre restent fluides même avec des milliers d'éléments. Apparence, regroupements, clic droit et flèches du clavier inchangés.
 - La recherche attend 150 ms après la dernière frappe au lieu de tout recalculer à chaque lettre, et cherche dans un texte préparé une fois par élément (titre, identifiant, e-mail, site, tags, notes).
 - L'analyse de la Sentinelle se fait en arrière-plan : plus de petit gel après chaque enregistrement sur un gros coffre. Les pastilles, le compteur de la barre latérale et la fiche ouverte se mettent à jour d'eux-mêmes.
-- Mesures de performance dans le journal local de Coffre (%LOCALAPPDATA%\\Coffre\\coffre.log) : temps de démarrage, temps d'ouverture du coffre et mémoire utilisée. Rien n'est envoyé.
+- Mesures de performance dans le journal local de Coffre (%LOCALAPPDATA%\Coffre\coffre.log) : temps de démarrage, temps d'ouverture du coffre et mémoire utilisée. Rien n'est envoyé.
 - **Nouvel écran de verrouillage**, épuré et sans encadré : ta photo de profil au centre (ou le logo de Coffre), Windows Hello en bouton principal quand il est disponible, puis le mot de passe ; avertissement « Verr. Maj est activée », secousse du champ en cas d'erreur, rappel du verrouillage automatique et de Ctrl+Q en bas. Ton nom n'apparaît jamais. La photo est copiée hors du coffre pour s'afficher avant le déverrouillage : Réglages › Sécurité › « Photo sur l'écran de verrouillage » pour la retirer.
 - **Animation de déverrouillage** autour de la photo de profil : un anneau en dégradé tourne pendant la vérification ; au déverrouillage, la photo rebondit légèrement et l'anneau s'élargit en s'effaçant (« Coffre déverrouillé ») ; en cas d'erreur, il rougit un instant. Rien ne bouge si les effets d'animation sont désactivés dans Windows.
 - **Formes harmonisées** : une seule échelle d'arrondis dans toute l'application (petits boutons 6, boutons et champs 8, cartes et bulles 12). Photos de profil, initiales, icônes de coffre et pastilles d'icônes ont la même forme de carré arrondi que les tuiles des éléments, y compris sur l'écran de verrouillage. Marges de la barre latérale alignées (photo du compte et rubriques au même retrait).
@@ -291,7 +303,6 @@
 ## 0.1.3 — 13 novembre 2026
 
 **Nouveautés visibles et publication**
-
 - Après une mise à jour, Coffre affiche « Coffre a été mis à jour » avec les nouveautés de la version installée, et un lien vers le journal complet.
 - Réglages › À propos › **Voir le journal des versions** ouvre l'historique sur GitHub.
 - Chaque version publiée sur GitHub contient les nouveautés complètes, la marche à suivre pour installer ou mettre à jour, et l'empreinte SHA-256 de chaque fichier.
@@ -302,7 +313,6 @@
 ## 0.1.2 — 13 novembre 2026
 
 **Mises à jour automatiques**
-
 - Coffre vérifie chaque jour s'il existe une nouvelle version et propose de l'installer, avec la liste des nouveautés.
 - « Mettre à jour maintenant » : Coffre se verrouille, Windows télécharge et installe la version signée, puis relance Coffre ; coffre et réglages conservés.
 - « Plus tard » repousse la proposition de trois jours ; Réglages › À propos › Mises à jour automatiques pour désactiver.
@@ -312,77 +322,73 @@
 ## 0.1.1 — 13 novembre 2026
 
 **Plusieurs ordinateurs, accès d'urgence et développeurs**
-
 - **Synchronisation entre tes ordinateurs, sans serveur** : le coffre se place dans un dossier OneDrive, Dropbox, Google Drive ou NAS (Réglages › Synchronisation › Déplacer le coffre).
-    - Coffre surveille le fichier toutes les 5 secondes et avant chaque enregistrement, puis fusionne élément par élément : la modification la plus récente gagne.
-    - Les suppressions définitives laissent une trace (180 jours) pour qu'un élément effacé ne revienne pas depuis l'autre ordinateur.
-    - Les copies en conflit créées par OneDrive ou Dropbox (« Coffre-PC-BUREAU.vault ») sont fusionnées, puis renommées en `.fusionne-…`.
-    - Un mot de passe maître changé sur un ordinateur est adopté par les autres au lieu d'être écrasé.
-    - Le Mode voyage n'est jamais fusionné.
+  - Coffre surveille le fichier toutes les 5 secondes et avant chaque enregistrement, puis fusionne élément par élément : la modification la plus récente gagne.
+  - Les suppressions définitives laissent une trace (180 jours) pour qu'un élément effacé ne revienne pas depuis l'autre ordinateur.
+  - Les copies en conflit créées par OneDrive ou Dropbox (« Coffre-PC-BUREAU.vault ») sont fusionnées, puis renommées en `.fusionne-…`.
+  - Un mot de passe maître changé sur un ordinateur est adopté par les autres au lieu d'être écrasé.
+  - Le Mode voyage n'est jamais fusionné.
 - **Accès d'urgence** par un contact de confiance (Réglages › Accès d'urgence) :
-    - fichier `.coffre-secours` chiffré pour la clé X25519 du contact (son code de partage), avec une copie chiffrée du coffre ;
-    - le contact l'ouvre depuis son propre Coffre, obtient une copie et choisit un nouveau mot de passe ; ni le propriétaire ni son kit d'urgence ne sont touchés.
+  - fichier `.coffre-secours` chiffré pour la clé X25519 du contact (son code de partage), avec une copie chiffrée du coffre ;
+  - le contact l'ouvre depuis son propre Coffre, obtient une copie et choisit un nouveau mot de passe ; ni le propriétaire ni son kit d'urgence ne sont touchés.
 - **Environnements** : nouvelle catégorie (une variable par champ), import d'un `.env` dans l'éditeur, `coffre run --environment Coffre/Élément`, `coffre env import` et `coffre env export`. Les valeurs sensibles sont masquées dans la sortie. La référence `coffre://coffre/élément/*` renvoie toutes les variables.
 - **Serveur MCP** `coffre mcp` pour les assistants d'IA (Claude, VS Code, Cursor) :
-    - `list_items` donne les titres, sites, identifiants et références `coffre://`, jamais les secrets (accord une fois par déverrouillage) ;
-    - `read_secret` demande ton accord dans Coffre **à chaque lecture**, sans l'option des 10 minutes.
-    - Réglages › Développeur › Copier la configuration.
+  - `list_items` donne les titres, sites, identifiants et références `coffre://`, jamais les secrets (accord une fois par déverrouillage) ;
+  - `read_secret` demande ton accord dans Coffre **à chaque lecture**, sans l'option des 10 minutes.
+  - Réglages › Développeur › Copier la configuration.
 - **Extension VS Code** (dans le kit, installée sans Marketplace) : insérer une référence (Ctrl+Alt+K), secrets en clair soulignés avec correction rapide, analyse du dossier, lancement avec un environnement, explication au survol des références.
 
 ## 0.1.0 — 13 novembre 2026
 
 **Première version d'utilisation**
-
 - **Sentinelle redessinée** :
-    - **En-tête** : titre, explication, bouton **Partager mon score** (copie un résumé sans aucune information sur tes éléments), et cadran du score à droite (arc dégradé, graduations, appréciation « FANTASTIQUE », « TRÈS BON »…).
-    - **Robustesse globale des mots de passe** : barre en cinq couleurs, de « Fantastique » à « Très faible », avec légende.
-    - **Grandes tuiles** sur trois colonnes, seulement pour les problèmes réels : nombre, titre, explication, icône pâle, et « Afficher les éléments → ». Nouvelles tuiles : **Clé de récupération manquante** (→ Configurer) et **Éléments avec doublons** (même site et même identifiant).
-    - **Alertes ignorées** : « Ignorer » sur chaque élément signalé, puis « Afficher les alertes ignorées » pour les rétablir. Ignorer ne modifie ni la date ni l'historique de l'élément.
+  - **En-tête** : titre, explication, bouton **Partager mon score** (copie un résumé sans aucune information sur tes éléments), et cadran du score à droite (arc dégradé, graduations, appréciation « FANTASTIQUE », « TRÈS BON »…).
+  - **Robustesse globale des mots de passe** : barre en cinq couleurs, de « Fantastique » à « Très faible », avec légende.
+  - **Grandes tuiles** sur trois colonnes, seulement pour les problèmes réels : nombre, titre, explication, icône pâle, et « Afficher les éléments → ». Nouvelles tuiles : **Clé de récupération manquante** (→ Configurer) et **Éléments avec doublons** (même site et même identifiant).
+  - **Alertes ignorées** : « Ignorer » sur chaque élément signalé, puis « Afficher les alertes ignorées » pour les rétablir. Ignorer ne modifie ni la date ni l'historique de l'élément.
 - Toutes les corrections de la série 0.0.9 : invitations, page Profil, ligne de commande en un seul fichier.
 
 ## 0.0.9 — 13 novembre 2026
 
 **Développeurs et confort**
-
 - **Références de secrets** `coffre://coffre/élément/champ` :
-    - champs désignés par leur clé, un alias (« mot de passe », « token »), un libellé de champ personnalisé, ou « otp » pour le code 2FA actuel ;
-    - clic droit sur un élément › **Copier la référence**.
+  - champs désignés par leur clé, un alias (« mot de passe », « token »), un libellé de champ personnalisé, ou « otp » pour le code 2FA actuel ;
+  - clic droit sur un élément › **Copier la référence**.
 - **Ligne de commande** :
-    - `coffre read`, `coffre run --env-file .env -- commande` (secrets masqués dans la sortie, `--no-masking` pour les programmes interactifs) et `coffre inject` (modèles `{{ coffre://… }}`) ;
-    - ces commandes demandent les secrets à **Coffre ouvert**, qui affiche une autorisation (option « Ne plus demander pendant 10 minutes »). Sans l'application ouverte, la ligne de commande demande le mot de passe maître ;
-    - le kit contient `coffre.exe` et « Installer la ligne de commande ».
-- **Plugins** : `coffre plugin init gh coffre://Personnel/GitHub`, puis `coffre gh …` injecte GH\_TOKEN, sans fichier de configuration en clair. 14 outils sont pris en charge : gh, glab, aws, az, npm, docker, openai, claude, stripe, hf, vercel, netlify, doctl, terraform.
+  - `coffre read`, `coffre run --env-file .env -- commande` (secrets masqués dans la sortie, `--no-masking` pour les programmes interactifs) et `coffre inject` (modèles `{{ coffre://… }}`) ;
+  - ces commandes demandent les secrets à **Coffre ouvert**, qui affiche une autorisation (option « Ne plus demander pendant 10 minutes »). Sans l'application ouverte, la ligne de commande demande le mot de passe maître ;
+  - le kit contient `coffre.exe` et « Installer la ligne de commande ».
+- **Plugins** : `coffre plugin init gh coffre://Personnel/GitHub`, puis `coffre gh …` injecte GH_TOKEN, sans fichier de configuration en clair. 14 outils sont pris en charge : gh, glab, aws, az, npm, docker, openai, claude, stripe, hf, vercel, netlify, doctl, terraform.
 - **Signature des commits Git** avec une clé SSH du coffre, via l'agent de Coffre (accord demandé à chaque signature). Elle se configure par `coffre git setup` ou par Réglages › Développeur › Configurer Git. Vérifié : `git verify-commit` et `ssh-keygen -Y verify` acceptent les signatures Ed25519, ECDSA et RSA.
 - **Sentinelle développeur** :
-    - repère les clés SSH privées sans phrase de passe dans \~/.ssh ;
-    - analyse un dossier de code à la recherche de secrets en clair : jetons GitHub, clés AWS, Stripe, OpenAI, Anthropic, Slack, Google, npm, clés privées, mots de passe dans les .env (valeurs masquées) ;
-    - aussi disponible par `coffre scan <dossier>`.
+  - repère les clés SSH privées sans phrase de passe dans ~/.ssh ;
+  - analyse un dossier de code à la recherche de secrets en clair : jetons GitHub, clés AWS, Stripe, OpenAI, Anthropic, Slack, Google, npm, clés privées, mots de passe dans les .env (valeurs masquées) ;
+  - aussi disponible par `coffre scan <dossier>`.
 - **Extension Firefox** (Firefox 128 et plus), dans le kit.
 - **Afficher en grand** : caractères géants numérotés (chiffres en bleu, symboles en rouge) dans une fenêtre épinglable au-dessus des autres, fermée au verrouillage.
 - **Clic droit dans la liste** : ouvrir, copier l'identifiant, le mot de passe ou le code 2FA, ouvrir le site, afficher en grand, copier la référence, favori, modifier, corbeille.
 - **Saisie automatique** depuis l'accès rapide (**Ctrl+Maj+Entrée**) : Coffre revient à l'application précédente et y tape l'identifiant, Tab, puis le mot de passe, sans passer par le presse-papiers.
 - **Page Profil** séparée des réglages :
-    - photo et nom, avec le bouton « Gérer le profil » ;
-    - carte **Identité** (adresse, téléphone, e-mail ; « Mettre à jour l'identité », « Changer ») ;
-    - carte **Moyen de paiement** (« Sélectionner » la carte par défaut). L'extension propose cette identité et cette carte en premier.
-    - La barre latérale affiche ta photo et ton nom en haut, et les coffres sous « COFFRES ».
+  - photo et nom, avec le bouton « Gérer le profil » ;
+  - carte **Identité** (adresse, téléphone, e-mail ; « Mettre à jour l'identité », « Changer ») ;
+  - carte **Moyen de paiement** (« Sélectionner » la carte par défaut). L'extension propose cette identité et cette carte en premier.
+  - La barre latérale affiche ta photo et ton nom en haut, et les coffres sous « COFFRES ».
 - **Invitations corrigées** : le code de partage n'est plus effacé du presse-papiers après 30 secondes, ce qui pouvait faire échouer une invitation avec « CODE ».
-    - Nouvelle fenêtre **Mon code de partage…** : copier, envoyer par e-mail ou enregistrer dans un fichier.
-    - Le code collé dans « Inviter » est vérifié aussitôt et affiche le nom et l'empreinte de la personne.
-    - Les erreurs de partage ont toutes un message clair.
+  - Nouvelle fenêtre **Mon code de partage…** : copier, envoyer par e-mail ou enregistrer dans un fichier.
+  - Le code collé dans « Inviter » est vérifié aussitôt et affiche le nom et l'empreinte de la personne.
+  - Les erreurs de partage ont toutes un message clair.
 - **Reporté après la 0.1.0** : déverrouillage par clé FIDO2 (YubiKey). Il passe par l'API WebAuthn native de Windows, avec des structures binaires qu'on ne peut pas valider sans clé physique ; une erreur ferait planter l'application.
 
 ## 0.0.8 — 13 novembre 2026
 
 **Diffuser et utiliser à plusieurs**
-
 - **Kit d'installation** fabriqué par `tools\release.ps1` sur le PC de l'éditeur. Il contient :
-    - `Installer Coffre.cmd`, qui approuve le certificat de l'éditeur (une seule autorisation Windows par ordinateur) puis installe ou met à jour le paquet MSIX signé ;
-    - une version portable de secours ;
-    - l'extension Chrome/Edge ;
-    - une notice LISEZ-MOI et le guide de démarrage.
+  - `Installer Coffre.cmd`, qui approuve le certificat de l'éditeur (une seule autorisation Windows par ordinateur) puis installe ou met à jour le paquet MSIX signé ;
+  - une version portable de secours ;
+  - l'extension Chrome/Edge ;
+  - une notice LISEZ-MOI et le guide de démarrage.
 - **Signature** : certificat auto-signé `CN=Erc` créé une fois dans le magasin de l'éditeur et réutilisé pour chaque version, afin que les mises à jour s'installent par-dessus. Les paquets sont horodatés quand Internet est disponible.
-- **Mises à jour** : refaire « Installer Coffre » avec le nouveau kit. Le coffre (Documents\\Coffre) et les réglages sont conservés. « Rechercher une mise à jour » l'explique, au lieu d'afficher une erreur.
+- **Mises à jour** : refaire « Installer Coffre » avec le nouveau kit. Le coffre (Documents\Coffre) et les réglages sont conservés. « Rechercher une mise à jour » l'explique, au lieu d'afficher une erreur.
 - **Guide de démarrage** dans l'application (bouton « Aide », menu ⋮, écran de verrouillage, Réglages › À propos) : installation, mot de passe maître et kit d'urgence, import, extension, coffres partagés à plusieurs.
 - **« Copier mon code de partage »** dans le menu ⋮, pour rejoindre un coffre partagé.
 - La feuille de route « Développeurs et confort » (FIDO2, signature Git, `coffre run`…) passe en 0.0.9.
@@ -390,50 +396,48 @@
 ## 0.0.7.1 — 12 novembre 2026
 
 **Interface repensée**
-
 - **Barre latérale claire**, gris très léger, à la place du bleu nuit. On y trouve :
-    - « Coffre ⋮ » en haut ;
-    - le sélecteur « Tous les coffres » suivi d'un séparateur ;
-    - Profil, Tous les éléments, Favoris, Sentinelle et Développeur (clés SSH et clés d'API) ;
-    - les coffres sous le nom du propriétaire, avec + pour en créer un ;
-    - les tags avec une icône verte.
+  - « Coffre ⋮ » en haut ;
+  - le sélecteur « Tous les coffres » suivi d'un séparateur ;
+  - Profil, Tous les éléments, Favoris, Sentinelle et Développeur (clés SSH et clés d'API) ;
+  - les coffres sous le nom du propriétaire, avec + pour en créer un ;
+  - les tags avec une icône verte.
 - **Barre d'outils** : ← →, champ « Rechercher dans tous les coffres » avec loupe, lien bleu « Aide » et bouton bleu « + Nouvel élément ».
 - **Liste** : groupes par mois (« NOVEMBRE 2026 »), triés par date de modification. Les tuiles affichent deux lettres sur fond pastel (« me », « Ed »), et la sélection est bleue avec du texte blanc.
 - **Fiche** : boutons « Partager » (envoi sécurisé) et « Modifier ». Les libellés violets sont plus petits et les champs plus compacts. Le pied « › Dernière modification lundi 9 novembre 2026 à 20:11:03 » se déplie.
 - **Sans sélection** : une illustration de coffre-fort en gris clair.
 - **« Que souhaitez-vous ajouter ? »** :
-    - recherche (catégories et services connus, par exemple « netflix ») ;
-    - six cartes : Connexion, Note sécurisée, Carte de crédit, Identité, Identifiants de l'API, Document ;
-    - « Plus de catégories » ;
-    - « Importer vos données dans Coffre ».
+  - recherche (catégories et services connus, par exemple « netflix ») ;
+  - six cartes : Connexion, Note sécurisée, Carte de crédit, Identité, Identifiants de l'API, Document ;
+  - « Plus de catégories » ;
+  - « Importer vos données dans Coffre ».
 - **Nouvel éditeur** :
-    - ← et ✕ en haut ; grande icône avec ▾ pour changer de catégorie, puis le titre ;
-    - carte de champs sans cadre, avec l'e-mail le plus utilisé proposé comme nom d'utilisateur ;
-    - sites web sur fond gris, avec « + ajouter un autre site web » et ⊖ pour retirer ;
-    - « + ajouter plus », pour l'e-mail, la 2FA et les champs personnalisés ;
-    - remarques, puis tags en pastilles avec « + Ajouter un tag » ;
-    - pied « propriétaire \| coffre ▾ » et bouton « Enregistrer » (Ctrl+S).
+  - ← et ✕ en haut ; grande icône avec ▾ pour changer de catégorie, puis le titre ;
+  - carte de champs sans cadre, avec l'e-mail le plus utilisé proposé comme nom d'utilisateur ;
+  - sites web sur fond gris, avec « + ajouter un autre site web » et ⊖ pour retirer ;
+  - « + ajouter plus », pour l'e-mail, la 2FA et les champs personnalisés ;
+  - remarques, puis tags en pastilles avec « + Ajouter un tag » ;
+  - pied « propriétaire | coffre ▾ » et bouton « Enregistrer » (Ctrl+S).
 - **Nouvel écran de verrouillage** :
-    - la barre latérale grise reste visible, vide, avec « Coffre ⋮ » ;
-    - au centre : le logo de Coffre, le champ « Entrez votre mot de passe » avec sa flèche bleue, et une ligne d'aide pour Windows Hello ;
-    - le menu ⋮ propose : ouvrir un autre coffre, créer un coffre, mot de passe oublié, mises à jour, aide, fermer (Ctrl+W) et quitter (Ctrl+Q). Les actions qui demandent un coffre ouvert y sont grisées.
+  - la barre latérale grise reste visible, vide, avec « Coffre ⋮ » ;
+  - au centre : le logo de Coffre, le champ « Entrez votre mot de passe » avec sa flèche bleue, et une ligne d'aide pour Windows Hello ;
+  - le menu ⋮ propose : ouvrir un autre coffre, créer un coffre, mot de passe oublié, mises à jour, aide, fermer (Ctrl+W) et quitter (Ctrl+Q). Les actions qui demandent un coffre ouvert y sont grisées.
 - **Confidentialité** : l'écran de verrouillage n'affiche plus de prénom, de photo, de nom de compte Windows ni de nom de fichier du coffre.
 
 ## 0.0.7 — 12 novembre 2026
 
 **Partager et protéger**
-
 - **Clé secrète** : clé aléatoire de 128 bits combinée au mot de passe maître (HKDF-SHA256). Une copie volée du fichier ne peut plus être attaquée par force brute. Elle est mémorisée sur l'appareil (DPAPI, compte Windows) et demandée une seule fois sur un nouvel ordinateur. Elle figure dans le kit d'urgence et se règle dans Réglages › Sécurité.
 - **Mode voyage** : les coffres non marqués « sûrs pour le voyage » sont retirés de l'ordinateur et placés dans une archive chiffrée (`.coffre-voyage`) à ranger ailleurs, puis réintégrés au retour.
-    - L'archive est vérifiée avant toute suppression.
-    - Les sauvegardes automatiques sont suspendues pendant le voyage, et les sauvegardes locales existantes peuvent être supprimées.
-    - Un bandeau s'affiche dans la barre latérale pendant le voyage.
+  - L'archive est vérifiée avant toute suppression.
+  - Les sauvegardes automatiques sont suspendues pendant le voyage, et les sauvegardes locales existantes peuvent être supprimées.
+  - Un bandeau s'affiche dans la barre latérale pendant le voyage.
 - **Envoi sécurisé nominatif** : destinataires nommés, chacun avec son propre code ; durée de 1 heure à 30 jours. Un historique des envois (sans leur contenu) est conservé.
 - **Qui a accès** dans chaque fiche : membres du coffre partagé et leurs rôles, plus les envois sécurisés. La fiche affiche aussi l'**historique des modifications** (date, auteur, appareil) avec restauration.
 - **Échéances** :
-    - Cartes, pièces d'identité (nouveau champ « Expiration de la pièce »), documents et clés d'API sont suivis. Les formats AAAA-MM-JJ et JJ/MM/AAAA sont acceptés.
-    - Une rubrique « Expire bientôt » apparaît dans la barre latérale.
-    - Une notification Windows est affichée au déverrouillage, au plus une fois par jour, et peut être désactivée.
+  - Cartes, pièces d'identité (nouveau champ « Expiration de la pièce »), documents et clés d'API sont suivis. Les formats AAAA-MM-JJ et JJ/MM/AAAA sont acceptés.
+  - Une rubrique « Expire bientôt » apparaît dans la barre latérale.
+  - Une notification Windows est affichée au déverrouillage, au plus une fois par jour, et peut être désactivée.
 - **Annuler** : un bouton « Annuler » apparaît pendant 6 secondes après un déplacement entre coffres ou une mise à la corbeille.
 - **Aperçu des pièces jointes** : images et fichiers texte s'ouvrent dans Coffre, sans copie en clair sur le disque.
 
@@ -442,7 +446,6 @@
 **Reporté à la 0.0.8** : déverrouillage par clé de sécurité FIDO2 (YubiKey, Titan). Il demande un module natif (API WebAuthn de Windows, extension hmac-secret) qui doit être testé sur du matériel réel.
 
 **Limites assumées (sans serveur)** :
-
 - Une page d'envoi déjà transmise ne peut pas être révoquée à distance. Son expiration est vérifiée par la page elle-même.
 - Un coffre protégé par une clé secrète ne s'ouvre plus avec Coffre 0.0.6 ou antérieur.
 
@@ -450,17 +453,24 @@
 
 ## 0.0.6 — 12 novembre 2026
 
-**Remplir plus vite** : accès rapide (Ctrl+Maj+Espace) ; remplissage des cartes bancaires et des identités dans Chrome et Edge ; identifiant sur deux pages ; générateur de noms d'utilisateur (mots, aléatoire, alias « +site ») ; questions de sécurité avec réponse générée ; catalogue de 90 services à la création d'un élément ; brouillons chiffrés conservés au verrouillage ; Sentinelle « Passkeys disponibles ». **Ligne de commande** : `coffre add` et `coffre generate --username`. **Tests** : 36 tests unitaires ; nouveau test de bout en bout `tests/e2e/forms.e2e.js` (cartes, identités, nom d'utilisateur, deux pages).
+**Remplir plus vite** : accès rapide (Ctrl+Maj+Espace) ; remplissage des cartes bancaires et des identités dans Chrome et Edge ; identifiant sur deux pages ; générateur de noms d'utilisateur (mots, aléatoire, alias « +site ») ; questions de sécurité avec réponse générée ; catalogue de 90 services à la création d'un élément ; brouillons chiffrés conservés au verrouillage ; Sentinelle « Passkeys disponibles ».
+**Ligne de commande** : `coffre add` et `coffre generate --username`.
+**Tests** : 36 tests unitaires ; nouveau test de bout en bout `tests/e2e/forms.e2e.js` (cartes, identités, nom d'utilisateur, deux pages).
 
 ## 0.0.5 — 12 novembre 2026
 
-**Interface** : nouvelle disposition : barre latérale bleu nuit (compte, Tous les éléments, Favoris, Sentinelle, coffres et tags repliables, Archives, Supprimés récemment) ; barre d'outils en haut (précédent/suivant, recherche, aide, « Nouvel élément ») ; liste avec filtre « Toutes les catégories », tri, groupes par lettre, étoile des favoris et sélection bleue ; fiche avec propriétaire et coffre (déplacement vers un autre coffre), grande icône, champs en carte aux libellés bleu-violet, robustesse à droite du mot de passe, code à usage unique « 553 • 740 » avec compte à rebours, adresses web et détails sous la carte. **Corrections** : compilation WinUI 3 (ScrollViewer scellé, conflits de noms), profil de lancement MSIX (`launchSettings.json`), déploiement activé dans la solution (x64 et ARM64), plantage au démarrage lié à la couleur d'accent, message d'erreur explicite si l'application ne peut pas démarrer.
+**Interface** : nouvelle disposition : barre latérale bleu nuit (compte, Tous les éléments, Favoris, Sentinelle, coffres et tags repliables, Archives, Supprimés récemment) ; barre d'outils en haut (précédent/suivant, recherche, aide, « Nouvel élément ») ; liste avec filtre « Toutes les catégories », tri, groupes par lettre, étoile des favoris et sélection bleue ; fiche avec propriétaire et coffre (déplacement vers un autre coffre), grande icône, champs en carte aux libellés bleu-violet, robustesse à droite du mot de passe, code à usage unique « 553 • 740 » avec compte à rebours, adresses web et détails sous la carte.
+**Corrections** : compilation WinUI 3 (ScrollViewer scellé, conflits de noms), profil de lancement MSIX (`launchSettings.json`), déploiement activé dans la solution (x64 et ARM64), plantage au démarrage lié à la couleur d'accent, message d'erreur explicite si l'application ne peut pas démarrer.
 
 ## 0.0.4 — 9 novembre 2026
 
 Première version native Windows 11 (WinUI 3, .NET 10, MSIX), qui remplace l'application Electron 2.x (ses coffres sont relus et convertis).
 
-**Indispensables** : remplissage automatique Chrome/Edge (icône dans les champs, enregistrement et mise à jour proposés, générateur, codes 2FA) ; kit d'urgence PDF et clé de récupération ; sauvegardes automatiques chiffrées et vérifiées ; tests automatisés Windows et Linux en CI. **Distribution** : paquet MSIX x64/ARM64, mises à jour automatiques par .appinstaller, signature en CI, extension prête pour le Chrome Web Store et Edge Add-ons, version portable. **Fonctions avancées** : pièces jointes chiffrées ; historique des versions ; imports 1Password, Bitwarden, KeePass, CSV ; clés SSH et agent SSH ; envoi sécurisé ; Sentinelle en continu. **Équipe et conformité** : stratégie d'organisation, journal d'activité exportable, accessibilité, anglais, modèles de documents juridiques. **Sécurité** : nouvelle hiérarchie de clés (format 3), écran exclu des captures, presse-papiers hors historique, ligne de commande.
+**Indispensables** : remplissage automatique Chrome/Edge (icône dans les champs, enregistrement et mise à jour proposés, générateur, codes 2FA) ; kit d'urgence PDF et clé de récupération ; sauvegardes automatiques chiffrées et vérifiées ; tests automatisés Windows et Linux en CI.
+**Distribution** : paquet MSIX x64/ARM64, mises à jour automatiques par .appinstaller, signature en CI, extension prête pour le Chrome Web Store et Edge Add-ons, version portable.
+**Fonctions avancées** : pièces jointes chiffrées ; historique des versions ; imports 1Password, Bitwarden, KeePass, CSV ; clés SSH et agent SSH ; envoi sécurisé ; Sentinelle en continu.
+**Équipe et conformité** : stratégie d'organisation, journal d'activité exportable, accessibilité, anglais, modèles de documents juridiques.
+**Sécurité** : nouvelle hiérarchie de clés (format 3), écran exclu des captures, presse-papiers hors historique, ligne de commande.
 
 ## 2.1.0 (Electron)
 

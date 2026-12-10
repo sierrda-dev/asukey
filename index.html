@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>asukey 0.3.0 — gestionnaire de mots de passe pour Windows 11</title>
+<title>asukey 0.3.1 — gestionnaire de mots de passe pour Windows 11</title>
 <style>
   :root { color-scheme: light dark; --accent: #1a6bd8; }
   body { font: 16px/1.55 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; }
@@ -14,9 +14,9 @@
 </style>
 </head>
 <body>
-<h1>asukey 0.3.0</h1>
+<h1>asukey 0.3.1</h1>
 <p class="sub">Gestionnaire de mots de passe local pour Windows 11, chiffré de bout en bout, sans compte en ligne.</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9PNJ014KZP63">Installer depuis le Microsoft Store</a><a class="btn" href="https://github.com/sierrda-dev/asukey/releases/download/v0.3.0/asukey-0.3.0-kit.zip">Télécharger le kit d'installation</a>
+<a class="btn" href="https://apps.microsoft.com/detail/9PNJ014KZP63">Installer depuis le Microsoft Store</a><a class="btn" href="https://github.com/sierrda-dev/asukey/releases/download/v0.3.1/asukey-0.3.1-kit.zip">Télécharger le kit d'installation</a>
 
 
 <section>
@@ -33,18 +33,39 @@
 <section>
 <h2>Nouveautés</h2>
 <ul>
-<li>&#201;cran de verrouillage et accueil : les anneaux anim&#233;s n&#39;occupent plus l&#39;interface en continu (pendant Windows Hello, l&#39;anneau tournait sur le fil de l&#39;interf…</li>
-<li>Th&#232;me de Windows suivi en direct : avec &#171; Comme Windows &#187;, asukey passe au clair ou au sombre en m&#234;me temps que Windows, sans red&#233;marrer (sur l&#39;&#233;cran de verr…</li>
-<li>Fond Mica : la fen&#234;tre principale prend le fond Mica des applications de Windows 11 (teinte du fond d&#39;&#233;cran), &#224; la place d&#39;Acrylique.</li>
-<li>Typographie : police de l&#39;interface d&#233;clar&#233;e pour toute l&#39;app (Segoe UI Variable), styles de texte de Fluent 2 ; liste, barre lat&#233;rale, bandeaux et notificat…</li>
-<li>Formes : quelques coins remis sur les rayons de Windows 11 (4 px pour les contr&#244;les, 8 px pour les cartes, pastilles rondes).</li>
-<li>Tous les &#233;crans sur l&#39;&#233;chelle de Windows 11 : &#233;diteur, fiche, accueil, &#233;cran de verrouillage, Sentinelle, profil, partage, r&#233;glages et dialogues utilisent le…</li>
-<li>Bandeaux natifs : les bandeaux d&#39;information (brouillon non enregistr&#233;, synchronisation, passkeys, partage…) sont des InfoBar de Windows, avec leurs ic&#244;nes e…</li>
-<li>Pastille d&#39;alertes de la barre lat&#233;rale : InfoBadge de Windows.</li>
-<li>Copie confirm&#233;e sur place : dans la fiche, &#171; Copier &#187; devient &#171; Copi&#233; &#187; en vert pendant 1,5 s, seulement si la copie a r&#233;ussi.</li>
-<li>Mouvement : le passage verrouill&#233; ↔ ouvert et le changement de page (Sentinelle, Profil, Partage, R&#233;glages) se font en fondu avec un l&#233;ger glissement ; la no…</li>
-<li>Fen&#234;tres de dialogue : deux largeurs au lieu de quatre (640 et 820 px).</li>
-<li>Recherche : le raccourci &#171; Ctrl+F &#187; s&#39;affiche comme une touche de clavier.</li>
+<li>Nouvel &#233;cran de d&#233;marrage : la premi&#232;re configuration ressemble d&#233;sormais au reste d&#39;asukey. Une seule surface Mica, claire ou sombre comme Windows, &#224; la pla…</li>
+<li>Rep&#232;re d&#39;&#233;tape : &#171; &#201;tape 2 sur 4 &#183; Mot de passe ma&#238;tre &#187; et quatre traits en haut de chaque &#233;tape (profil, mot de passe ma&#238;tre, protection, bien d&#233;marrer) ;…</li>
+<li>Mot de passe ma&#238;tre : jauge de solidit&#233; en quatre segments, avec le niveau et le temps estim&#233; dans la m&#234;me couleur.</li>
+<li>Protection : le kit d&#39;urgence et Windows Hello sur une m&#234;me carte, chacun avec son bouton ; le r&#233;sultat s&#39;affiche &#224; la place de la description.</li>
+<li>Plus rien ne tourne en continu pendant la configuration (aurore, &#233;toiles et anneaux retir&#233;s) : seule la coche de &#171; Ton coffre est cr&#233;&#233; &#187; s&#39;anime, une fois.</li>
+<li>Textes de la configuration raccourcis (23 anciens textes retir&#233;s, 20 nouveaux traduits en anglais).</li>
+<li>Liste des &#233;l&#233;ments : s&#233;lection en trois &#233;tats, comme dans les listes de Windows. D&#232;s que le bouton de la souris s&#39;enfonce, la ligne prend la couleur d&#39;accent…</li>
+<li>S&#233;paration liste | fiche : un trait net s&#233;pare la liste de la fiche (presque noir en sombre, gris en clair).</li>
+<li>Barre de d&#233;filement fine : dans la liste, la barre lat&#233;rale, la fiche, l&#39;&#233;diteur, la Sentinelle, le partage, le profil, les r&#233;glages et la recherche rapide,…</li>
+<li>Emplacement d&#39;un &#233;l&#233;ment : le propri&#233;taire et le coffre forment une seule &#233;tiquette sans fond en haut de la fiche, aux m&#234;mes coins que &#171; Modifier &#187; et &#171; ⋯ &#187;.…</li>
+<li>D&#233;placer vers un autre coffre : &#171; D&#233;placer &#187; affiche, dans le panneau &#171; Emplacement &#187; lui-m&#234;me, &#171; D&#233;placer cet &#233;l&#233;ment dans : &#187; avec une recherche et la list…</li>
+<li>Nouvel &#233;l&#233;ment : la fen&#234;tre &#171; Que souhaites-tu ajouter ? &#187; prend un fond l&#233;g&#232;rement teint&#233; de la couleur d&#39;accent ; les cartes de cat&#233;gories s&#39;encadrent d&#39;ac…</li>
+<li>Barre lat&#233;rale repliable : un bouton de volet, &#224; c&#244;t&#233; du ⋮, masque la barre lat&#233;rale en la faisant glisser vers la gauche ; la liste prend la place et affich…</li>
+<li>Pastilles plus lisibles : le nombre d&#39;alertes de la barre lat&#233;rale passe sur une pastille rouge fonc&#233; plus grande, chiffre blanc en gras ; la robustesse d&#39;un…</li>
+<li>Synchronisation avec Dropbox : connexion directe par le navigateur, comme OneDrive et Google Drive, sans application &#224; installer. asukey n&#39;a acc&#232;s qu&#39;&#224; son d…</li>
+<li>Synchronisation WebDAV : Nextcloud, ownCloud, kDrive, pCloud, Koofr, NAS Synology ou QNAP, avec l&#39;adresse WebDAV, l&#39;identifiant et un mot de passe d&#39;applicat…</li>
+<li>Liste et fiche plus blanches : sur le fond Mica, la couche de la liste et de la fiche est presque opaque (94 % en clair, 70 % en sombre, au lieu de 50 % et 3…</li>
+<li>Texte un peu plus grand : l&#233;gendes &#224; 13 px et texte courant &#224; 15 px (au lieu de 12 et 14), barre lat&#233;rale &#224; 16 px ; boutons, champs et menus suivent. Les tit…</li>
+<li>Fiche : &#171; Modifier &#187; et &#171; ⋯ &#187; deviennent des boutons discrets comme &#171; Partager &#187; (ic&#244;ne et texte, sans fond ni contour, survol seulement).</li>
+<li>Toutes les cat&#233;gories : nouvelle ic&#244;ne (pile de calques dans la couleur d&#39;accent) &#224; la place de la grille de quatre carr&#233;s.</li>
+<li>Nouvelles ic&#244;nes : tout asukey passe au jeu d&#39;ic&#244;nes Lucide (licence ISC, mention dans &#192; propos), au trait fin et arrondi, &#224; la place de Segoe Fluent Icons.…</li>
+<li>S&#233;curit&#233; de connexion : dans la fiche d&#39;un identifiant, un seul bloc compact sur une ligne : une jauge &#224; trois segments (mot de passe, 2FA, cl&#233; d&#39;acc&#232;s), le…</li>
+<li>Fiche plus lisible : libell&#233;s des champs en indigo au-dessus de leur valeur ; la carte ne garde que l&#39;identifiant, le mot de passe et le code 2FA, les sites…</li>
+<li>Aide : lien texte &#171; Aide &#187; dans la couleur d&#39;accent, &#224; la place du bouton rond &#171; ? &#187;.</li>
+<li>Nettet&#233; : les ic&#244;nes sont ramen&#233;es &#224; des tailles paires (10, 12, 14, 16, 20, 24…) ; les tailles impaires ou fractionnaires (13, 15, 18 px…) les rendaient flo…</li>
+<li>Recherche sans accents : &#171; ecole &#187; trouve &#171; &#201;cole &#187;, dans la liste, la recherche rapide et &#171; Nouvel &#233;l&#233;ment &#187;.</li>
+<li>Fen&#234;tre : asukey rouvre &#224; la m&#234;me taille, &#224; la m&#234;me place et agrandie si elle l&#39;&#233;tait (taille par d&#233;faut au centre si l&#39;&#233;cran a &#233;t&#233; d&#233;branch&#233;).</li>
+<li>Liste vide : boutons &#171; Nouvel &#233;l&#233;ment &#187; et &#171; Importer &#187; directement sous le message.</li>
+<li>&#201;cran de verrouillage : le menu ⋮ ne montre plus les cinq actions gris&#233;es qui demandaient le coffre ouvert.</li>
+<li>Tutoiement partout : les quatre derniers textes au &#171; vous &#187; (nouvel &#233;l&#233;ment, remarques) passent au &#171; tu &#187;.</li>
+<li>Nouveau bleu d&#39;asukey : #0570EB par d&#233;faut, toujours r&#233;glable dans R&#233;glages › Apparence. Le m&#234;me bleu partout, en clair comme en sombre : boutons d&#39;accent (&#171;…</li>
+<li>Liste publique des sites &#224; cl&#233;s d&#39;acc&#232;s : en plus du catalogue int&#233;gr&#233;, asukey utilise la liste communautaire de passkeys.2fa.directory (2factorauth, licence…</li>
+<li>Compilation sans avertissement CsWinRT1032 : les listes de champs (FieldDefs), le choix d&#39;un dossier synchronis&#233; et deux listes vides utilisent des tableaux…</li>
 </ul>
 </section>
 

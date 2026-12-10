@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -33,8 +33,9 @@
   <tr><td>Vérification des fuites</td><td>api.pwnedpasswords.com</td><td>5 premiers caractères de l'empreinte SHA-1 de chaque mot de passe (k-anonymat) : le mot de passe ne quitte jamais l'ordinateur</td><td>désactivée par défaut</td></tr>
   <tr><td>Mises à jour (version téléchargée sur ce site)</td><td>sierrda-dev.github.io</td><td>aucune donnée personnelle (adresse IP vue par GitHub)</td><td>une fois par jour, désactivable ; aucune dans la version du Microsoft Store</td></tr>
   <tr><td>Logos des sites</td><td>chaque site enregistré dans un identifiant, directement (sans service tiers)</td><td>aucune donnée du coffre : seulement la demande de la page d'accueil et de l'icône du site (adresse IP vue par le site)</td><td>activé par défaut, désactivable (Réglages › Apparence)</td></tr>
+  <tr><td>Sites qui acceptent les clés d'accès</td><td>passkeys-api.2fa.directory (liste publique de 2factorauth, CC BY 4.0)</td><td>rien : la liste entière, la même pour tout le monde, est téléchargée au plus une fois par semaine ; la comparaison avec tes sites se fait sur l'ordinateur</td><td>activé par défaut, désactivable (Réglages › Confidentialité)</td></tr>
   <tr><td>Extension du navigateur</td><td>127.0.0.1 (ton ordinateur)</td><td>adresse du site visité, identifiants demandés</td><td>après association</td></tr>
-  <tr><td>Synchronisation directe avec OneDrive, Google Drive ou pCloud</td><td>le service que tu choisis (Microsoft, Google, pCloud)</td><td>le fichier du coffre, déjà chiffré (et ses pièces jointes chiffrées) : le service ne peut pas le lire. Les jetons de connexion restent sur ton ordinateur, protégés par Windows (DPAPI)</td><td>seulement si tu connectes un compte (Réglages › Synchronisation) ; déconnexion à tout moment</td></tr>
+  <tr><td>Synchronisation directe avec OneDrive, Google Drive, Dropbox ou un serveur WebDAV</td><td>le service que tu choisis (Microsoft, Google, Dropbox, ou le serveur WebDAV dont tu donnes l'adresse)</td><td>le fichier du coffre, déjà chiffré (et ses pièces jointes chiffrées) : le service ne peut pas le lire. Les jetons de connexion et le mot de passe WebDAV restent sur ton ordinateur, protégés par Windows (DPAPI)</td><td>seulement si tu connectes un compte (Réglages › Synchronisation) ; déconnexion à tout moment</td></tr>
 </table>
 
 <h2>Partage de coffres et accès d'urgence</h2>
