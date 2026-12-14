@@ -7,12 +7,14 @@
                   "Alias e-mail : une adresse différente pour chaque site, créée chez SimpleLogin, addy.io ou Fastmail et transférée vers ta boîte. Réglages › Générateur › Serv…",
                   "Confirmation avant d\u0027abandonner une saisie : fermer l\u0027éditeur (✕, Échap ou ←) après avoir modifié quelque chose demande « Abandonner tes modifications ? » av…",
                   "Fenêtre étroite : asukey s\u0027utilise maintenant dans une fenêtre de 520 px de large (ancrée sur un côté de l\u0027écran). Sous 1 000 px, la barre latérale se masque…",
-                  "Extension : version 0.4.1 (Chrome, Edge, Firefox), qui ajoute « Créer un alias e-mail »."
+                  "Extension : version 0.4.1 (Chrome, Edge, Firefox), qui ajoute « Créer un alias e-mail ».",
+                  "Connexion avec le navigateur : si une autre copie d\u0027asukey (par exemple la version installée) occupe déjà la connexion, asukey le signale, puis la reprend dè…",
+                  "Extension, deux gestionnaires à la fois : quand un autre gestionnaire de mots de passe (une autre extension) est repéré dans une page, la fenêtre de l\u0027extens…"
               ],
     "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.1/asukey-0.4.1-kit.zip",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
     "sha256":  {
-                   "asukey-0.4.1-kit.zip":  "c17ab1cd322087043758558214bb3fa99e838db56ac2afc997d2575aa92f5694"
+                   "asukey-0.4.1-kit.zip":  "d8ad8aa0376f2afd0e9f730ef406ca0db9f939b32339c1d4786bf357def70ccf"
                }
 }
