@@ -1,5 +1,39 @@
 ﻿# Journal des versions
 
+## 0.4.1
+
+- **Sécurité de connexion redessinée** : dans la fiche d'un identifiant, le bloc montre trois étapes reliées, mot de passe, 2FA et clé d'accès. Une étape configurée prend sa couleur (orange, jaune, vert) avec une coche, une étape absente reste un cercle gris en pointillé. Quand le site accepte ce qui manque, l'étape à ajouter devient un cercle bleu avec un « + » sur lequel on clique (la clé d'accès d'abord, sinon la 2FA ; clic droit : « Ne plus proposer »). Au niveau maximal, rien n'est proposé. Le titre du bloc ouvre toujours le détail.
+- **Déverrouillage par clé de sécurité** : une YubiKey ou une autre clé FIDO2 déverrouille asukey, en plus du mot de passe maître et de Windows Hello. Réglages › Sécurité › Clés de sécurité : « Ajouter une clé… », puis Windows demande d'insérer la clé, de saisir son code PIN et de la toucher. Sur l'écran de verrouillage, « Déverrouiller avec une clé de sécurité ». Plusieurs clés possibles (une de secours conseillée) ; le mot de passe maître reste demandé tous les 14 jours, comme pour Windows Hello. La clé doit gérer l'extension FIDO2 hmac-secret (YubiKey 5, Security Key, la plupart des clés FIDO2 récentes).
+- **Alias e-mail** : une adresse différente pour chaque site, créée chez SimpleLogin, addy.io ou Fastmail et transférée vers ta boîte. Réglages › Générateur › Service d'alias e-mail, avec le jeton d'API du service (chiffré par Windows). Dans l'éditeur, « Nouvel alias » dans le générateur de nom d'utilisateur et un bouton à côté du champ e-mail ; dans le navigateur, « Créer un alias e-mail » dans la liste sous le champ d'un formulaire d'inscription. Seul le nom du site est envoyé au service. Serveur auto-hébergé possible (SimpleLogin, addy.io).
+- **Confirmation avant d'abandonner une saisie** : fermer l'éditeur (✕, Échap ou ←) après avoir modifié quelque chose demande « Abandonner tes modifications ? » avec Abandonner, Continuer la saisie ou Enregistrer. Rien n'est demandé si rien n'a changé.
+- **Fenêtre étroite** : asukey s'utilise maintenant dans une fenêtre de 520 px de large (ancrée sur un côté de l'écran). Sous 1 000 px, la barre latérale se masque d'elle-même ; sous 720 px, la liste et la fiche s'affichent l'une après l'autre, avec « ← Liste » (ou Échap) pour revenir, et la barre du haut se resserre. Les réglages, l'éditeur et les cartes de réglage s'adaptent aussi.
+- **Extension** : version 0.4.1 (Chrome, Edge, Firefox), qui ajoute « Créer un alias e-mail ».
+
+## 0.4.0
+
+- **Export pour KeePass (.kdbx)** : un coffre s'exporte en fichier KeePass 4 chiffré (ChaCha20, Argon2id) protégé par un mot de passe à part (10 caractères au moins). Identifiants, codes 2FA, notes, étiquettes, champs personnalisés et **passkeys** (format de KeePassXC) ; les autres catégories gardent leurs champs. Les pièces jointes ne sont pas exportées.
+- **Format d'échange CXF** : export et import au format standard de la FIDO Alliance (identifiants, passkeys, codes 2FA, cartes, Wi-Fi, identités, clés d'API, notes). L'export n'est pas chiffré : comme le CSV, il disparaît si la stratégie d'organisation interdit les exports en clair.
+- **Import Proton Pass** (export .zip ou .json non chiffré) : identifiants, alias, cartes, identités, Wi-Fi, clés SSH, champs personnalisés et favoris.
+- **Import KeePass** : récupère aussi les étiquettes, les passkeys enregistrées par KeePassXC et les catégories d'un fichier exporté par asukey.
+- **Alerte de site trompeur** : sur un site qui imite un site enregistré (lettres qui se ressemblent, faute de frappe, nom d'un site glissé dans l'adresse), l'extension prévient avant de remplir ou d'enregistrer. « C'est le bon site » le retient ; « Aller sur … » ouvre le vrai site. Tout se vérifie dans asukey, rien ne part sur Internet.
+- **Règles de mot de passe des sites** : le générateur de l'extension respecte les règles connues de près de 500 sites et l'attribut `passwordrules` des formulaires (longueur, caractères exigés ou interdits).
+- **Changer le mot de passe sur le site** : depuis la Sentinelle et le menu d'un identifiant, asukey ouvre directement la page de changement du site (liste de près de 1 000 sites, sinon l'adresse standard `/.well-known/change-password`).
+- Listes de règles et de pages : projet password-manager-resources d'Apple (licence MIT), crédité dans À propos ; `tools/apple/update.py` les met à jour.
+- **Icône dans les champs** : chaque champ de connexion de la page porte le logo d'asukey (grisé quand asukey est verrouillé), sans attendre de cliquer dedans.
+- **Liste sous le champ** : tes identifiants pour le site s'affichent sous le champ dès que tu cliques dedans, comme une auto-complétion. La liste se resserre pendant la saisie de l'identifiant ; ↓ ↑ et Entrée la parcourent, Échap la ferme. Sur un formulaire d'inscription, elle propose de générer le mot de passe (selon les règles du site) et le nom d'utilisateur. Désactivable dans Réglages › Navigateur (l'icône reste).
+- **Déverrouiller depuis le navigateur** : si asukey est verrouillé, la liste propose « Déverrouiller ». asukey lance aussitôt Windows Hello (ou attend le mot de passe maître), puis rend la main au navigateur, où les identifiants attendent déjà sous le champ. L'écran de verrouillage indique quel site attend.
+- **Enregistrement plus fluide** : « Déverrouiller et enregistrer » lance lui aussi Windows Hello et revient au navigateur ; nouveau choix « Jamais pour ce site », retenu dans asukey même verrouillé (liste et « Tout réautoriser » dans Réglages › Navigateur).
+- **Association en un clic** : plus besoin de recopier un code. Dans l'extension, « Connecter à asukey » fait passer asukey devant avec « Autoriser ce navigateur ? » ; l'extension officielle des boutiques est reconnue, les autres sont signalées. Une seule demande à la fois, et une pause après un refus. Si la fenêtre de l'extension s'est fermée entre-temps, l'association se termine à sa prochaine ouverture. Le code d'association reste possible (« J'ai un code d'association »).
+- **Extension au style de l'app** : mêmes couleurs qu'asukey en clair et en sombre (bleu #0570EB plein sur les boutons et la sélection), arrondis de 4 px pour les boutons et 8 px pour les cartes et les fenêtres, titres en gras, icônes Lucide, nouveau logo dans les fenêtres affichées sur les pages.
+- **Fenêtre de l'extension verrouillée** : « Déverrouiller » lance Windows Hello dans asukey, puis la fenêtre se rouvre toute seule avec tes identifiants (Chrome et Edge récents ; ailleurs, un clic sur l'icône suffit).
+- **Icône de la barre d'outils** : le nombre d'identifiants pour le site ouvert s'affiche dessus ; l'info-bulle dit si asukey est verrouillé, pas lancé ou pas associé (« ! » rouge tant que le navigateur n'est pas associé).
+- **Extension** : version 0.4.0 (Chrome, Edge, Firefox).
+
+## 0.3.2
+
+- **Nouveau logo** : une grande serrure bleue et violette sur une tuile blanche, qui remplit toute l'icône. Dans la barre des tâches, l'Alt+Tab et la barre de titre, la serrure colorée s'affiche seule et remplit toute la hauteur : elle se voit aussi bien sur une barre claire que sombre, même en 16 px. L'écran de verrouillage, l'écran de démarrage et la page À propos l'affichent aussi.
+- **Fiche vide** : quand rien n'est sélectionné, la serrure du logo s'affiche seule, en grand et en transparence, à la place de l'ancienne illustration. La barre de titre montre aussi la serrure seule, sans tuile.
+
 ## 0.3.1
 
 - **Nouvel écran de démarrage** : la première configuration ressemble désormais au reste d'asukey. Une seule surface Mica, claire ou sombre comme Windows, à la place du panneau spatial ; une colonne centrée, mise en page comme l'écran de verrouillage, avec le logo d'asukey ; les promesses, la protection et « Bien démarrer » dans des cartes au style des Réglages.
