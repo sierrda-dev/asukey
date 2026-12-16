@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/epilogue.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script>
   (function () {
     var t = null;
@@ -143,99 +143,107 @@
 <main id="contenu">
 <section class="hero" aria-labelledby="titre">
   <div class="hero-aura" aria-hidden="true"></div>
+  <div class="hero-mesh" aria-hidden="true"></div>
   <div class="hero-copy">
     <img class="hero-logo" src="/img/logo.png?v=2" alt="" width="96" height="96" fetchpriority="high">
     <p class="brand-mark">asukey</p>
     <h1 id="titre">Vos mots de passe restent chez vous.</h1>
-    <p class="lead">Gestionnaire de mots de passe open source. Gratuit à vie. Sans compte, sans abonnement, sans serveur.</p>
+    <p class="lead">Coffre local, open source, sans serveur. Gratuit à vie — pas de compte cloud à pirater.</p>
     <div class="actions">
-      <a class="btn btn--primary btn--store" href="https://apps.microsoft.com/detail/9PNJ014KZP63" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8.5" height="8.5"/><rect x="12.5" y="3" width="8.5" height="8.5"/><rect x="3" y="12.5" width="8.5" height="8.5"/><rect x="12.5" y="12.5" width="8.5" height="8.5"/></svg><span class="two"><small>Obtenir sur le</small>Microsoft Store</span></a>
-      <a class="btn" href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>Code source</a>
-    </div>
-    <p class="hero-meta">Windows 11 · Chrome, Edge, Firefox · Android bientôt · Licence GPLv3</p>
-  </div>
-</section>
-
-<section id="plateformes" class="container sec split reveal" aria-labelledby="t-plateformes">
-  <div class="split-text">
-    <h2 id="t-plateformes">Une app native sur chaque appareil.</h2>
-    <p>asukey n’est pas un site web emballé dans une fenêtre. Sur <strong>Windows 11</strong>, l’app est écrite en WinUI 3 et reprend les matériaux et les animations du système. Sur <strong>Android</strong>, elle suit Material 3 et les couleurs de votre fond d’écran.</p>
-    <p>Toutes les versions partagent le même cœur de chiffrement et le même format de coffre. Une passkey créée sur le téléphone sert sur le PC, et inversement. Synchronisez par <strong>OneDrive, Google Drive, Dropbox ou WebDAV</strong>, ou gardez tout en local.</p>
-  </div>
-  <div class="split-body">
-    <ul class="stack-list platforms">
-      <li><div><h3>Windows 11</h3><p>Application native, mises à jour automatiques par le Microsoft Store.</p></div><span class="tag tag--on">Disponible</span></li>
-      <li><div><h3>Chrome, Edge, Firefox</h3><p>Extension de remplissage, reliée à l’application Windows.</p></div><span class="tag tag--on">Disponible</span></li>
-      <li><div><h3>Android</h3><p>Remplissage dans les apps et les navigateurs, passkeys, empreinte ou visage.</p></div><span class="tag tag--beta">Bêta fermée bientôt</span></li>
-      <li><div><h3>Mac et iPhone</h3><p>En développement. Suivez leur avancement dans la <a href="#feuille-de-route">feuille de route</a>.</p></div><span class="tag">En cours</span></li>
-    </ul>
-    <div class="actions">
-      <a class="btn btn--primary btn--store" href="https://apps.microsoft.com/detail/9PNJ014KZP63" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8.5" height="8.5"/><rect x="12.5" y="3" width="8.5" height="8.5"/><rect x="3" y="12.5" width="8.5" height="8.5"/><rect x="12.5" y="12.5" width="8.5" height="8.5"/></svg><span class="two"><small>Obtenir sur le</small>Microsoft Store</span></a>
-      <a class="btn" href="https://github.com/sierrda-dev/asukey/releases/latest" rel="noopener noreferrer" target="_blank">Kit d’installation Windows</a>
+      <a class="btn btn--primary btn--store" href="https://apps.microsoft.com/detail/9PNJ014KZP63" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8.5" height="8.5"/><rect x="12.5" y="3" width="8.5" height="8.5"/><rect x="3" y="12.5" width="8.5" height="8.5"/><rect x="12.5" y="12.5" width="8.5" height="8.5"/></svg><span class="two"><small>Installer depuis le</small>Microsoft Store</span></a>
+      <a class="btn" href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>Voir sur GitHub</a>
     </div>
   </div>
 </section>
 
-<section id="android" class="container sec reveal" aria-labelledby="t-android">
-  <div class="beta">
-    <div class="beta-text">
-      <p class="beta-label">Bêta fermée</p>
-      <h2 id="t-android">asukey arrive sur Android.</h2>
-      <p>Votre coffre dans la poche : identifiants proposés au-dessus du clavier, passkeys avec le gestionnaire d’identifiants d’Android 14, codes 2FA, Sentinelle et générateur. Le déverrouillage se fait par empreinte ou visage, et la clé reste dans la puce de sécurité du téléphone.</p>
-      <p>Avant Google Play, une bêta fermée ouvre bientôt pour un petit groupe de testeurs. Il faut Android 11 ou plus récent.</p>
+<aside class="trust" aria-label="Preuves">
+  <div class="container trust-row">
+    <p><strong>GPLv3</strong> · code public</p>
+    <p><strong>Sans serveur</strong> · rien à pirater chez nous</p>
+    <p><strong>Windows 11</strong> · Chrome, Edge, Firefox</p>
+    <p><a href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank">github.com/sierrda-dev/asukey-app</a></p>
+  </div>
+</aside>
+
+<section id="securite" class="river river--azure reveal" aria-labelledby="t-local">
+  <div class="container river-grid">
+    <div class="river-copy">
+      <p class="pain">Problème</p>
+      <h2 id="t-local">Vos secrets ne devraient pas vivre chez un tiers.</h2>
+      <p>Les gestionnaires en ligne gardent les coffres sur leurs serveurs. Même chiffrés, ils deviennent une cible. asukey n’a pas de serveur : le coffre est un fichier sur <strong>vos</strong> appareils.</p>
+      <p>Si vous synchronisez, il part déjà chiffré vers <strong>votre</strong> OneDrive, Google Drive, Dropbox ou WebDAV — jamais vers nous.</p>
+    </div>
+    <figure class="river-viz viz-vault" aria-hidden="true">
+      <div class="viz-vault__ring"></div>
+      <div class="viz-vault__core"><span></span><span></span><span></span></div>
+      <figcaption class="viz-caption">Coffre local</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="open-source" class="river river--indigo river--flip reveal" aria-labelledby="t-oss">
+  <div class="container river-grid">
+    <div class="river-copy">
+      <p class="pain">Preuve</p>
+      <h2 id="t-oss">La confiance ne se décrète pas. Elle se lit.</h2>
+      <p>Un gestionnaire de mots de passe demande votre confiance. Avec asukey, vous n’avez pas à nous croire sur parole : <strong>tout le code est public</strong>, sous licence GPLv3.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="mailto:hello@asukey.com?subject=B%C3%AAta%20Android%20asukey">Rejoindre la bêta Android</a>
+        <a class="btn btn--primary" href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank">Lire le code</a>
+        <a class="btn" href="https://github.com/sierrda-dev/asukey-app/blob/main/docs/SECURITY.md" rel="noopener noreferrer" target="_blank">Signaler une faille</a>
       </div>
     </div>
-    <ul class="beta-list">
-      <li><h3>Remplissage automatique</h3><p>Dans les apps et les navigateurs, avec alerte de site trompeur.</p></li>
-      <li><h3>Passkeys</h3><p>Créées et utilisées depuis le coffre, au même format que sur Windows.</p></li>
-      <li><h3>Même coffre</h3><p>Ouvrez le coffre de votre PC par votre propre cloud.</p></li>
-      <li><h3>Material You</h3><p>Couleurs d’asukey ou de votre fond d’écran, clair ou sombre.</p></li>
+    <figure class="river-viz viz-code" aria-hidden="true">
+      <pre class="viz-code__block"><code><span class="k">fn</span> <span class="f">unlock</span>(vault) {
+  key = <span class="c">kdf</span>(master);
+  <span class="k">return</span> decrypt(vault, key);
+}</code></pre>
+      <figcaption class="viz-caption">Auditable · GPLv3</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="plateformes" class="river river--mist reveal" aria-labelledby="t-plateformes">
+  <div class="container river-grid">
+    <div class="river-copy">
+      <p class="pain">Réponse</p>
+      <h2 id="t-plateformes">Une app native, un même coffre.</h2>
+      <p>Pas un site emballé dans une fenêtre. WinUI 3 sur Windows 11, Material 3 sur Android. Passkeys, 2FA et Sentinelle suivent le coffre d’un appareil à l’autre.</p>
+      <ul class="stack-list platforms">
+        <li><div><h3>Windows 11</h3><p>Native, mises à jour via le Microsoft Store.</p></div><span class="tag tag--on">Disponible</span></li>
+        <li><div><h3>Chrome, Edge, Firefox</h3><p>Extension reliée à l’app Windows.</p></div><span class="tag tag--on">Disponible</span></li>
+        <li><div><h3>Android</h3><p>Remplissage, passkeys, biométrie.</p></div><span class="tag tag--beta">Bêta bientôt</span></li>
+        <li><div><h3>Mac et iPhone</h3><p>En cours — voir la <a href="#feuille-de-route">feuille de route</a>.</p></div><span class="tag">En cours</span></li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn--primary btn--store" href="https://apps.microsoft.com/detail/9PNJ014KZP63" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8.5" height="8.5"/><rect x="12.5" y="3" width="8.5" height="8.5"/><rect x="3" y="12.5" width="8.5" height="8.5"/><rect x="12.5" y="12.5" width="8.5" height="8.5"/></svg><span class="two"><small>Obtenir sur le</small>Microsoft Store</span></a>
+        <a class="btn" href="https://github.com/sierrda-dev/asukey/releases/latest" rel="noopener noreferrer" target="_blank">Kit Windows</a>
+      </div>
+    </div>
+    <figure class="river-viz viz-devices" aria-hidden="true">
+      <div class="viz-devices__pc"></div>
+      <div class="viz-devices__phone"></div>
+      <div class="viz-devices__arc"></div>
+      <figcaption class="viz-caption">Même format de coffre</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="android" class="breakout reveal" aria-labelledby="t-android">
+  <div class="container breakout-in">
+    <div class="breakout-copy">
+      <p class="beta-label">Bêta fermée</p>
+      <h2 id="t-android">asukey dans la poche.</h2>
+      <p>Remplissage au-dessus du clavier, passkeys Android 14, empreinte ou visage. La clé reste dans la puce du téléphone. Android 11+.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:hello@asukey.com?subject=B%C3%AAta%20Android%20asukey">Rejoindre la bêta</a>
+      </div>
+    </div>
+    <ul class="breakout-list">
+      <li><h3>Remplissage</h3><p>Apps et navigateurs, alerte de site trompeur.</p></li>
+      <li><h3>Passkeys</h3><p>Même format que sur Windows.</p></li>
+      <li><h3>Sync</h3><p>Le coffre du PC via votre cloud.</p></li>
+      <li><h3>Material You</h3><p>Couleurs asukey ou du fond d’écran.</p></li>
     </ul>
-  </div>
-</section>
-
-<section id="open-source" class="container sec split reveal" aria-labelledby="t-oss">
-  <div class="split-text">
-    <h2 id="t-oss">Open source. Vérifiez par vous-même.</h2>
-    <p>Un gestionnaire de mots de passe demande votre confiance. Avec asukey, vous n’avez pas à nous croire sur parole : <strong>tout le code est public</strong>, sous licence GPLv3.</p>
-    <p>Lisez comment votre coffre est chiffré, compilez l’application vous-même, signalez une faille. Les tests automatiques tournent à chaque modification, sous vos yeux.</p>
-    <div class="actions">
-      <a class="btn btn--primary" href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>Voir le code sur GitHub</a>
-      <a class="btn" href="https://github.com/sierrda-dev/asukey-app/blob/main/docs/SECURITY.md" rel="noopener noreferrer" target="_blank">Signaler une faille</a>
-    </div>
-  </div>
-  <div class="split-body">
-    <dl class="oss">
-      <div><dt>Licence</dt><dd>GNU GPL v3. Le code reste libre, y compris ses versions modifiées.</dd></div>
-      <div><dt>Ce qui est publié</dt><dd>L’app Windows, l’extension navigateur, l’app Android et le cœur de chiffrement qu’elles partagent.</dd></div>
-      <div><dt>Tests</dt><dd>Lancés automatiquement sur Windows, macOS et Linux, et visibles par tous.</dd></div>
-      <div><dt>Dépôt</dt><dd><a href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank">github.com/sierrda-dev/asukey-app</a></dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="securite" class="container sec reveal" aria-labelledby="t-securite">
-  <div class="sec-head">
-    <h2 id="t-securite">Pas de serveur, donc rien à pirater chez nous.</h2>
-    <div class="cols">
-      <p>Votre coffre est un fichier chiffré sur votre appareil. Il ne le quitte que si vous le synchronisez, et il part déjà chiffré vers votre propre OneDrive, Google Drive ou Dropbox.</p>
-      <p>Sentinelle signale les mots de passe faibles, réutilisés ou exposés. Le kit d’urgence vous permet de retrouver l’accès si vous oubliez votre mot de passe principal.</p>
-    </div>
-  </div>
-  <div class="tbl">
-    <table class="cmp">
-      <caption class="visually-hidden">Comparaison entre asukey et un gestionnaire de mots de passe en ligne</caption>
-      <thead><tr><th scope="col"><span class="visually-hidden">Critère</span></th><th scope="col">asukey</th><th scope="col">Gestionnaire en ligne</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Où est le coffre</th><td class="us">Sur vos appareils</td><td>Sur les serveurs de l’éditeur</td></tr>
-        <tr><th scope="row">Compte en ligne</th><td class="us">Aucun</td><td>Obligatoire</td></tr>
-        <tr><th scope="row">Synchronisation</th><td class="us">Par votre propre cloud, si vous le voulez</td><td>Par l’éditeur</td></tr>
-        <tr><th scope="row">Si l’éditeur est piraté</th><td class="us">Il n’a aucune donnée à voler</td><td>Les coffres chiffrés peuvent être dérobés</td></tr>
-        <tr><th scope="row">Code source</th><td class="us">Public, sous licence GPLv3</td><td>Selon l’éditeur, souvent fermé</td></tr>
-      </tbody>
-    </table>
   </div>
 </section>
 
@@ -243,7 +251,7 @@
   <div class="container gen">
     <div class="gen-head">
       <h2 id="t-gen">Essayez le générateur ici.</h2>
-      <p>Généré dans votre navigateur. Rien n’est envoyé.</p>
+      <p>Dans votre navigateur. Rien n’est envoyé.</p>
     </div>
     <div class="gen-tool">
       <div class="modes" role="group" aria-label="Type de secret">
@@ -269,24 +277,27 @@
   </div>
 </section>
 
-<section id="fonctions" class="container sec reveal" aria-labelledby="t-fonctions">
-  <div class="sec-head sec-head--row">
-    <h2 id="t-fonctions">Tout ce qu’il faut dans un coffre.</h2>
+<section id="fonctions" class="sec-ink reveal" aria-labelledby="t-fonctions">
+  <div class="container">
+    <div class="sec-head">
+      <h2 id="t-fonctions">Dans le coffre.</h2>
+      <p class="lead">Les fonctions qui comptent — sans grille de cartes.</p>
+    </div>
+    <ol class="feat-rail">
+      <li><h3>Coffre chiffré</h3><p>Sur vos appareils.</p></li>
+      <li><h3>Biométrie</h3><p>Hello, empreinte, visage.</p></li>
+      <li><h3>Passkeys</h3><p>Sans mot de passe.</p></li>
+      <li><h3>Codes 2FA</h3><p>À côté des identifiants.</p></li>
+      <li><h3>Sentinelle</h3><p>Faibles, réutilisés, exposés.</p></li>
+      <li><h3>Extension</h3><p>Chrome, Edge, Firefox.</p></li>
+      <li><h3>Synchronisation</h3><p>Votre cloud, déjà chiffré.</p></li>
+      <li><h3>Kit d’urgence</h3><p>Pour retrouver l’accès.</p></li>
+      <li><h3>Imports</h3><p>Ancien gestionnaire ou navigateur.</p></li>
+      <li><h3>Palette Ctrl+K</h3><p>Tout trouver vite.</p></li>
+      <li><h3>Coffres partagés</h3><p>Couleur, icône, proches.</p></li>
+      <li><h3>Actions groupées</h3><p>Déplacer, marquer, archiver.</p></li>
+    </ol>
   </div>
-  <ol class="features">
-    <li><h3>Coffre chiffré</h3><p>Sur vos appareils, jamais sur un serveur.</p></li>
-    <li><h3>Biométrie</h3><p>Windows Hello sur PC, empreinte ou visage sur Android.</p></li>
-    <li><h3>Passkeys</h3><p>Connexion sans mot de passe, proposée par Windows et Android.</p></li>
-    <li><h3>Codes 2FA</h3><p>Les codes à usage unique à côté de vos identifiants.</p></li>
-    <li><h3>Sentinelle</h3><p>Mots de passe faibles, réutilisés ou exposés dans une fuite.</p></li>
-    <li><h3>Extension navigateur</h3><p>Remplissage dans Chrome, Edge et Firefox.</p></li>
-    <li><h3>Synchronisation</h3><p>Par OneDrive, Google Drive, Dropbox ou WebDAV, coffre déjà chiffré.</p></li>
-    <li><h3>Coffres</h3><p>Une couleur et une icône par coffre, à partager avec vos proches.</p></li>
-    <li><h3>Palette de commandes</h3><p>Tout trouver avec Ctrl+K sur Windows.</p></li>
-    <li><h3>Actions groupées</h3><p>Ctrl+clic, puis déplacer, marquer ou archiver.</p></li>
-    <li><h3>Kit d’urgence</h3><p>Pour retrouver l’accès à votre coffre.</p></li>
-    <li><h3>Imports</h3><p>Depuis votre ancien gestionnaire ou votre navigateur.</p></li>
-  </ol>
 </section>
 
 <section id="feuille-de-route" class="container sec road-sec reveal" aria-labelledby="t-road">
@@ -352,12 +363,15 @@
   </div>
 </section>
 
-<section id="telecharger" class="close" aria-labelledby="t-end">
-  <div class="container close-in">
-    <img src="/img/logo.png?v=2" alt="Logo asukey" width="112" height="112" loading="lazy">
-    <h2 id="t-end">Installez asukey.</h2>
+<section id="telecharger" class="cta-loud" aria-labelledby="t-end">
+  <div class="cta-loud__glow" aria-hidden="true"></div>
+  <div class="container cta-loud__in">
+    <p class="cta-loud__eyebrow">Prêt</p>
+    <h2 id="t-end">Installez asukey. Gardez le coffre chez vous.</h2>
+    <p class="cta-loud__lead">Microsoft Store pour les mises à jour automatiques — ou kit d’installation sur GitHub.</p>
     <div class="actions">
       <a class="btn btn--light btn--store" href="https://apps.microsoft.com/detail/9PNJ014KZP63" rel="noopener noreferrer" target="_blank"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8.5" height="8.5"/><rect x="12.5" y="3" width="8.5" height="8.5"/><rect x="3" y="12.5" width="8.5" height="8.5"/><rect x="12.5" y="12.5" width="8.5" height="8.5"/></svg><span class="two"><small>Obtenir sur le</small>Microsoft Store</span></a>
+      <a class="btn btn--ghost" href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank">Voir sur GitHub</a>
       <a class="btn btn--ghost" href="mailto:hello@asukey.com?subject=B%C3%AAta%20Android%20asukey">Bêta Android</a>
     </div>
   </div>
@@ -377,6 +391,6 @@
   <p class="legal">© 2026 sierrda-dev</p>
 </footer>
 
-<script src="/assets/site.js?v=5" defer></script>
+<script src="/assets/site.js?v=7" defer></script>
 </body>
 </html>

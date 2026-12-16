@@ -110,6 +110,12 @@
   --atm-a: radial-gradient(ellipse 70% 55% at 10% 20%, color-mix(in oklch, var(--logo-blue) 28%, transparent), transparent 62%);
   --atm-b: radial-gradient(ellipse 55% 48% at 92% 12%, color-mix(in oklch, var(--logo-indigo) 22%, transparent), transparent 58%);
   --atm-c: radial-gradient(ellipse 60% 50% at 70% 95%, oklch(88% 0.04 240 / 0.45), transparent 50%);
+
+  /* Color script (section wash — duo product, not purple page) */
+  --wash-azure: color-mix(in oklch, var(--logo-blue) 14%, var(--color-paper));
+  --wash-indigo: color-mix(in oklch, var(--logo-indigo) 16%, var(--color-paper));
+  --wash-mist: color-mix(in oklch, var(--logo-blue) 6%, color-mix(in oklch, var(--logo-indigo) 4%, var(--color-paper-2)));
+  --wash-ink: linear-gradient(160deg, #0B1A33 0%, #1A1540 55%, #0E2448 100%);
 }
 
 [data-theme="dark"] {
@@ -141,4 +147,8 @@
   --atm-a: radial-gradient(ellipse 70% 55% at 10% 20%, color-mix(in oklch, var(--logo-blue) 32%, transparent), transparent 62%);
   --atm-b: radial-gradient(ellipse 55% 48% at 92% 12%, color-mix(in oklch, var(--logo-indigo) 28%, transparent), transparent 58%);
   --atm-c: radial-gradient(ellipse 60% 50% at 70% 95%, oklch(28% 0.05 250 / 0.5), transparent 50%);
+  --wash-azure: color-mix(in oklch, var(--logo-blue) 20%, var(--color-paper));
+  --wash-indigo: color-mix(in oklch, var(--logo-indigo) 22%, var(--color-paper));
+  --wash-mist: color-mix(in oklch, var(--logo-blue) 8%, color-mix(in oklch, var(--logo-indigo) 6%, var(--color-paper-2)));
+  --wash-ink: linear-gradient(160deg, #07101F 0%, #15102C 55%, #0A1830 100%);
 }
