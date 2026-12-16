@@ -1,0 +1,3 @@
+Polices utilisées sur asukey.com, toutes deux sous licence SIL Open Font License 1.1 (https://openfontlicense.org) :
+- Epilogue, © The Epilogue Project Authors (https://github.com/Etcetera-Type-Co/Epilogue)
+- IBM Plex Mono, © IBM Corp. (https://github.com/IBM/plex)
