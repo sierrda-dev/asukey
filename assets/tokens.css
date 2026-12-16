@@ -101,12 +101,15 @@
   --tracking-display: -0.045em;
   --display-weight: 700;
 
+  /* Icon duo: azure head + indigo body (logo), not a purple-on-white theme */
   --logo-blue: #2A8BFF;
-  --grad-accent: linear-gradient(135deg, #0B6ED9 0%, #2A8BFF 55%, #4DB8E8 100%);
-  --grad-deep: linear-gradient(145deg, #0A4FA8 0%, #1A7AE0 100%);
-  --atm-a: radial-gradient(ellipse 70% 55% at 12% 18%, oklch(78% 0.08 220 / 0.55), transparent 60%);
-  --atm-b: radial-gradient(ellipse 55% 45% at 88% 8%, oklch(82% 0.07 200 / 0.4), transparent 55%);
-  --atm-c: radial-gradient(ellipse 60% 50% at 70% 95%, oklch(88% 0.04 240 / 0.5), transparent 50%);
+  --logo-indigo: #6A45F5;
+  --grad-accent: linear-gradient(120deg, var(--logo-blue) 0%, #4B6FF5 48%, var(--logo-indigo) 100%);
+  --grad-deep: linear-gradient(145deg, #0B6ED9 0%, #3D5FE8 52%, #5B3BEF 100%);
+  --grad-soft: linear-gradient(135deg, color-mix(in oklch, var(--logo-blue) 14%, var(--color-paper)) 0%, color-mix(in oklch, var(--logo-indigo) 12%, var(--color-paper)) 100%);
+  --atm-a: radial-gradient(ellipse 70% 55% at 10% 20%, color-mix(in oklch, var(--logo-blue) 28%, transparent), transparent 62%);
+  --atm-b: radial-gradient(ellipse 55% 48% at 92% 12%, color-mix(in oklch, var(--logo-indigo) 22%, transparent), transparent 58%);
+  --atm-c: radial-gradient(ellipse 60% 50% at 70% 95%, oklch(88% 0.04 240 / 0.45), transparent 50%);
 }
 
 [data-theme="dark"] {
@@ -132,9 +135,10 @@
   --color-band-edge: oklch(50% 0.05 240);
   --shadow-soft: 0 18px 50px -20px oklch(5% 0.02 250 / 0.7);
   --shadow-lift: 0 28px 64px -24px oklch(5% 0.02 250 / 0.8);
-  --grad-accent: linear-gradient(135deg, #1A7AE0 0%, #4DA3FF 55%, #6BC4E8 100%);
-  --grad-deep: linear-gradient(145deg, #0E5AB8 0%, #2A8BFF 100%);
-  --atm-a: radial-gradient(ellipse 70% 55% at 12% 18%, oklch(35% 0.08 230 / 0.45), transparent 60%);
-  --atm-b: radial-gradient(ellipse 55% 45% at 88% 8%, oklch(32% 0.07 210 / 0.4), transparent 55%);
+  --grad-accent: linear-gradient(120deg, #3D9BFF 0%, #6B7BFF 48%, #8A6BFF 100%);
+  --grad-deep: linear-gradient(145deg, #1A7AE0 0%, #4A5EE8 52%, #6A45F5 100%);
+  --grad-soft: linear-gradient(135deg, color-mix(in oklch, var(--logo-blue) 22%, var(--color-paper)) 0%, color-mix(in oklch, var(--logo-indigo) 20%, var(--color-paper)) 100%);
+  --atm-a: radial-gradient(ellipse 70% 55% at 10% 20%, color-mix(in oklch, var(--logo-blue) 32%, transparent), transparent 62%);
+  --atm-b: radial-gradient(ellipse 55% 48% at 92% 12%, color-mix(in oklch, var(--logo-indigo) 28%, transparent), transparent 58%);
   --atm-c: radial-gradient(ellipse 60% 50% at 70% 95%, oklch(28% 0.05 250 / 0.5), transparent 50%);
 }
