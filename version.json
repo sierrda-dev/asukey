@@ -1,20 +1,14 @@
 {
-    "version":  "0.4.1",
-    "date":  "2026-12-14",
+    "version":  "0.4.2",
+    "date":  "2026-12-17",
     "notes":  [
-                  "Sécurité de connexion redessinée : dans la fiche d\u0027un identifiant, le bloc montre trois étapes reliées, mot de passe, 2FA et clé d\u0027accès. Une étape configuré…",
-                  "Déverrouillage par clé de sécurité : une YubiKey ou une autre clé FIDO2 déverrouille asukey, en plus du mot de passe maître et de Windows Hello. Réglages › S…",
-                  "Alias e-mail : une adresse différente pour chaque site, créée chez SimpleLogin, addy.io ou Fastmail et transférée vers ta boîte. Réglages › Générateur › Serv…",
-                  "Confirmation avant d\u0027abandonner une saisie : fermer l\u0027éditeur (✕, Échap ou ←) après avoir modifié quelque chose demande « Abandonner tes modifications ? » av…",
-                  "Fenêtre étroite : asukey s\u0027utilise maintenant dans une fenêtre de 520 px de large (ancrée sur un côté de l\u0027écran). Sous 1 000 px, la barre latérale se masque…",
-                  "Extension : version 0.4.1 (Chrome, Edge, Firefox), qui ajoute « Créer un alias e-mail ».",
-                  "Connexion avec le navigateur : si une autre copie d\u0027asukey (par exemple la version installée) occupe déjà la connexion, asukey le signale, puis la reprend dè…",
-                  "Extension, deux gestionnaires à la fois : quand un autre gestionnaire de mots de passe (une autre extension) est repéré dans une page, la fenêtre de l\u0027extens…"
+                  "Sentinelle — Réparer ma sécurité : le bouton « Réparer les alertes » ouvre un parcours guidé dans la Sentinelle (inspiré de Google Password Checkup). File d\u0027…",
+                  "Extension : version 0.4.2 (Chrome, Edge, Firefox), alignée sur l\u0027app (pas de changement fonctionnel dans l\u0027extension)."
               ],
-    "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.1/asukey-0.4.1-kit.zip",
+    "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.2/asukey-0.4.2-kit.zip",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
     "sha256":  {
-                   "asukey-0.4.1-kit.zip":  "d8ad8aa0376f2afd0e9f730ef406ca0db9f939b32339c1d4786bf357def70ccf"
+                   "asukey-0.4.2-kit.zip":  "07709f528b38ae87b07dd2c0af55e190a1b230464a3ecf9f57ce09c51af73684"
                }
 }
