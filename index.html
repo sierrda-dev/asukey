@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>asukey 0.4.2 — gestionnaire de mots de passe pour Windows 11</title>
 <style>
-  :root { color-scheme: light dark; --accent: #1a6bd8; }
+  :root { color-scheme: light dark; --accent: #0570EB; }
   body { font: 16px/1.55 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; }
   h1 { font-size: 30px; margin: 0 0 4px; } .sub { opacity: .7; margin: 0 0 28px; }
   a.btn { display: inline-block; background: var(--accent); color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 4px 8px 4px 0; }
   a.alt { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
   section { margin-top: 32px; } li { margin: 4px 0; } code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 4px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(127,127,127,.28); font-size: 14px; opacity: .85; }
 </style>
 </head>
 <body>
@@ -33,8 +34,14 @@
 <section>
 <h2>Nouveautés</h2>
 <ul>
-<li>Sentinelle — R&#233;parer ma s&#233;curit&#233; : le bouton &#171; R&#233;parer les alertes &#187; ouvre un parcours guid&#233; dans la Sentinelle (inspir&#233; de Google Password Checkup). File d&#39;…</li>
-<li>Extension : version 0.4.2 (Chrome, Edge, Firefox), align&#233;e sur l&#39;app (pas de changement fonctionnel dans l&#39;extension).</li>
+<li>Sentinelle — Réparer ma sécurité : « Réparer les alertes » ouvre un parcours guidé (compromis, puis réutilisés, puis faibles) avec générateur, copie, « Changer sur le site », enregistrement ou Passer / Ignorer — sans enchaîner l'éditeur.</li>
+<li>« Envoi sécurisé » : le bouton « Partager » de la fiche s'appelle désormais « Envoi sécurisé », pour ne plus le confondre avec le partage de coffres (Partage, dans la barre latérale).</li>
+<li>Connecter le navigateur : tant qu'aucun navigateur n'est associé, un bandeau en haut de la liste propose « Connecter… » (ou « Plus tard », jusqu'au prochain déverrouillage).</li>
+<li>Réglages regroupés : Protection (Sécurité, Confidentialité, Accès d'urgence), Données (avec le Mode voyage), Application (avec les Passkeys), et un nouveau groupe Avancé pour les Clés SSH et le Journal d'activité.</li>
+<li>Exporter un coffre : dans le menu d'un coffre, un seul sous-menu « Exporter… » réunit la copie chiffrée, KeePass, CXF et CSV.</li>
+<li>Alias e-mail : le choix du service (SimpleLogin, addy.io, Fastmail) apparaît bien dans Réglages › Générateur, avec « Alias du service d'e-mail » comme mode du nom d'utilisateur ; Réglages › Confidentialité indique s'il est activé.</li>
+<li>Corrections (audit de la 0.4.1) : éléments déplacés entre coffres, recherche rapide au verrouillage, codes 2FA à 10 chiffres, clés d'accès et WebDAV plus sûrs.</li>
+<li>Extension : version 0.4.2 (Chrome, Edge, Firefox), alignée sur l'app (pas de changement fonctionnel dans l'extension).</li>
 </ul>
 </section>
 
@@ -42,5 +49,11 @@
 <h2>Sécurité</h2>
 <p>Les paquets sont signés par le certificat <a href="asukey.cer">asukey.cer</a> (éditeur sierrda-dev, certificat <code>CN=sierrda-dev</code> depuis la 0.1.6.1 ; <code>CN=Erc</code> avant). Windows refuse toute mise à jour signée par un autre certificat. Ce site ne reçoit aucune donnée de ton coffre : asukey y lit seulement <a href="version.json">version.json</a>.</p>
 </section>
+
+<footer>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  · <a href="CONDITIONS.md">Conditions d'utilisation</a>
+  · <a href="https://github.com/sierrda-dev/asukey-app">Code source</a>
+</footer>
 </body>
 </html>
