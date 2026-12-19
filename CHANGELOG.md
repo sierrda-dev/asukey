@@ -1,24 +1,48 @@
 ﻿# Journal des versions
 
+Ce fichier raconte ce qui a changé dans asukey. La version la plus récente est en haut. Les plus anciennes suivent, dans l'ordre.
+
+Une **version** est un numéro, par exemple 0.4.2. Quand ce numéro augmente, une nouvelle version a été publiée.
+
+Pour lire une entrée :
+
+1. Le titre donne le numéro de version, et parfois la date.
+2. Chaque puce dit ce qui est nouveau, plus simple, ou corrigé.
+3. Les versions plus anciennes restent plus bas. Elles gardent le texte publié à l'époque, souvent plus technique.
+
+Quelques mots qui reviennent souvent :
+
+- **Coffre** : le fichier chiffré où asukey range tes mots de passe. Chiffré veut dire que le contenu est brouillé tant que le coffre est fermé.
+- **Mot de passe maître** : le mot de passe que tu choisis pour ouvrir ce coffre.
+- **Sentinelle** : l'écran d'asukey qui signale les mots de passe faibles, réutilisés ou compromis. Un mot de passe compromis est un mot de passe déjà vu dans une fuite de données.
+- **Extension** : le petit ajout installé dans Chrome, Edge ou Firefox, qui remplit les mots de passe sur les sites.
+- **2FA** : un deuxième code, en plus du mot de passe, pour prouver que c'est bien toi. On dit aussi « code en deux étapes ».
+- **Clé d'accès** : une façon de se connecter sans taper de mot de passe. Windows et asukey peuvent la garder à ta place. On l'appelle aussi passkey.
+- **Kit** : le fichier d'installation à télécharger, nommé par exemple `asukey-0.4.2-kit.zip`.
+
+La version actuelle est la **0.4.2**, publiée le 17 décembre 2026. Pour l'installer, suis le [mode d'emploi du dépôt](README.md).
+
 ## 0.4.2
 
-- **Sentinelle — Réparer ma sécurité** : « Réparer les alertes » ouvre un parcours guidé (compromis, puis réutilisés, puis faibles) avec générateur, copie, « Changer sur le site », enregistrement ou Passer / Ignorer — sans enchaîner l'éditeur.
-- **« Envoi sécurisé »** : le bouton « Partager » de la fiche s'appelle désormais « Envoi sécurisé », pour ne plus le confondre avec le partage de coffres (Partage, dans la barre latérale).
-- **Connecter le navigateur** : tant qu'aucun navigateur n'est associé, un bandeau en haut de la liste propose « Connecter… » (ou « Plus tard », jusqu'au prochain déverrouillage).
-- **Réglages regroupés** : Protection (Sécurité, Confidentialité, Accès d'urgence), Données (avec le Mode voyage), Application (avec les Passkeys), et un nouveau groupe Avancé pour les Clés SSH et le Journal d'activité.
-- **Exporter un coffre** : dans le menu d'un coffre, un seul sous-menu « Exporter… » réunit la copie chiffrée, KeePass, CXF et CSV.
-- **Alias e-mail** : le choix du service (SimpleLogin, addy.io, Fastmail) apparaît bien dans Réglages › Générateur, avec « Alias du service d'e-mail » comme mode du nom d'utilisateur ; Réglages › Confidentialité indique s'il est activé.
-- **Corrections** (audit de la 0.4.1) : éléments déplacés entre coffres, recherche rapide au verrouillage, codes 2FA à 10 chiffres, clés d'accès et WebDAV plus sûrs.
-  - Déplacer un élément vers un autre coffre emporte ses pièces jointes, et un élément déplacé ne réapparaît plus dans l'ancien coffre après une synchronisation.
+Publiée le 17 décembre 2026.
+
+- **Réparer ma sécurité.** Dans la Sentinelle, le bouton « Réparer les alertes » ouvre un parcours guidé. asukey montre d'abord les mots de passe compromis, puis ceux qui sont réutilisés, puis ceux qui sont faibles. Pour chacun, tu peux créer un nouveau mot de passe, le copier, ouvrir la page du site pour le changer, l'enregistrer et passer au suivant, ou choisir Passer / Ignorer. Tu n'as plus besoin d'ouvrir l'éditeur complet entre chaque mot de passe.
+- **« Envoi sécurisé ».** Sur la fiche d'un élément, le bouton « Partager » s'appelle maintenant « Envoi sécurisé ». L'envoi sécurisé sert à transmettre un secret à quelqu'un. Il ne se confond plus avec le partage d'un coffre, qui se fait depuis Partage, dans la barre latérale.
+- **Connecter le navigateur.** Tant qu'aucun navigateur n'est relié à asukey, un bandeau en haut de la liste propose « Connecter… ». Tu peux choisir « Plus tard » : le bandeau revient au prochain déverrouillage.
+- **Réglages regroupés.** Les réglages sont rangés ainsi : Protection (Sécurité, Confidentialité, Accès d'urgence), Données (avec le Mode voyage), Application (avec les clés d'accès), et un nouveau groupe Avancé pour les clés SSH et le journal d'activité. Une clé SSH est une clé qui sert à se connecter à un serveur, sans taper de mot de passe à chaque fois. Le Mode voyage sert à retirer de l'ordinateur les coffres que tu ne veux pas emporter.
+- **Exporter un coffre.** Dans le menu d'un coffre, un seul sous-menu « Exporter… » réunit la copie chiffrée, l'export KeePass, l'export CXF et l'export CSV. Exporter veut dire enregistrer une copie du coffre dans un fichier, pour la ranger ailleurs ou la rouvrir dans un autre outil.
+- **Alias e-mail.** Un alias e-mail est une adresse différente pour chaque site, qui renvoie le courrier vers ta vraie boîte. Le choix du service (SimpleLogin, addy.io ou Fastmail) apparaît bien dans Réglages › Générateur. « Alias du service d'e-mail » est proposé comme façon de créer le nom d'utilisateur. Réglages › Confidentialité indique si cette fonction est activée.
+- **Corrections** trouvées lors de la relecture de la version 0.4.1 :
+  - Quand tu déplaces un élément vers un autre coffre, ses pièces jointes partent avec lui. Après une synchronisation, l'élément ne réapparaît plus dans l'ancien coffre. La synchronisation est la mise à jour du même coffre entre tes appareils.
   - La recherche rapide se ferme dès qu'asukey se verrouille.
-  - Codes 2FA à 10 chiffres corrects.
-  - Clés d'accès : un domaine public partagé (« github.io », « co.uk ») est refusé comme site ; les demandes du gestionnaire de passkeys de Windows sans signature vérifiable sont refusées.
-  - WebDAV : le mot de passe n'est jamais envoyé à un autre serveur que celui indiqué.
-  - Coffre partagé : un nom avec des caractères interdits par Windows donne quand même un fichier valide.
-  - Mise à jour intégrée : la fenêtre de progression ne reste plus affichée après une erreur.
-  - Synchronisation Google Drive : plus d'erreur quand deux pièces jointes portent le même nom.
-  - Ajouter une clé de sécurité déjà enregistrée l'indique clairement ; un lien « Créer une clé » sans https:// s'ouvre quand même ; un verrouillage pendant l'enregistrement du kit d'urgence est expliqué.
-- **Extension** : version 0.4.2 (Chrome, Edge, Firefox), alignée sur l'app (pas de changement fonctionnel dans l'extension).
+  - Les codes 2FA à 10 chiffres sont corrects.
+  - Clés d'accès : un nom de domaine public partagé, comme « github.io » ou « co.uk », est refusé comme s'il était le site lui-même. Les demandes du gestionnaire de clés d'accès de Windows sont refusées quand leur signature ne peut pas être vérifiée.
+  - WebDAV : le mot de passe n'est jamais envoyé à un autre serveur que celui que tu as indiqué. WebDAV est une façon d'accéder à des fichiers par une adresse web, par exemple sur un NAS.
+  - Coffre partagé : un nom qui contient des caractères interdits par Windows donne quand même un fichier valide.
+  - Mise à jour : la fenêtre de progression ne reste plus affichée après une erreur.
+  - Synchronisation Google Drive : il n'y a plus d'erreur quand deux pièces jointes portent le même nom.
+  - Si tu ajoutes une clé de sécurité déjà enregistrée, asukey le dit clairement. Un lien « Créer une clé » qui ne commence pas par `https://` s'ouvre quand même. Si asukey se verrouille pendant l'enregistrement du kit d'urgence, un message l'explique.
+- **Extension.** L'extension de navigateur passe en version 0.4.2 pour Chrome, Edge et Firefox, comme l'application. Son fonctionnement ne change pas dans cette version.
 
 ## 0.4.1
 
