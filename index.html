@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>asukey 0.4.2 — gestionnaire de mots de passe pour Windows 11</title>
+<title>asukey 0.4.3 — gestionnaire de mots de passe pour Windows 11</title>
 <style>
   :root { color-scheme: light dark; --accent: #0570EB; }
   body { font: 16px/1.55 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; }
@@ -15,39 +15,45 @@
 </style>
 </head>
 <body>
-<h1>asukey 0.4.2</h1>
-<p class="sub">Gestionnaire de mots de passe local pour Windows 11, chiffré de bout en bout, sans compte en ligne.</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9PNJ014KZP63">Installer depuis le Microsoft Store</a><a class="btn" href="https://github.com/sierrda-dev/asukey/releases/download/v0.4.2/asukey-0.4.2-kit.zip">Télécharger le kit d'installation</a>
+<h1>asukey 0.4.3</h1>
+<p class="sub">Gestionnaire de mots de passe pour Windows 11. Tes mots de passe restent sur ton ordinateur, dans un fichier chiffré. Tu n’as pas de compte en ligne à créer.</p>
+<a class="btn" href="https://apps.microsoft.com/detail/9PNJ014KZP63">Installer depuis le Microsoft Store</a><a class="btn" href="https://github.com/sierrda-dev/asukey/releases/download/v0.4.3/asukey-0.4.3-setup.exe">Télécharger l'installateur</a>
+
 
 
 <section>
 <h2>Installer</h2>
+<p>Le Microsoft Store est le plus simple, s’il est proposé ci-dessus : pas d’avertissement de Windows, mises à jour automatiques.</p>
+<p>Avec l’installateur :</p>
 <ol>
-  <li>Clic droit sur le zip téléchargé › <b>Extraire tout</b>.</li>
-  <li>Double-clic sur <b>Installer asukey</b>, puis accepter l'éditeur d'asukey (une seule fois par ordinateur).</li>
-  <li>Ensuite, asukey se met à jour tout seul : il te propose chaque nouvelle version.</li>
+  <li>Double-clic sur <b>asukey-0.4.3-setup.exe</b>.</li>
+  <li>Windows demande d’accepter l’éditeur d’asukey. Réponds <b>Oui</b>. Tu ne le fais qu’une fois par ordinateur.</li>
+  <li>asukey s’ouvre. Crée ton coffre avec un mot de passe maître, puis imprime le kit d’urgence.</li>
 </ol>
-<p>Déjà installé ? Ouvre asukey › Réglages › À propos › <b>Rechercher une mise à jour</b>.</p>
+<p>Si Windows affiche « Windows a protégé votre ordinateur » : <b>Informations complémentaires</b> › <b>Exécuter quand même</b>.</p>
+<p>Ensuite, asukey te propose chaque nouvelle version. Déjà installé avec une version qui lit l’installateur ? Ouvre asukey › Réglages › À propos › <b>Rechercher une mise à jour</b>.</p>
+<p>Si asukey 0.4.2 est déjà installé hors du Microsoft Store, cette copie ne pourra plus se mettre à jour toute seule. Ton coffre n’est pas effacé. Télécharge <b>asukey-0.4.3-setup.exe</b> ci-dessus, double-clique dessus, et réponds <b>Oui</b> si Windows le demande. Ton coffre et tes réglages sont conservés.</p>
 <p><a href="https://github.com/sierrda-dev/asukey/releases">Toutes les versions</a> · <a href="https://github.com/sierrda-dev/asukey/blob/main/CHANGELOG.md">Journal des versions</a></p>
 </section>
 
 <section>
 <h2>Nouveautés</h2>
 <ul>
-<li>Sentinelle — Réparer ma sécurité : « Réparer les alertes » ouvre un parcours guidé (compromis, puis réutilisés, puis faibles) avec générateur, copie, « Changer sur le site », enregistrement ou Passer / Ignorer — sans enchaîner l'éditeur.</li>
-<li>« Envoi sécurisé » : le bouton « Partager » de la fiche s'appelle désormais « Envoi sécurisé », pour ne plus le confondre avec le partage de coffres (Partage, dans la barre latérale).</li>
-<li>Connecter le navigateur : tant qu'aucun navigateur n'est associé, un bandeau en haut de la liste propose « Connecter… » (ou « Plus tard », jusqu'au prochain déverrouillage).</li>
-<li>Réglages regroupés : Protection (Sécurité, Confidentialité, Accès d'urgence), Données (avec le Mode voyage), Application (avec les Passkeys), et un nouveau groupe Avancé pour les Clés SSH et le Journal d'activité.</li>
-<li>Exporter un coffre : dans le menu d'un coffre, un seul sous-menu « Exporter… » réunit la copie chiffrée, KeePass, CXF et CSV.</li>
-<li>Alias e-mail : le choix du service (SimpleLogin, addy.io, Fastmail) apparaît bien dans Réglages › Générateur, avec « Alias du service d'e-mail » comme mode du nom d'utilisateur ; Réglages › Confidentialité indique s'il est activé.</li>
-<li>Corrections (audit de la 0.4.1) : éléments déplacés entre coffres, recherche rapide au verrouillage, codes 2FA à 10 chiffres, clés d'accès et WebDAV plus sûrs.</li>
-<li>Extension : version 0.4.2 (Chrome, Edge, Firefox), alignée sur l'app (pas de changement fonctionnel dans l'extension).</li>
+<li>Sentinelle, &#171; R&#233;parer ma s&#233;curit&#233; &#187; : cliquer sur &#171; Arr&#234;ter &#187; pendant le parcours guid&#233; ne fait plus planter asukey. Apr&#232;s &#171; Ignorer &#187;, la liste ouverte se r&#233;affiche aussit&#244;t sans l’&#233;l&#233;ment ignor&#233;.</li>
+<li>Transitions plus douces : les pages, les fiches et les rubriques des r&#233;glages apparaissent en fondu court avec une l&#233;g&#232;re mont&#233;e, au lieu de glisser. Le passage de l’&#233;cran de verrouillage au coffre aussi. Les cartes des r&#233;glages ne se rejouent plus &#224; chaque clic sur un bouton…</li>
+<li>Bo&#238;tes de dialogue (coffre partag&#233;, envoi s&#233;curis&#233;, invitations, guide, nouveaut&#233;s, compte) : la barre de d&#233;filement fine d’asukey, avec une marge, au lieu de la longue ligne grise de Windows qui passait sur le contenu.</li>
+<li>Aide › &#192; propos : nouveau bandeau aux couleurs du logo (bleu et violet), avec &#171; Tes mots de passe restent chez toi. &#187; et trois rep&#232;res : chiffr&#233; sur ce PC, sans compte, logiciel libre.</li>
+<li>Aide › Guide de d&#233;marrage : deux fa&#231;ons d’installer asukey sur Windows, le Microsoft Store ou l’installateur asukey-&lt;version&gt;-setup.exe sur GitHub. Le zip n’y figure plus.</li>
+<li>Un seul fichier Windows hors Store : l’installateur asukey-&lt;version&gt;-setup.exe. Le fichier zip n’est plus propos&#233; au t&#233;l&#233;chargement, ni annonc&#233; dans version.json. asukey t&#233;l&#233;charge l’installateur pour se mettre &#224; jour.</li>
+<li>Si asukey 0.4.2 est d&#233;j&#224; install&#233; hors du Microsoft Store : cette copie ne sait lire que l’ancien fichier zip. Elle ne pourra plus se mettre &#224; jour toute seule. Ton coffre n’est pas effac&#233;. Va sur [la page de t&#233;l&#233;chargement](https://sierrda-dev.github.io/asukey), t&#233;l&#233;charge le…</li>
+<li>Les fichiers d’installation restent seulement &#224; l’int&#233;rieur de l’installateur, pour que Windows et la mise &#224; jour puissent les lire. Ils ne sont plus un t&#233;l&#233;chargement.</li>
+<li>Extension : version 0.4.3 (Chrome, Edge, Firefox), align&#233;e sur l’app (pas de changement dans l’extension).</li>
 </ul>
 </section>
 
 <section>
 <h2>Sécurité</h2>
-<p>Les paquets sont signés par le certificat <a href="asukey.cer">asukey.cer</a> (éditeur sierrda-dev, certificat <code>CN=sierrda-dev</code> depuis la 0.1.6.1 ; <code>CN=Erc</code> avant). Windows refuse toute mise à jour signée par un autre certificat. Ce site ne reçoit aucune donnée de ton coffre : asukey y lit seulement <a href="version.json">version.json</a>.</p>
+<p>Les paquets sont signés par le certificat <a href="asukey.cer">asukey.cer</a>. Un certificat est une signature numérique : Windows vérifie ainsi que la mise à jour vient du même éditeur (sierrda-dev). Windows refuse toute mise à jour signée par un autre certificat. Ce site ne reçoit aucune donnée de ton coffre : asukey y lit seulement <a href="version.json">version.json</a>, un petit fichier qui indique s’il existe une version plus récente.</p>
 </section>
 
 <footer>

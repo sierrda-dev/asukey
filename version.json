@@ -1,14 +1,21 @@
 {
-    "version":  "0.4.2",
-    "date":  "2026-12-17",
+    "version":  "0.4.3",
+    "date":  "2026-12-21",
     "notes":  [
-                  "Sentinelle — Réparer ma sécurité : le bouton « Réparer les alertes » ouvre un parcours guidé dans la Sentinelle (inspiré de Google Password Checkup). File d\u0027…",
-                  "Extension : version 0.4.2 (Chrome, Edge, Firefox), alignée sur l\u0027app (pas de changement fonctionnel dans l\u0027extension)."
+                  "Sentinelle, « Réparer ma sécurité » : cliquer sur « Arrêter » pendant le parcours guidé ne fait plus planter asukey. Après « Ignorer », la liste ouverte se réaffiche aussitôt sans l’élément ignoré.",
+                  "Transitions plus douces : les pages, les fiches et les rubriques des réglages apparaissent en fondu court avec une légère montée, au lieu de glisser. Le passage de l’écran de verrouillage au coffre aussi. Les cartes des réglages ne se rejouent plus à chaque clic sur un bouton…",
+                  "Boîtes de dialogue (coffre partagé, envoi sécurisé, invitations, guide, nouveautés, compte) : la barre de défilement fine d’asukey, avec une marge, au lieu de la longue ligne grise de Windows qui passait sur le contenu.",
+                  "Aide › À propos : nouveau bandeau aux couleurs du logo (bleu et violet), avec « Tes mots de passe restent chez toi. » et trois repères : chiffré sur ce PC, sans compte, logiciel libre.",
+                  "Aide › Guide de démarrage : deux façons d’installer asukey sur Windows, le Microsoft Store ou l’installateur asukey-\u003cversion\u003e-setup.exe sur GitHub. Le zip n’y figure plus.",
+                  "Un seul fichier Windows hors Store : l’installateur asukey-\u003cversion\u003e-setup.exe. Le fichier zip n’est plus proposé au téléchargement, ni annoncé dans version.json. asukey télécharge l’installateur pour se mettre à jour.",
+                  "Si asukey 0.4.2 est déjà installé hors du Microsoft Store : cette copie ne sait lire que l’ancien fichier zip. Elle ne pourra plus se mettre à jour toute seule. Ton coffre n’est pas effacé. Va sur [la page de téléchargement](https://sierrda-dev.github.io/asukey), télécharge le…",
+                  "Les fichiers d’installation restent seulement à l’intérieur de l’installateur, pour que Windows et la mise à jour puissent les lire. Ils ne sont plus un téléchargement.",
+                  "Extension : version 0.4.3 (Chrome, Edge, Firefox), alignée sur l’app (pas de changement dans l’extension)."
               ],
-    "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.2/asukey-0.4.2-kit.zip",
+    "setup":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.3/asukey-0.4.3-setup.exe",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
     "sha256":  {
-                   "asukey-0.4.2-kit.zip":  "07709f528b38ae87b07dd2c0af55e190a1b230464a3ecf9f57ce09c51af73684"
+                   "asukey-0.4.3-setup.exe":  "db6b67d53fd17965cdd6706e3c133682893b5805816f0cc42c67d3439785c706"
                }
 }

@@ -1,48 +1,38 @@
 ﻿# Journal des versions
 
-Ce fichier raconte ce qui a changé dans asukey. La version la plus récente est en haut. Les plus anciennes suivent, dans l'ordre.
+Ce journal dit ce qui a changé à chaque version d’asukey. La version la plus récente est en haut. Les phrases en gras indiquent ce que tu peux faire, ou ce qui a été corrigé.
 
-Une **version** est un numéro, par exemple 0.4.2. Quand ce numéro augmente, une nouvelle version a été publiée.
+## 0.4.3
 
-Pour lire une entrée :
-
-1. Le titre donne le numéro de version, et parfois la date.
-2. Chaque puce dit ce qui est nouveau, plus simple, ou corrigé.
-3. Les versions plus anciennes restent plus bas. Elles gardent le texte publié à l'époque, souvent plus technique.
-
-Quelques mots qui reviennent souvent :
-
-- **Coffre** : le fichier chiffré où asukey range tes mots de passe. Chiffré veut dire que le contenu est brouillé tant que le coffre est fermé.
-- **Mot de passe maître** : le mot de passe que tu choisis pour ouvrir ce coffre.
-- **Sentinelle** : l'écran d'asukey qui signale les mots de passe faibles, réutilisés ou compromis. Un mot de passe compromis est un mot de passe déjà vu dans une fuite de données.
-- **Extension** : le petit ajout installé dans Chrome, Edge ou Firefox, qui remplit les mots de passe sur les sites.
-- **2FA** : un deuxième code, en plus du mot de passe, pour prouver que c'est bien toi. On dit aussi « code en deux étapes ».
-- **Clé d'accès** : une façon de se connecter sans taper de mot de passe. Windows et asukey peuvent la garder à ta place. On l'appelle aussi passkey.
-- **Kit** : le fichier d'installation à télécharger, nommé par exemple `asukey-0.4.2-kit.zip`.
-
-La version actuelle est la **0.4.2**, publiée le 17 décembre 2026. Pour l'installer, suis le [mode d'emploi du dépôt](README.md).
+- **Sentinelle, « Réparer ma sécurité »** : cliquer sur « Arrêter » pendant le parcours guidé ne fait plus planter asukey. Après « Ignorer », la liste ouverte se réaffiche aussitôt sans l’élément ignoré.
+- **Transitions plus douces** : les pages, les fiches et les rubriques des réglages apparaissent en fondu court avec une légère montée, au lieu de glisser. Le passage de l’écran de verrouillage au coffre aussi. Les cartes des réglages ne se rejouent plus à chaque clic sur un bouton ou un interrupteur, et une fiche qui se met à jour ne s’anime plus.
+- **Boîtes de dialogue** (coffre partagé, envoi sécurisé, invitations, guide, nouveautés, compte) : la barre de défilement fine d’asukey, avec une marge, au lieu de la longue ligne grise de Windows qui passait sur le contenu.
+- **Aide › À propos** : nouveau bandeau aux couleurs du logo (bleu et violet), avec « Tes mots de passe restent chez toi. » et trois repères : chiffré sur ce PC, sans compte, logiciel libre.
+- **Aide › Guide de démarrage** : deux façons d’installer asukey sur Windows, le Microsoft Store ou l’installateur `asukey-<version>-setup.exe` sur GitHub. Le zip n’y figure plus.
+- **Un seul fichier Windows hors Store** : l’installateur `asukey-<version>-setup.exe`. Le fichier zip n’est plus proposé au téléchargement, ni annoncé dans `version.json`. asukey télécharge l’installateur pour se mettre à jour.
+- **Si asukey 0.4.2 est déjà installé hors du Microsoft Store** : cette copie ne sait lire que l’ancien fichier zip. Elle ne pourra plus se mettre à jour toute seule. Ton coffre n’est pas effacé. Va sur [la page de téléchargement](https://sierrda-dev.github.io/asukey), télécharge le nouvel installateur, double-clique dessus, et réponds **Oui** si Windows le demande. Ton coffre et tes réglages sont conservés.
+- Les fichiers d’installation restent seulement à l’intérieur de l’installateur, pour que Windows et la mise à jour puissent les lire. Ils ne sont plus un téléchargement.
+- **Extension** : version 0.4.3 (Chrome, Edge, Firefox), alignée sur l’app (pas de changement dans l’extension).
 
 ## 0.4.2
 
-Publiée le 17 décembre 2026.
-
-- **Réparer ma sécurité.** Dans la Sentinelle, le bouton « Réparer les alertes » ouvre un parcours guidé. asukey montre d'abord les mots de passe compromis, puis ceux qui sont réutilisés, puis ceux qui sont faibles. Pour chacun, tu peux créer un nouveau mot de passe, le copier, ouvrir la page du site pour le changer, l'enregistrer et passer au suivant, ou choisir Passer / Ignorer. Tu n'as plus besoin d'ouvrir l'éditeur complet entre chaque mot de passe.
-- **« Envoi sécurisé ».** Sur la fiche d'un élément, le bouton « Partager » s'appelle maintenant « Envoi sécurisé ». L'envoi sécurisé sert à transmettre un secret à quelqu'un. Il ne se confond plus avec le partage d'un coffre, qui se fait depuis Partage, dans la barre latérale.
-- **Connecter le navigateur.** Tant qu'aucun navigateur n'est relié à asukey, un bandeau en haut de la liste propose « Connecter… ». Tu peux choisir « Plus tard » : le bandeau revient au prochain déverrouillage.
-- **Réglages regroupés.** Les réglages sont rangés ainsi : Protection (Sécurité, Confidentialité, Accès d'urgence), Données (avec le Mode voyage), Application (avec les clés d'accès), et un nouveau groupe Avancé pour les clés SSH et le journal d'activité. Une clé SSH est une clé qui sert à se connecter à un serveur, sans taper de mot de passe à chaque fois. Le Mode voyage sert à retirer de l'ordinateur les coffres que tu ne veux pas emporter.
-- **Exporter un coffre.** Dans le menu d'un coffre, un seul sous-menu « Exporter… » réunit la copie chiffrée, l'export KeePass, l'export CXF et l'export CSV. Exporter veut dire enregistrer une copie du coffre dans un fichier, pour la ranger ailleurs ou la rouvrir dans un autre outil.
-- **Alias e-mail.** Un alias e-mail est une adresse différente pour chaque site, qui renvoie le courrier vers ta vraie boîte. Le choix du service (SimpleLogin, addy.io ou Fastmail) apparaît bien dans Réglages › Générateur. « Alias du service d'e-mail » est proposé comme façon de créer le nom d'utilisateur. Réglages › Confidentialité indique si cette fonction est activée.
-- **Corrections** trouvées lors de la relecture de la version 0.4.1 :
-  - Quand tu déplaces un élément vers un autre coffre, ses pièces jointes partent avec lui. Après une synchronisation, l'élément ne réapparaît plus dans l'ancien coffre. La synchronisation est la mise à jour du même coffre entre tes appareils.
+- **Sentinelle — Réparer ma sécurité** : « Réparer les alertes » te guide : d’abord les mots de passe exposés, puis réutilisés, puis faibles. Tu génères, copies, ouvres le site, puis enregistres. Tu peux passer ou ignorer.
+- **« Envoi sécurisé »** : le bouton « Partager » de la fiche s’appelle désormais « Envoi sécurisé ». Il ne se confond plus avec le partage de coffres (page Partage, dans la barre latérale).
+- **Connecter le navigateur** : tant qu’aucun navigateur n’est relié, un bandeau en haut de la liste propose « Connecter… » (ou « Plus tard », jusqu’au prochain déverrouillage).
+- **Réglages regroupés** : Protection (Sécurité, Confidentialité, Accès d’urgence), Données (avec le Mode voyage), Application (avec les Passkeys), et un groupe Avancé pour les Clés SSH et le Journal d’activité.
+- **Exporter un coffre** : dans le menu d’un coffre, un seul sous-menu « Exporter… » réunit la copie chiffrée et les autres formats d’export.
+- **Alias e-mail** : le choix du service (SimpleLogin, addy.io, Fastmail) apparaît dans Réglages › Générateur. Un alias est une adresse différente pour chaque site, qui transfère vers ta boîte. Réglages › Confidentialité indique si c’est activé.
+- **Corrections** (relecture de la 0.4.1) : éléments déplacés entre coffres, recherche rapide au verrouillage, codes 2FA à 10 chiffres, clés d’accès et WebDAV plus sûrs.
+  - Déplacer un élément vers un autre coffre emporte ses pièces jointes, et un élément déplacé ne réapparaît plus dans l'ancien coffre après une synchronisation.
   - La recherche rapide se ferme dès qu'asukey se verrouille.
-  - Les codes 2FA à 10 chiffres sont corrects.
-  - Clés d'accès : un nom de domaine public partagé, comme « github.io » ou « co.uk », est refusé comme s'il était le site lui-même. Les demandes du gestionnaire de clés d'accès de Windows sont refusées quand leur signature ne peut pas être vérifiée.
-  - WebDAV : le mot de passe n'est jamais envoyé à un autre serveur que celui que tu as indiqué. WebDAV est une façon d'accéder à des fichiers par une adresse web, par exemple sur un NAS.
-  - Coffre partagé : un nom qui contient des caractères interdits par Windows donne quand même un fichier valide.
-  - Mise à jour : la fenêtre de progression ne reste plus affichée après une erreur.
-  - Synchronisation Google Drive : il n'y a plus d'erreur quand deux pièces jointes portent le même nom.
-  - Si tu ajoutes une clé de sécurité déjà enregistrée, asukey le dit clairement. Un lien « Créer une clé » qui ne commence pas par `https://` s'ouvre quand même. Si asukey se verrouille pendant l'enregistrement du kit d'urgence, un message l'explique.
-- **Extension.** L'extension de navigateur passe en version 0.4.2 pour Chrome, Edge et Firefox, comme l'application. Son fonctionnement ne change pas dans cette version.
+  - Codes 2FA à 10 chiffres corrects.
+  - Clés d'accès : un domaine public partagé (« github.io », « co.uk ») est refusé comme site ; les demandes du gestionnaire de passkeys de Windows sans signature vérifiable sont refusées.
+  - WebDAV : le mot de passe n'est jamais envoyé à un autre serveur que celui indiqué.
+  - Coffre partagé : un nom avec des caractères interdits par Windows donne quand même un fichier valide.
+  - Mise à jour intégrée : la fenêtre de progression ne reste plus affichée après une erreur.
+  - Synchronisation Google Drive : plus d'erreur quand deux pièces jointes portent le même nom.
+  - Ajouter une clé de sécurité déjà enregistrée l'indique clairement ; un lien « Créer une clé » sans https:// s'ouvre quand même ; un verrouillage pendant l'enregistrement du kit d'urgence est expliqué.
+- **Extension** : version 0.4.2 (Chrome, Edge, Firefox), alignée sur l'app (pas de changement fonctionnel dans l'extension).
 
 ## 0.4.1
 
@@ -170,7 +160,7 @@ Publiée le 17 décembre 2026.
 
 **Projets renommés** (code source uniquement) : `asukey.sln`, `Asukey.App`, `Asukey.Core`, `Asukey.Cli`, `Asukey.Tests`, espaces de noms `Asukey.*`. L'application s'appelle désormais **asukey.exe** (Gestionnaire des tâches). Les données gardent leurs emplacements (`%LOCALAPPDATA%\Coffre`, clé Windows Hello, stratégie d'entreprise) : rien ne change pour les utilisateurs.
 
-**Publication GitHub** : le Microsoft Store est proposé en premier (site, README du dépôt, notes de version) dès que son identifiant est dans `packaging/microsoft-store.txt` ; la ligne de commande `asukey.exe` est jointe à chaque version (`asukey-<version>-ligne-de-commande.zip`), à côté du kit.
+**Publication GitHub** : le Microsoft Store est proposé en premier (site, README du dépôt, notes de version) dès que son identifiant est dans `packaging/microsoft-store.txt` ; la ligne de commande `asukey.exe` est jointe à chaque version (`asukey-<version>-ligne-de-commande.zip`), à côté de l’ancien fichier zip.
 
 **Design Windows 11 (Fluent 2)**
 - Couleurs de Fluent : texte principal et secondaire, couleurs d'état (succès, attention, erreur) de WinUI.
@@ -236,12 +226,12 @@ Publiée le 17 décembre 2026.
 ## 0.1.7 — 22 novembre 2026
 
 **Première version pour le Microsoft Store**
-- asukey arrive sur le **Microsoft Store** : installation en un clic, sans certificat à approuver, mises à jour par le Store. La version du kit sur GitHub reste disponible, avec les mêmes fonctions.
-- Passer du kit au Store est sans perte : au premier lancement, la version du Store reprend tes réglages, puis propose d'ouvrir la page de l'ancienne version dans les Paramètres de Windows pour la désinstaller. Ton coffre, dans Documents, ne bouge pas.
-- Dans la version du Store, les messages qui parlaient du kit d'installation renvoient vers le Microsoft Store (installer asukey sur un autre ordinateur, réinstaller l'extension).
+- asukey arrive sur le **Microsoft Store** : installation en un clic, sans certificat à approuver, mises à jour par le Store. L’installateur GitHub reste disponible, avec les mêmes fonctions.
+- Passer de l’installateur GitHub au Store est sans perte : au premier lancement, la version du Store reprend tes réglages, puis propose d'ouvrir la page de l'ancienne version dans les Paramètres de Windows pour la désinstaller. Ton coffre, dans Documents, ne bouge pas.
+- Dans la version du Store, les messages qui parlaient de l’ancien installateur renvoient vers le Microsoft Store (installer asukey sur un autre ordinateur, réinstaller l'extension).
 - Les logos ne sont plus demandés pour les adresses réservées qui n'existent pas sur Internet (`.example`, `.test`, `.invalid`, `.home.arpa`…).
 - L'aide pour ajouter un appareil ne mentionne plus de version de test pour iPhone.
-- Le dépôt GitHub s'appelle maintenant **asukey** : le site des mises à jour devient https://sierrda-dev.github.io/asukey (versions, journal, conditions et confidentialité). Les versions 0.1.6 et plus anciennes ne trouveront plus les mises à jour d'elles-mêmes : installe la 0.1.7 avec le kit.
+- Le dépôt GitHub s'appelle maintenant **asukey** : le site des mises à jour devient https://sierrda-dev.github.io/asukey (versions, journal, conditions et confidentialité). Les versions 0.1.6 et plus anciennes ne trouveront plus les mises à jour d'elles-mêmes : installe la 0.1.7 avec l’installateur GitHub.
 - Pour l'éditeur : `tools\store.ps1` retient l'identité du Store après la première fois, `asukey demo` crée un coffre de démonstration entièrement inventé pour les captures d'écran, et `docs/STORE.md` contient toute la soumission (fiches en français et en anglais, classification, remarques pour la certification).
 
 ## 0.1.6.1 — 20 novembre 2026
@@ -249,13 +239,13 @@ Publiée le 17 décembre 2026.
 **Fiabilité et préparation au Microsoft Store**
 
 **Nouvel éditeur : sierrda-dev**
-- asukey est désormais signé au nom de **sierrda-dev** (certificat `CN=sierrda-dev`, paquet `sierrda-dev.asukey`). Pour Windows, c'est une nouvelle application : la mise à jour automatique depuis la 0.1.6 ne peut pas se faire, asukey te propose alors de télécharger le kit.
+- asukey est désormais signé au nom de **sierrda-dev** (certificat `CN=sierrda-dev`, paquet `sierrda-dev.asukey`). Pour Windows, c'est une nouvelle application : la mise à jour automatique depuis la 0.1.6 ne peut pas se faire, asukey te propose alors de télécharger l’installateur.
 - **« Installer asukey » s'occupe de tout** : il installe la nouvelle version, qui reprend au premier lancement les réglages de l'ancienne (comptes, apparence, navigateurs associés, clé secrète mémorisée, synchronisation, sauvegardes, logos), puis il retire l'ancienne. Ton coffre, dans Documents, n'est pas touché. Seul **Windows Hello est à réactiver** (Réglages › Sécurité) : sa clé appartenait à l'ancienne application, asukey te le rappelle.
 - La même reprise servira au passage à la version du Microsoft Store.
 
 **Un seul fichier à télécharger**
-- La version GitHub ne contient plus que le **kit** (`asukey-<version>-kit.zip`) : « Installer asukey », LISEZ-MOI et le paquet signé avec son certificat. Plus de version portable, plus d'extensions ni de guide en double : l'extension de navigateur et le guide sont dans l'application.
-- **Mises à jour** : asukey télécharge lui-même ce kit, vérifie son empreinte (signée par l'éditeur dans l'annonce de version : un zip modifié est refusé), en extrait le paquet et l'installe. Windows ne met plus à jour asukey en arrière-plan ; asukey vérifie à l'ouverture et une fois par jour, comme avant.
+- La version GitHub ne contient plus qu’un **fichier zip** : « Installer asukey », LISEZ-MOI et le paquet signé avec son certificat. Plus de version portable, plus d'extensions ni de guide en double : l'extension de navigateur et le guide sont dans l'application.
+- **Mises à jour** : asukey télécharge lui-même ce fichier, vérifie son empreinte (signée par l'éditeur dans l'annonce de version : un zip modifié est refusé), en extrait le paquet et l'installe. Windows ne met plus à jour asukey en arrière-plan ; asukey vérifie à l'ouverture et une fois par jour, comme avant.
 
 **Remplissage plus sûr**
 - asukey utilise maintenant la **liste officielle des suffixes publics** (publicsuffix.org, plus de 10 000 règles) pour savoir si deux adresses sont le même site. Deux boutiques `….myshopify.com`, deux pages `….github.io`, deux sites `….co.uk` ou deux espaces `….s3.amazonaws.com` sont des sites différents : un identifiant de l'un n'est plus jamais proposé sur l'autre. Avant, seule une cinquantaine de cas étaient connus.
@@ -295,10 +285,10 @@ Publiée le 17 décembre 2026.
   - « **Gérer le compte** » : photo, prénom, nom, **adresse e-mail** (nouveau) et téléphone ; connexion et récupération (mot de passe maître, Windows Hello, clé secrète, kit d'urgence) ; appareils et synchronisation. La rubrique « Profil » des réglages disparaît.
   - « **Configurer un autre appareil** » : les étapes pour ouvrir le même coffre sur un autre ordinateur ou sur iPhone, selon ta synchronisation.
   - Raccourci **Ctrl+,** pour ouvrir les réglages.
-- **Nouvel écran Réglages › À propos** : bandeau illustré aux couleurs d'asukey, logo et version, mode d'installation (kit, Microsoft Store), date de la dernière vérification avec « Rechercher une mise à jour » et « Nouveautés de cette version », vérification quotidienne, puis conditions d'utilisation, politique de confidentialité, journal des versions et guide.
+- **Nouvel écran Réglages › À propos** : bandeau illustré aux couleurs d'asukey, logo et version, mode d'installation (hors Store, Microsoft Store), date de la dernière vérification avec « Rechercher une mise à jour » et « Nouveautés de cette version », vérification quotidienne, puis conditions d'utilisation, politique de confidentialité, journal des versions et guide.
 - Un coffre dont le contenu déchiffré n'est pas du texte valide est refusé à l'ouverture (au lieu de s'ouvrir puis d'échouer à l'enregistrement).
 - Corrige l'erreur « Aucun composant installé n'a été détecté » après « Vérifier les fuites maintenant » (ou après avoir ignoré une alerte) dans la Sentinelle.
-- La version portable (sans installation) n'est plus publiée : une version GitHub contient le kit d'installation et le paquet de mise à jour.
+- La version portable (sans installation) n'est plus publiée : une version GitHub contient l’installateur et le paquet de mise à jour.
 
 ## 0.1.5.2 — 19 novembre 2026
 
@@ -325,7 +315,7 @@ Publiée le 17 décembre 2026.
 **Coffre s'appelle désormais asukey**
 - Nouveau nom partout : fenêtre, menu Démarrer, barre des tâches, extension de navigateur, extension VS Code et ligne de commande. La mise à jour s'installe par-dessus l'ancienne version comme d'habitude : ton coffre, tes réglages, Windows Hello, la clé secrète et l'extension déjà associée sont conservés.
 - Rien ne bouge sur le disque : un coffre existant reste dans `Documents\Coffre`. Les nouvelles installations utilisent `Documents\asukey\asukey.vault`, et les nouvelles sauvegardes s'appellent `asukey-sauvegarde-…` (les anciennes restent listées et restaurables).
-- Ligne de commande : la commande s'appelle `asukey` (`asukey run`, `asukey read`, `asukey mcp`…). L'installateur du kit installe aussi `coffre` pour que tes scripts continuent de marcher, et retire l'ancien dossier du PATH (si tu as configuré la signature Git, relance `asukey git setup`).
+- Ligne de commande : la commande s'appelle `asukey` (`asukey run`, `asukey read`, `asukey mcp`…). L'installateur GitHub installe aussi `coffre` pour que tes scripts continuent de marcher, et retire l'ancien dossier du PATH (si tu as configuré la signature Git, relance `asukey git setup`).
 - Les références de secrets s'écrivent `asukey://Coffre/Élément/champ` ; les anciennes références `coffre://…` restent reconnues partout (ligne de commande, fichiers .env, modèles, extension VS Code).
 
 **Apparence personnalisable**
@@ -416,7 +406,7 @@ Publiée le 17 décembre 2026.
   - `list_items` donne les titres, sites, identifiants et références `coffre://`, jamais les secrets (accord une fois par déverrouillage) ;
   - `read_secret` demande ton accord dans Coffre **à chaque lecture**, sans l'option des 10 minutes.
   - Réglages › Développeur › Copier la configuration.
-- **Extension VS Code** (dans le kit, installée sans Marketplace) : insérer une référence (Ctrl+Alt+K), secrets en clair soulignés avec correction rapide, analyse du dossier, lancement avec un environnement, explication au survol des références.
+- **Extension VS Code** (dans l’installateur, installée sans Marketplace) : insérer une référence (Ctrl+Alt+K), secrets en clair soulignés avec correction rapide, analyse du dossier, lancement avec un environnement, explication au survol des références.
 
 ## 0.1.0 — 13 novembre 2026
 
@@ -437,14 +427,14 @@ Publiée le 17 décembre 2026.
 - **Ligne de commande** :
   - `coffre read`, `coffre run --env-file .env -- commande` (secrets masqués dans la sortie, `--no-masking` pour les programmes interactifs) et `coffre inject` (modèles `{{ coffre://… }}`) ;
   - ces commandes demandent les secrets à **Coffre ouvert**, qui affiche une autorisation (option « Ne plus demander pendant 10 minutes »). Sans l'application ouverte, la ligne de commande demande le mot de passe maître ;
-  - le kit contient `coffre.exe` et « Installer la ligne de commande ».
+  - l’installateur contient `coffre.exe` et « Installer la ligne de commande ».
 - **Plugins** : `coffre plugin init gh coffre://Personnel/GitHub`, puis `coffre gh …` injecte GH_TOKEN, sans fichier de configuration en clair. 14 outils sont pris en charge : gh, glab, aws, az, npm, docker, openai, claude, stripe, hf, vercel, netlify, doctl, terraform.
 - **Signature des commits Git** avec une clé SSH du coffre, via l'agent de Coffre (accord demandé à chaque signature). Elle se configure par `coffre git setup` ou par Réglages › Développeur › Configurer Git. Vérifié : `git verify-commit` et `ssh-keygen -Y verify` acceptent les signatures Ed25519, ECDSA et RSA.
 - **Sentinelle développeur** :
   - repère les clés SSH privées sans phrase de passe dans ~/.ssh ;
   - analyse un dossier de code à la recherche de secrets en clair : jetons GitHub, clés AWS, Stripe, OpenAI, Anthropic, Slack, Google, npm, clés privées, mots de passe dans les .env (valeurs masquées) ;
   - aussi disponible par `coffre scan <dossier>`.
-- **Extension Firefox** (Firefox 128 et plus), dans le kit.
+- **Extension Firefox** (Firefox 128 et plus), dans l’installateur.
 - **Afficher en grand** : caractères géants numérotés (chiffres en bleu, symboles en rouge) dans une fenêtre épinglable au-dessus des autres, fermée au verrouillage.
 - **Clic droit dans la liste** : ouvrir, copier l'identifiant, le mot de passe ou le code 2FA, ouvrir le site, afficher en grand, copier la référence, favori, modifier, corbeille.
 - **Saisie automatique** depuis l'accès rapide (**Ctrl+Maj+Entrée**) : Coffre revient à l'application précédente et y tape l'identifiant, Tab, puis le mot de passe, sans passer par le presse-papiers.
@@ -462,13 +452,13 @@ Publiée le 17 décembre 2026.
 ## 0.0.8 — 13 novembre 2026
 
 **Diffuser et utiliser à plusieurs**
-- **Kit d'installation** fabriqué par `tools\release.ps1` sur le PC de l'éditeur. Il contient :
+- **Installateur** fabriqué par `tools\release.ps1` sur le PC de l'éditeur. Il contient :
   - `Installer Coffre.cmd`, qui approuve le certificat de l'éditeur (une seule autorisation Windows par ordinateur) puis installe ou met à jour le paquet MSIX signé ;
   - une version portable de secours ;
   - l'extension Chrome/Edge ;
   - une notice LISEZ-MOI et le guide de démarrage.
 - **Signature** : certificat auto-signé `CN=Erc` créé une fois dans le magasin de l'éditeur et réutilisé pour chaque version, afin que les mises à jour s'installent par-dessus. Les paquets sont horodatés quand Internet est disponible.
-- **Mises à jour** : refaire « Installer Coffre » avec le nouveau kit. Le coffre (Documents\Coffre) et les réglages sont conservés. « Rechercher une mise à jour » l'explique, au lieu d'afficher une erreur.
+- **Mises à jour** : refaire « Installer Coffre » avec le nouvel installateur. Le coffre (Documents\Coffre) et les réglages sont conservés. « Rechercher une mise à jour » l'explique, au lieu d'afficher une erreur.
 - **Guide de démarrage** dans l'application (bouton « Aide », menu ⋮, écran de verrouillage, Réglages › À propos) : installation, mot de passe maître et kit d'urgence, import, extension, coffres partagés à plusieurs.
 - **« Copier mon code de partage »** dans le menu ⋮, pour rejoindre un coffre partagé.
 - La feuille de route « Développeurs et confort » (FIDO2, signature Git, `coffre run`…) passe en 0.0.9.
