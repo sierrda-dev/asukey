@@ -1,20 +1,21 @@
 {
-    "version":  "0.4.1",
-    "date":  "2026-12-14",
+    "version":  "0.4.3",
+    "date":  "2026-12-21",
     "notes":  [
-                  "Sécurité de connexion redessinée : dans la fiche d\u0027un identifiant, le bloc montre trois étapes reliées, mot de passe, 2FA et clé d\u0027accès. Une étape configuré…",
-                  "Déverrouillage par clé de sécurité : une YubiKey ou une autre clé FIDO2 déverrouille asukey, en plus du mot de passe maître et de Windows Hello. Réglages › S…",
-                  "Alias e-mail : une adresse différente pour chaque site, créée chez SimpleLogin, addy.io ou Fastmail et transférée vers ta boîte. Réglages › Générateur › Serv…",
-                  "Confirmation avant d\u0027abandonner une saisie : fermer l\u0027éditeur (✕, Échap ou ←) après avoir modifié quelque chose demande « Abandonner tes modifications ? » av…",
-                  "Fenêtre étroite : asukey s\u0027utilise maintenant dans une fenêtre de 520 px de large (ancrée sur un côté de l\u0027écran). Sous 1 000 px, la barre latérale se masque…",
-                  "Extension : version 0.4.1 (Chrome, Edge, Firefox), qui ajoute « Créer un alias e-mail ».",
-                  "Connexion avec le navigateur : si une autre copie d\u0027asukey (par exemple la version installée) occupe déjà la connexion, asukey le signale, puis la reprend dè…",
-                  "Extension, deux gestionnaires à la fois : quand un autre gestionnaire de mots de passe (une autre extension) est repéré dans une page, la fenêtre de l\u0027extens…"
+                  "Sentinelle, « Réparer ma sécurité » : cliquer sur « Arrêter » pendant le parcours guidé ne fait plus planter asukey. Après « Ignorer », la liste ouverte se réaffiche aussitôt sans l’élément ignoré.",
+                  "Transitions plus douces : les pages, les fiches et les rubriques des réglages apparaissent en fondu court avec une légère montée, au lieu de glisser. Le passage de l’écran de verrouillage au coffre aussi. Les cartes des réglages ne se rejouent plus à chaque clic sur un bouton…",
+                  "Boîtes de dialogue (coffre partagé, envoi sécurisé, invitations, guide, nouveautés, compte) : la barre de défilement fine d’asukey, avec une marge, au lieu de la longue ligne grise de Windows qui passait sur le contenu.",
+                  "Aide › À propos : nouveau bandeau aux couleurs du logo (bleu et violet), avec « Tes mots de passe restent chez toi. » et trois repères : chiffré sur ce PC, sans compte, logiciel libre.",
+                  "Aide › Guide de démarrage : deux façons d’installer asukey sur Windows, le Microsoft Store ou l’installateur asukey-\u003cversion\u003e-setup.exe sur GitHub. Le zip n’y figure plus.",
+                  "Un seul fichier Windows hors Store : l’installateur asukey-\u003cversion\u003e-setup.exe. Le fichier zip n’est plus proposé au téléchargement, ni annoncé dans version.json. asukey télécharge l’installateur pour se mettre à jour.",
+                  "Si asukey 0.4.2 est déjà installé hors du Microsoft Store : cette copie ne sait lire que l’ancien fichier zip. Elle ne pourra plus se mettre à jour toute seule. Ton coffre n’est pas effacé. Va sur [la page de téléchargement](https://sierrda-dev.github.io/asukey), télécharge le…",
+                  "Les fichiers d’installation restent seulement à l’intérieur de l’installateur, pour que Windows et la mise à jour puissent les lire. Ils ne sont plus un téléchargement.",
+                  "Extension : version 0.4.3 (Chrome, Edge, Firefox), alignée sur l’app (pas de changement dans l’extension)."
               ],
-    "kit":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.1/asukey-0.4.1-kit.zip",
+    "setup":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.3/asukey-0.4.3-setup.exe",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
     "sha256":  {
-                   "asukey-0.4.1-kit.zip":  "d8ad8aa0376f2afd0e9f730ef406ca0db9f939b32339c1d4786bf357def70ccf"
+                   "asukey-0.4.3-setup.exe":  "db6b67d53fd17965cdd6706e3c133682893b5805816f0cc42c67d3439785c706"
                }
 }
