@@ -1,21 +1,25 @@
 {
-    "version":  "0.4.3",
-    "date":  "2026-12-21",
+    "version":  "1.0.0",
+    "date":  "2026-12-26",
     "notes":  [
-                  "Sentinelle, « Réparer ma sécurité » : cliquer sur « Arrêter » pendant le parcours guidé ne fait plus planter asukey. Après « Ignorer », la liste ouverte se réaffiche aussitôt sans l’élément ignoré.",
-                  "Transitions plus douces : les pages, les fiches et les rubriques des réglages apparaissent en fondu court avec une légère montée, au lieu de glisser. Le passage de l’écran de verrouillage au coffre aussi. Les cartes des réglages ne se rejouent plus à chaque clic sur un bouton…",
-                  "Boîtes de dialogue (coffre partagé, envoi sécurisé, invitations, guide, nouveautés, compte) : la barre de défilement fine d’asukey, avec une marge, au lieu de la longue ligne grise de Windows qui passait sur le contenu.",
-                  "Aide › À propos : nouveau bandeau aux couleurs du logo (bleu et violet), avec « Tes mots de passe restent chez toi. » et trois repères : chiffré sur ce PC, sans compte, logiciel libre.",
-                  "Aide › Guide de démarrage : deux façons d’installer asukey sur Windows, le Microsoft Store ou l’installateur asukey-\u003cversion\u003e-setup.exe sur GitHub. Le zip n’y figure plus.",
-                  "Un seul fichier Windows hors Store : l’installateur asukey-\u003cversion\u003e-setup.exe. Le fichier zip n’est plus proposé au téléchargement, ni annoncé dans version.json. asukey télécharge l’installateur pour se mettre à jour.",
-                  "Si asukey 0.4.2 est déjà installé hors du Microsoft Store : cette copie ne sait lire que l’ancien fichier zip. Elle ne pourra plus se mettre à jour toute seule. Ton coffre n’est pas effacé. Va sur [la page de téléchargement](https://sierrda-dev.github.io/asukey), télécharge le…",
-                  "Les fichiers d’installation restent seulement à l’intérieur de l’installateur, pour que Windows et la mise à jour puissent les lire. Ils ne sont plus un téléchargement.",
-                  "Extension : version 0.4.3 (Chrome, Edge, Firefox), alignée sur l’app (pas de changement dans l’extension)."
+                  "Nouveau style, partout : boutons, champs et rubriques deviennent des capsules, et les menus deviennent des pilules, noires en clair et blanches en sombre. Le bleu est réservé à « Nouvel élément », à l’élément ouvert et aux liens.",
+                  "Voici Suki, la mascotte d’asukey : une petite pilule avec un visage, en bas à droite. Clique sur elle et elle te donne le conseil du moment, pour l’élément ouvert ou pour tout ton coffre.",
+                  "Premier démarrage avec Suki : elle se réveille et te pose ses questions, une par écran. Ton prénom, ton mot de passe maître (elle regarde ailleurs quand tu le tapes), le kit d’urgence, Windows Hello, l’import, l’extension, les logos des sites et les clés d’accès.",
+                  "Extension du navigateur, même style : la fenêtre, la liste sous les champs et les bulles deviennent des pilules, noires en clair et blanches en sombre.",
+                  "Sentinelle, changer un mot de passe pas à pas : asukey t’accompagne en trois étapes. Copie le nouveau mot de passe, change-le sur le site, puis confirme ici. Ta fiche garde l’ancien jusqu’à ta confirmation : tu ne peux plus te retrouver avec un mot de passe que le site ne connaît pas.",
+                  "Reprendre plus tard : dès que tu copies le nouveau mot de passe, il est gardé à côté de l’ancien. Tu peux fermer asukey et cliquer sur « Reprendre », dans la fiche ou dans la Sentinelle, même sur un autre appareil. « Je ne l’ai pas changé » annule.",
+                  "Depuis une alerte ou une fiche : « Changer » ouvre directement ce mot de passe, avec la raison de l’alerte et le nom des autres comptes qui utilisent le même.",
+                  "Correction : les mots de passe trouvés dans des fuites restent signalés quand tu quittes la Sentinelle, et comptent dans la pastille de la barre latérale. Le résultat est effacé au verrouillage.",
+                  "Interface épurée : moins de cadres, moins de couleurs, les mêmes fonctions.",
+                  "Recherche : la barre du haut a toujours un contour et elle est plus longue. Dans les résultats, deux boutons copient directement l’identifiant ou le mot de passe, sans ouvrir la fiche. Au clavier : ↓ pour choisir, puis Maj+Entrée pour l’identifiant ou Ctrl+Maj+C pour le mot de passe.",
+                  "Mode présentation retiré. Pour montrer asukey dans un partage d’écran, désactive « Masquer asukey des captures d’écran » dans Réglages › Sécurité : tes mots de passe restent masqués tant que tu ne cliques pas sur l’œil.",
+                  "Gestionnaire de passkeys de Windows : l’option n’est plus proposée quand asukey est lancé sans installation. Windows la refusait avec l’erreur 0x80073D54.",
+                  "Sentinelle, comptes en ordre : le score sur 100 disparaît. Un bloc par compte montre combien sont en ordre, une liste dit quoi changer d’abord, et le reste attend dans « Quand tu auras le temps ». Les éléments qui expirent bientôt y sont aussi."
               ],
-    "setup":  "https://github.com/sierrda-dev/asukey/releases/download/v0.4.3/asukey-0.4.3-setup.exe",
+    "setup":  "https://github.com/sierrda-dev/asukey/releases/download/v1.0.0/asukey-1.0.0-setup.exe",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
     "sha256":  {
-                   "asukey-0.4.3-setup.exe":  "db6b67d53fd17965cdd6706e3c133682893b5805816f0cc42c67d3439785c706"
+                   "asukey-1.0.0-setup.exe":  "9ed8226a6a602c1fa29d7bf713fece5d77b07f24a0bcd3f286ff1b0c29e73593"
                }
 }
