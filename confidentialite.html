@@ -32,7 +32,7 @@
   })();
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Politique de confidentialité : asukey","url":"https://asukey.com/confidentialite.html","inLanguage":"fr-FR","isPartOf":{"@id":"https://asukey.com/#website"},"dateModified":"2026-12-18"}
+{"@context":"https://schema.org","@type":"WebPage","name":"Politique de confidentialité : asukey","url":"https://asukey.com/confidentialite.html","inLanguage":"fr-FR","isPartOf":{"@id":"https://asukey.com/#website"},"dateModified":"2026-12-26"}
 </script>
 </head>
 <body>
@@ -77,7 +77,7 @@
 <section class="container doc-hero" aria-labelledby="titre">
   <h1 id="titre">Nous ne collectons rien.</h1>
   <p class="lead">asukey fonctionne entièrement sur votre ordinateur. L’éditeur ne collecte, ne reçoit et ne stocke aucune donnée : ni mots de passe, ni profil, ni statistiques d’utilisation, ni rapports d’erreur.</p>
-  <p class="meta">Politique de confidentialité, mise à jour le <time datetime="2026-12-18">18 décembre 2026</time>.</p>
+  <p class="meta">Politique de confidentialité, mise à jour le <time datetime="2026-12-26">26 décembre 2026</time>.</p>
 </section>
 
 <div class="container doc">
@@ -96,7 +96,7 @@
           <div><dt>Le coffre</dt><dd>Mots de passe, profil, photo et journal d’activité. C’est un fichier chiffré que vous enregistrez où vous voulez.</dd></div>
           <div><dt>Les réglages</dt><dd>Non secrets, ils sont dans <code>%LOCALAPPDATA%\asukey</code> (dossier propre à l’application quand elle est installée par paquet ou par le Microsoft Store). Si l’option est activée (Réglages › Sécurité), ils contiennent une copie de votre photo de profil pour l’écran de verrouillage, jamais votre nom.</dd></div>
           <div><dt>Le journal technique</dt><dd>Un journal local (<code>asukey.log</code>) qui ne contient jamais de secret.</dd></div>
-          <div><dt>Passkeys dans Windows</dt><dd>Désactivé par défaut. Si vous l’activez, asukey donne à Windows la liste de vos passkeys <strong>sans leur clé privée</strong> (site, identifiant de la passkey, nom d’utilisateur) pour qu’il vous les propose dans les navigateurs. Cette liste reste sur l’ordinateur, et Windows l’efface quand vous désactivez l’option.</dd></div>
+          <div><dt>Passkeys dans Windows</dt><dd>Désactivé par défaut. Une passkey est une clé d’accès qui permet de se connecter sans taper de mot de passe. Si vous activez ce mode, asukey donne à Windows la liste de vos passkeys <strong>sans leur clé privée</strong> (site, identifiant de la passkey, nom d’utilisateur) pour qu’il vous les propose dans les navigateurs. Cette liste reste sur l’ordinateur, et Windows l’efface quand vous désactivez l’option. Les clés privées ne quittent jamais le coffre.</dd></div>
       </dl>
     </div>
   </section>
@@ -106,18 +106,18 @@
       <p><strong>Les seules connexions, et ce qu’elles envoient.</strong></p>
         <div class="net-item"><h3>Vérification des fuites</h3><dl class="net">
           <div><dt>Destination</dt><dd><strong>api.pwnedpasswords.com</strong></dd></div>
-          <div><dt>Envoi</dt><dd>Seulement les 5 premiers caractères d’une empreinte du mot de passe. Le mot de passe ne quitte jamais l’ordinateur. Beaucoup de mots de passe partagent le même début d’empreinte, donc le service ne peut pas savoir lequel vous avez vérifié.</dd></div>
+          <div><dt>Envoi</dt><dd>Seulement les 5 premiers caractères d’une empreinte du mot de passe (un résumé calculé). Le mot de passe ne quitte jamais l’ordinateur. Cette méthode s’appelle le k-anonymat : beaucoup de mots de passe partagent le même début d’empreinte, donc le service ne peut pas savoir lequel vous avez vérifié.</dd></div>
           <div><dt>Activation</dt><dd>Désactivée par défaut.</dd></div>
         </dl></div>
         <div class="net-item"><h3>Mises à jour</h3><dl class="net">
-          <div><dt>Destination</dt><dd><strong>sierrda-dev.github.io</strong> pour la version téléchargée sur GitHub, <strong>Microsoft Store</strong> pour la version du Store.</dd></div>
-          <div><dt>Envoi</dt><dd>Aucune donnée personnelle (adresse IP vue par GitHub ou par Microsoft).</dd></div>
-          <div><dt>Activation</dt><dd>Une fois par jour, désactivable, pour la version téléchargée sur ce site. Aucune dans la version du Microsoft Store.</dd></div>
+          <div><dt>Destination</dt><dd><strong>sierrda-dev.github.io</strong> pour la version téléchargée sur GitHub : lecture de https://sierrda-dev.github.io/asukey/version.json, puis de l’installateur si vous acceptez la mise à jour. <strong>Microsoft Store</strong> pour la version du Store.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée personnelle (l’adresse IP est vue par GitHub ou par Microsoft, comme pour n’importe quelle page web).</dd></div>
+          <div><dt>Activation</dt><dd>Une fois par jour, désactivable (Réglages › À propos), pour la version téléchargée sur GitHub. Aucune vérification dans la version du Microsoft Store : le Store s’en charge.</dd></div>
         </dl></div>
         <div class="net-item"><h3>Logos des sites</h3><dl class="net">
-          <div><dt>Destination</dt><dd><strong>Chaque site enregistré</strong> dans un identifiant, directement, sans service tiers.</dd></div>
-          <div><dt>Envoi</dt><dd>Aucune donnée du coffre : seulement la demande de la page d’accueil et de l’icône du site (adresse IP vue par le site).</dd></div>
-          <div><dt>Activation</dt><dd>Activé par défaut, désactivable (Réglages › Confidentialité).</dd></div>
+          <div><dt>Destination</dt><dd><strong>Chaque site enregistré</strong> dans un identifiant (sa page d’accueil et son icône), directement, sans service tiers.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée du coffre : seulement la demande de la page d’accueil et de l’icône du site (l’adresse IP est vue par le site).</dd></div>
+          <div><dt>Activation</dt><dd>Nouveau coffre : asukey vous le demande au premier démarrage, et rien n’est téléchargé sans votre accord. Coffre déjà existant : activé par défaut. Modifiable à tout moment (Réglages › Confidentialité) ; jamais pour les adresses locales.</dd></div>
         </dl></div>
         <div class="net-item"><h3>Sites qui acceptent les clés d’accès</h3><dl class="net">
           <div><dt>Destination</dt><dd><strong>passkeys-api.2fa.directory</strong> (liste publique de 2factorauth, licence CC BY 4.0)</dd></div>
@@ -140,8 +140,8 @@
           <div><dt>Activation</dt><dd>Après association de l’extension avec l’application.</dd></div>
         </dl></div>
         <div class="net-item"><h3>Synchronisation</h3><dl class="net">
-          <div><dt>Destination</dt><dd><strong>OneDrive, Google Drive, Dropbox ou WebDAV</strong>, selon le service que vous choisissez (ou tout dossier déjà synchronisé).</dd></div>
-          <div><dt>Envoi</dt><dd>Le fichier du coffre, déjà chiffré, et ses pièces jointes chiffrées : le service ne peut pas les lire. Les jetons de connexion restent sur votre ordinateur, protégés par Windows (DPAPI).</dd></div>
+          <div><dt>Destination</dt><dd><strong>OneDrive, Google Drive, Dropbox ou WebDAV</strong>, selon le service que vous choisissez (Microsoft, Google, Dropbox, ou le serveur WebDAV dont vous donnez l’adresse), ou tout dossier déjà synchronisé.</dd></div>
+          <div><dt>Envoi</dt><dd>Le fichier du coffre, déjà chiffré, et ses pièces jointes chiffrées : le service ne peut pas les lire. Les jetons de connexion et le mot de passe WebDAV restent sur votre ordinateur, protégés par Windows (DPAPI).</dd></div>
           <div><dt>Activation</dt><dd>Seulement si vous connectez un compte ou un dossier (Réglages › Synchronisation). Déconnexion à tout moment.</dd></div>
         </dl></div>
     </div>
