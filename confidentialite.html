@@ -1,49 +1,180 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>asukey — Politique de confidentialité</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.6 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; }
-  h1 { font-size: 28px; margin-bottom: 4px; } .sub { opacity: .7; margin-top: 0; }
-  table { border-collapse: collapse; width: 100%; font-size: 14.5px; } th, td { border: 1px solid rgba(127,127,127,.35); padding: 8px 10px; text-align: left; vertical-align: top; }
-  code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 4px; }
-</style>
+<title>Politique de confidentialité, asukey</title>
+<meta name="description" content="asukey fonctionne entièrement sur votre ordinateur : l’éditeur ne collecte aucune donnée. Détail des données locales et des seules connexions réseau de l’application.">
+<link rel="canonical" href="https://asukey.com/confidentialite.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="asukey">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://asukey.com/confidentialite.html">
+<meta property="og:title" content="Politique de confidentialité : asukey">
+<meta property="og:description" content="asukey fonctionne entièrement sur votre ordinateur. L’éditeur ne collecte aucune donnée.">
+<meta property="og:image" content="https://asukey.com/img/og-image.jpg?v=2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4F8FC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1620" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" href="/img/icon-192.png?v=2" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/epilogue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=8">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('asukey-theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.classList.add('js');
+  })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Politique de confidentialité : asukey","url":"https://asukey.com/confidentialite.html","inLanguage":"fr-FR","isPartOf":{"@id":"https://asukey.com/#website"},"dateModified":"2026-12-18"}
+</script>
 </head>
 <body>
-<h1>Politique de confidentialité</h1>
-<p class="sub">asukey, gestionnaire de mots de passe pour Windows · Dernière mise à jour : 18 décembre 2026</p>
+<div class="page-bg" aria-hidden="true"></div>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
-<p><b>Responsable</b> : sierrda-dev, éditeur d'asukey. Contact : <a href="https://github.com/sierrda-dev/asukey/issues">github.com/sierrda-dev/asukey/issues</a>.</p>
+<header class="site-header" id="hdr">
+  <div class="container bar">
+    <a class="brand" href="/" aria-label="asukey, accueil">
+      <img src="/img/logo-64.png?v=2" alt="" width="28" height="28">
+      <span>asukey</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="hide-sm" href="/#plateformes">Plateformes</a>
+      <a class="hide-sm" href="/#open-source">Open source</a>
+      <a class="hide-sm" href="/#fonctions">Fonctions</a>
+      <a class="hide-sm" href="/#feuille-de-route">Feuille de route</a>
+      <a class="hide-sm" href="/#questions">Questions</a>
+      <button class="iconbtn" id="theme" type="button" aria-label="Changer de thème">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path id="theme-icon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+      </button>
+      <a class="btn btn--primary btn--sm" href="https://apps.microsoft.com/detail/9PNJ014KZP63" rel="noopener noreferrer" target="_blank">Télécharger</a>
+      <button class="iconbtn menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      </button>
+    </nav>
+  </div>
+  <nav class="mobile-menu" id="menu" aria-label="Menu" hidden>
+    <div class="container">
+      <a href="/#plateformes">Plateformes</a>
+      <a href="/#android">Bêta Android</a>
+      <a href="/#open-source">Open source</a>
+      <a href="/#fonctions">Fonctions</a>
+      <a href="/#feuille-de-route">Feuille de route</a>
+      <a href="/#questions">Questions</a>
+      <a href="/confidentialite.html" aria-current="page">Confidentialité</a>
+    </div>
+  </nav>
+</header>
 
-<h2>Données traitées</h2>
-<p>asukey fonctionne <b>entièrement sur ton ordinateur</b>. L'éditeur ne collecte, ne reçoit et ne stocke <b>aucune</b> donnée : ni mots de passe, ni profil, ni statistiques d'utilisation, ni rapports d'erreur.</p>
-<ul>
-  <li>Le coffre (mots de passe, profil, photo, journal d'activité) est un fichier chiffré : un fichier brouillé que seul ton mot de passe peut lire. Tu l'enregistres où tu veux.</li>
-  <li>Les réglages, non secrets, sont dans <code>%LOCALAPPDATA%\asukey</code> (dossier Windows réservé à l'application, quand elle est installée par paquet ou par le Microsoft Store). Si l'option est activée (Réglages › Sécurité), ils contiennent une copie de ta photo de profil pour l'écran de verrouillage ; jamais ton nom.</li>
-  <li>Un journal technique local (<code>asukey.log</code>) ne contient jamais de secret.</li>
-  <li>Gestionnaire de passkeys de Windows (désactivé par défaut) : une passkey est une clé d'accès qui permet de se connecter sans taper de mot de passe. Si tu actives ce mode, asukey donne à Windows la liste de tes passkeys <strong>sans leur clé privée</strong> (site, identifiant de la passkey, nom d'utilisateur) pour qu'il te les propose dans les navigateurs. Cette liste reste sur l'ordinateur et Windows l'efface quand tu désactives l'option. Les clés privées ne quittent jamais le coffre.</li>
-</ul>
+<main id="contenu">
+<section class="container doc-hero" aria-labelledby="titre">
+  <h1 id="titre">Nous ne collectons rien.</h1>
+  <p class="lead">asukey fonctionne entièrement sur votre ordinateur. L’éditeur ne collecte, ne reçoit et ne stocke aucune donnée : ni mots de passe, ni profil, ni statistiques d’utilisation, ni rapports d’erreur.</p>
+  <p class="meta">Politique de confidentialité, mise à jour le <time datetime="2026-12-18">18 décembre 2026</time>.</p>
+</section>
 
-<h2>Connexions réseau</h2>
-<table>
-  <tr><th>Fonction</th><th>Destination</th><th>Données envoyées</th><th>Activation</th></tr>
-  <tr><td>Vérification des fuites</td><td>api.pwnedpasswords.com</td><td>seulement les 5 premiers caractères d'une empreinte du mot de passe (un résumé calculé). Le mot de passe ne quitte jamais l'ordinateur. Beaucoup de mots de passe partagent le même début d'empreinte, donc le service ne peut pas savoir lequel tu as vérifié</td><td>désactivée par défaut</td></tr>
-  <tr><td>Mises à jour (version téléchargée sur ce site)</td><td>sierrda-dev.github.io</td><td>aucune donnée personnelle (adresse IP vue par GitHub)</td><td>une fois par jour, désactivable ; aucune dans la version du Microsoft Store</td></tr>
-  <tr><td>Logos des sites</td><td>chaque site enregistré dans un identifiant, directement (sans service tiers)</td><td>aucune donnée du coffre : seulement la demande de la page d'accueil et de l'icône du site (adresse IP vue par le site)</td><td>activé par défaut, désactivable (Réglages › Confidentialité)</td></tr>
-  <tr><td>Sites qui acceptent les clés d'accès</td><td>passkeys-api.2fa.directory (liste publique de 2factorauth, CC BY 4.0)</td><td>rien : la liste entière, la même pour tout le monde, est téléchargée au plus une fois par semaine ; la comparaison avec tes sites se fait sur l'ordinateur</td><td>activé par défaut, désactivable (Réglages › Confidentialité)</td></tr>
-  <tr><td>Alias e-mail</td><td>SimpleLogin, addy.io, Fastmail, ou ton serveur auto-hébergé</td><td>le nom du site (dans la note de l'alias) et ton jeton d'API ; rien d'autre du coffre. Le jeton reste sur l'ordinateur, protégé par Windows (DPAPI)</td><td>seulement si tu choisis un service (Réglages › Générateur), et seulement quand tu demandes un alias</td></tr>
-  <tr><td>Changer sur le site</td><td>le site de l'identifiant (page d'accueil ou <code>/.well-known/change-password</code>)</td><td>aucune donnée du coffre : seulement la demande de l'adresse de la page de changement, sans cookie ni identifiant</td><td>seulement quand tu cliques « Changer sur le site »</td></tr>
-  <tr><td>Extension du navigateur</td><td>127.0.0.1 (ton ordinateur)</td><td>adresse du site visité, identifiants demandés</td><td>après association</td></tr>
-  <tr><td>Synchronisation directe avec OneDrive, Google Drive, Dropbox ou un serveur WebDAV</td><td>le service que tu choisis (Microsoft, Google, Dropbox, ou le serveur WebDAV dont tu donnes l'adresse)</td><td>le fichier du coffre, déjà chiffré (et ses pièces jointes chiffrées) : le service ne peut pas le lire. Les jetons de connexion et le mot de passe WebDAV restent sur ton ordinateur, protégés par Windows (DPAPI)</td><td>seulement si tu connectes un compte (Réglages › Synchronisation) ; déconnexion à tout moment</td></tr>
-</table>
+<div class="container doc">
+  <section class="doc-sec" aria-labelledby="s-resp">
+    <h2 id="s-resp">Responsable</h2>
+    <div class="doc-body">
+      <p><strong>sierrda-dev</strong>, éditeur d’asukey, gestionnaire de mots de passe pour Windows.</p>
+      <p>Pour toute question : <a href="mailto:hello@asukey.com">hello@asukey.com</a> ou <a href="https://github.com/sierrda-dev/asukey/issues" rel="noopener noreferrer" target="_blank">github.com/sierrda-dev/asukey/issues</a>.</p>
+    </div>
+  </section>
+  <section class="doc-sec" aria-labelledby="s-local">
+    <h2 id="s-local">Données sur votre ordinateur</h2>
+    <div class="doc-body">
+      <p><strong>Tout reste chez vous.</strong></p>
+      <dl class="net">
+          <div><dt>Le coffre</dt><dd>Mots de passe, profil, photo et journal d’activité. C’est un fichier chiffré que vous enregistrez où vous voulez.</dd></div>
+          <div><dt>Les réglages</dt><dd>Non secrets, ils sont dans <code>%LOCALAPPDATA%\asukey</code> (dossier propre à l’application quand elle est installée par paquet ou par le Microsoft Store). Si l’option est activée (Réglages › Sécurité), ils contiennent une copie de votre photo de profil pour l’écran de verrouillage, jamais votre nom.</dd></div>
+          <div><dt>Le journal technique</dt><dd>Un journal local (<code>asukey.log</code>) qui ne contient jamais de secret.</dd></div>
+          <div><dt>Passkeys dans Windows</dt><dd>Désactivé par défaut. Si vous l’activez, asukey donne à Windows la liste de vos passkeys <strong>sans leur clé privée</strong> (site, identifiant de la passkey, nom d’utilisateur) pour qu’il vous les propose dans les navigateurs. Cette liste reste sur l’ordinateur, et Windows l’efface quand vous désactivez l’option.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="doc-sec" aria-labelledby="s-net">
+    <h2 id="s-net">Connexions réseau</h2>
+    <div class="doc-body net-list">
+      <p><strong>Les seules connexions, et ce qu’elles envoient.</strong></p>
+        <div class="net-item"><h3>Vérification des fuites</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>api.pwnedpasswords.com</strong></dd></div>
+          <div><dt>Envoi</dt><dd>Seulement les 5 premiers caractères d’une empreinte du mot de passe. Le mot de passe ne quitte jamais l’ordinateur. Beaucoup de mots de passe partagent le même début d’empreinte, donc le service ne peut pas savoir lequel vous avez vérifié.</dd></div>
+          <div><dt>Activation</dt><dd>Désactivée par défaut.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Mises à jour</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>sierrda-dev.github.io</strong> pour la version téléchargée sur GitHub, <strong>Microsoft Store</strong> pour la version du Store.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée personnelle (adresse IP vue par GitHub ou par Microsoft).</dd></div>
+          <div><dt>Activation</dt><dd>Une fois par jour, désactivable, pour la version téléchargée sur ce site. Aucune dans la version du Microsoft Store.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Logos des sites</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>Chaque site enregistré</strong> dans un identifiant, directement, sans service tiers.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée du coffre : seulement la demande de la page d’accueil et de l’icône du site (adresse IP vue par le site).</dd></div>
+          <div><dt>Activation</dt><dd>Activé par défaut, désactivable (Réglages › Confidentialité).</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Sites qui acceptent les clés d’accès</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>passkeys-api.2fa.directory</strong> (liste publique de 2factorauth, licence CC BY 4.0)</dd></div>
+          <div><dt>Envoi</dt><dd>Rien de votre coffre : la liste entière, la même pour tout le monde, est téléchargée au plus une fois par semaine. La comparaison avec vos sites se fait sur l’ordinateur.</dd></div>
+          <div><dt>Activation</dt><dd>Activé par défaut, désactivable (Réglages › Confidentialité).</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Alias e-mail</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>SimpleLogin, addy.io, Fastmail</strong>, ou votre serveur auto-hébergé.</dd></div>
+          <div><dt>Envoi</dt><dd>Le nom du site (dans la note de l’alias) et votre jeton d’API ; rien d’autre du coffre. Le jeton reste sur l’ordinateur, protégé par Windows (DPAPI).</dd></div>
+          <div><dt>Activation</dt><dd>Seulement si vous choisissez un service (Réglages › Générateur), et seulement quand vous demandez un alias.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Changer le mot de passe sur le site</h3><dl class="net">
+          <div><dt>Destination</dt><dd>Le site de l’identifiant (page d’accueil ou <code>/.well-known/change-password</code>).</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée du coffre : seulement la demande de l’adresse de la page de changement, sans cookie ni identifiant.</dd></div>
+          <div><dt>Activation</dt><dd>Seulement quand vous cliquez « Changer sur le site ».</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Extension du navigateur</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>127.0.0.1</strong>, c’est-à-dire votre propre ordinateur.</dd></div>
+          <div><dt>Envoi</dt><dd>L’adresse du site visité et les identifiants demandés.</dd></div>
+          <div><dt>Activation</dt><dd>Après association de l’extension avec l’application.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Synchronisation</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>OneDrive, Google Drive, Dropbox ou WebDAV</strong>, selon le service que vous choisissez (ou tout dossier déjà synchronisé).</dd></div>
+          <div><dt>Envoi</dt><dd>Le fichier du coffre, déjà chiffré, et ses pièces jointes chiffrées : le service ne peut pas les lire. Les jetons de connexion restent sur votre ordinateur, protégés par Windows (DPAPI).</dd></div>
+          <div><dt>Activation</dt><dd>Seulement si vous connectez un compte ou un dossier (Réglages › Synchronisation). Déconnexion à tout moment.</dd></div>
+        </dl></div>
+    </div>
+  </section>
+  <section class="doc-sec" aria-labelledby="s-share">
+    <h2 id="s-share">Partage et urgence</h2>
+    <div class="doc-body">
+      <p>Les fichiers partagés et les accès d’urgence sont <strong>chiffrés pour chaque destinataire</strong>. L’hébergeur que vous choisissez (OneDrive, NAS…) ne peut pas les lire. Il voit seulement leur taille et leur date de modification, selon sa propre politique de confidentialité.</p>
+    </div>
+  </section>
+  <section class="doc-sec" aria-labelledby="s-rights">
+    <h2 id="s-rights">Vos droits</h2>
+    <div class="doc-body">
+      <p>L’éditeur ne détenant aucune donnée, vos droits (accès, rectification, effacement, portabilité) s’exercent directement dans l’application : modification, export ou suppression du fichier du coffre.</p>
+    </div>
+  </section>
+</div>
+</main>
 
-<h2>Partage de coffres et accès d'urgence</h2>
-<p>Les fichiers partagés et les accès d'urgence sont chiffrés pour chaque destinataire ; l'hébergeur que tu choisis (OneDrive, NAS…) ne peut pas les lire. Il voit leur taille et leur date de modification, selon sa propre politique de confidentialité.</p>
+<footer class="container site-footer">
+  <a class="brand" href="/"><img src="/img/logo-64.png?v=2" alt="" width="28" height="28" loading="lazy"><span>asukey</span></a>
+  <p class="colophon">asukey est un gestionnaire de mots de passe local et open source, publié sous licence GPLv3 par sierrda-dev et fait en France. Le <a href="https://github.com/sierrda-dev/asukey-app" rel="noopener noreferrer" target="_blank">code source</a>, le <a href="https://github.com/sierrda-dev/asukey/blob/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">journal des versions</a> et les mises à jour sont sur GitHub. Une question ? Écrivez à <a href="mailto:hello@asukey.com">hello@asukey.com</a> ou lisez la <a href="/#questions">FAQ</a>.</p>
+  <nav class="foot-links" aria-label="Pied de page">
+    <a href="/#plateformes">Plateformes</a>
+    <a href="/#open-source">Open source</a>
+    <a href="/#fonctions">Fonctions</a>
+    <a href="/#feuille-de-route">Feuille de route</a>
+    <a href="/confidentialite.html">Confidentialité</a>
+    <a href="/CONDITIONS.md">Conditions</a>
+  </nav>
+  <p class="legal">© 2026 sierrda-dev</p>
+</footer>
 
-<h2>Tes droits</h2>
-<p>Aucune donnée n'étant détenue par l'éditeur, tes droits (accès, rectification, effacement, portabilité) s'exercent directement dans l'application : modification, export, suppression du fichier du coffre.</p>
+<script src="/assets/site.js?v=7" defer></script>
 </body>
 </html>
