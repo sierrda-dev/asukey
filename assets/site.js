@@ -178,7 +178,7 @@
   /* Feuille de route : barres de progression */
   var STAGES = ['Conception', 'Développement', 'Tests', 'Bêta', 'Disponible'];
   var tracks = document.querySelectorAll('.track');
-  Array.prototype.forEach.call(tracks, function (t) {
+  function paintTrack(t) {
     var stage = Math.max(1, Math.min(5, +t.getAttribute('data-stage') || 1));
     var pct = Math.max(0, Math.min(100, +t.getAttribute('data-progress') || 0));
     if (pct >= 100) t.classList.add('done');
@@ -188,14 +188,17 @@
     }).join('');
     var meter = t.querySelector('.meter');
     meter.setAttribute('aria-valuetext', pct + ' %, étape ' + stage + ' sur 5 : ' + STAGES[stage - 1]);
-    for (var k = 1; k < 5; k++) {
-      var tk = document.createElement('span'); tk.className = 'tick'; tk.style.left = (k * 20) + '%'; meter.appendChild(tk);
+    if (!meter.querySelector('.tick')) {
+      for (var k = 1; k < 5; k++) {
+        var tk = document.createElement('span'); tk.className = 'tick'; tk.style.left = (k * 20) + '%'; meter.appendChild(tk);
+      }
     }
     t._pct = pct;
     t.style.setProperty('--p', pct / 100);
     meter.setAttribute('aria-valuenow', pct);
     t.querySelector('.pct').textContent = pct + ' %';
-  });
+  }
+  Array.prototype.forEach.call(tracks, paintTrack);
   function play(t) {
     if (t._played) return; t._played = true;
     var fill = t.querySelector('.fill'), out = t.querySelector('.pct');
@@ -219,6 +222,54 @@
     Array.prototype.forEach.call(tracks, function (t) { io.observe(t); });
   } else {
     Array.prototype.forEach.call(tracks, play);
+  }
+
+  /* Version Mac : affichée seulement quand version.json annonce le dmg de cette version. */
+  function each(root, sel, fn) { Array.prototype.forEach.call(root.querySelectorAll(sel), fn); }
+  function macRelease(info) {
+    if (!info || typeof info.version !== 'string' || !/^\d+(\.\d+)+$/.test(info.version)) return null;
+    var file = 'asukey-' + info.version + '-mac.dmg';
+    var url = 'https://github.com/sierrda-dev/asukey/releases/download/v' + info.version + '/' + file;
+    var sum = info.sha256 && info.sha256[file];
+    if (info.mac !== url || typeof sum !== 'string' || !/^[0-9a-f]{64}$/i.test(sum)) return null;
+    return { url: url, file: file };
+  }
+  function showMac(mac) {
+    each(document, '[data-mac-pending]', function (el) { el.parentNode.removeChild(el); });
+    each(document, 'template[data-mac-ready]', function (tpl) {
+      var part = tpl.content.cloneNode(true);
+      each(part, '[data-mac-link]', function (a) { a.setAttribute('href', mac.url); });
+      each(part, '[data-mac-file]', function (el) { el.textContent = mac.file; });
+      tpl.parentNode.replaceChild(part, tpl);
+    });
+    var road = $('road-mac');
+    if (road) {
+      road.setAttribute('data-stage', '5');
+      road.setAttribute('data-progress', '100');
+      road.querySelector('.note').textContent = 'Application native, à télécharger sur GitHub.';
+      paintTrack(road);
+    }
+    var ld = document.querySelector('script[type="application/ld+json"]');
+    if (ld) {
+      try {
+        var data = JSON.parse(ld.textContent);
+        (data['@graph'] || []).forEach(function (node) {
+          if (node['@type'] === 'SoftwareApplication') node.operatingSystem = 'Windows 11, macOS 13 ou plus récent';
+          (node.mainEntity || []).forEach(function (q) {
+            if (q.name === 'asukey est-il disponible sur Mac ou iPhone ?') {
+              q.acceptedAnswer.text = 'Oui sur Mac, avec macOS 13 ou plus récent : asukey pour Mac se télécharge sur GitHub. La version iPhone est en test et n’est pas encore publiée.';
+            }
+          });
+        });
+        ld.textContent = JSON.stringify(data);
+      } catch (e) {}
+    }
+  }
+  if (window.fetch && document.querySelector('template[data-mac-ready]')) {
+    fetch('version.json', { cache: 'no-cache' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (info) { var mac = macRelease(info); if (mac) showMac(mac); })
+      .catch(function () {});
   }
 
   /* Apparition des sections */
