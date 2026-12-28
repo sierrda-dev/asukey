@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politique de confidentialité, asukey</title>
-<meta name="description" content="asukey fonctionne entièrement sur votre ordinateur : l’éditeur ne collecte aucune donnée. Détail des données locales et des seules connexions réseau de l’application.">
+<meta name="description" content="asukey fonctionne entièrement sur vos appareils : l’éditeur ne collecte aucune donnée. Détail des données locales et des connexions réseau sur Windows, Mac et iPhone.">
 <link rel="canonical" href="https://asukey.com/confidentialite.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="asukey">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://asukey.com/confidentialite.html">
 <meta property="og:title" content="Politique de confidentialité : asukey">
-<meta property="og:description" content="asukey fonctionne entièrement sur votre ordinateur. L’éditeur ne collecte aucune donnée.">
+<meta property="og:description" content="asukey fonctionne entièrement sur vos appareils. L’éditeur ne collecte aucune donnée.">
 <meta property="og:image" content="https://asukey.com/img/og-image.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F4F8FC" media="(prefers-color-scheme: light)">
@@ -32,7 +32,7 @@
   })();
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Politique de confidentialité : asukey","url":"https://asukey.com/confidentialite.html","inLanguage":"fr-FR","isPartOf":{"@id":"https://asukey.com/#website"},"dateModified":"2026-12-26"}
+{"@context":"https://schema.org","@type":"WebPage","name":"Politique de confidentialité : asukey","url":"https://asukey.com/confidentialite.html","inLanguage":"fr-FR","isPartOf":{"@id":"https://asukey.com/#website"},"dateModified":"2026-12-28"}
 </script>
 </head>
 <body>
@@ -76,20 +76,20 @@
 <main id="contenu">
 <section class="container doc-hero" aria-labelledby="titre">
   <h1 id="titre">Nous ne collectons rien.</h1>
-  <p class="lead">asukey fonctionne entièrement sur votre ordinateur. L’éditeur ne collecte, ne reçoit et ne stocke aucune donnée : ni mots de passe, ni profil, ni statistiques d’utilisation, ni rapports d’erreur.</p>
-  <p class="meta">Politique de confidentialité, mise à jour le <time datetime="2026-12-26">26 décembre 2026</time>.</p>
+  <p class="lead">asukey fonctionne entièrement sur vos appareils. L’éditeur ne collecte, ne reçoit et ne stocke aucune donnée : ni mots de passe, ni profil, ni statistiques d’utilisation, ni rapports d’erreur.</p>
+  <p class="meta">Politique de confidentialité, mise à jour le <time datetime="2026-12-28">28 décembre 2026</time>.</p>
 </section>
 
 <div class="container doc">
   <section class="doc-sec" aria-labelledby="s-resp">
     <h2 id="s-resp">Responsable</h2>
     <div class="doc-body">
-      <p><strong>sierrda-dev</strong>, éditeur d’asukey, gestionnaire de mots de passe pour Windows.</p>
+      <p><strong>sierrda-dev</strong>, éditeur d’asukey, gestionnaire de mots de passe.</p>
       <p>Pour toute question : <a href="mailto:hello@asukey.com">hello@asukey.com</a> ou <a href="https://github.com/sierrda-dev/asukey/issues" rel="noopener noreferrer" target="_blank">github.com/sierrda-dev/asukey/issues</a>.</p>
     </div>
   </section>
   <section class="doc-sec" aria-labelledby="s-local">
-    <h2 id="s-local">Données sur votre ordinateur</h2>
+    <h2 id="s-local">Windows&nbsp;: données sur votre ordinateur</h2>
     <div class="doc-body">
       <p><strong>Tout reste chez vous.</strong></p>
       <dl class="net">
@@ -101,9 +101,9 @@
     </div>
   </section>
   <section class="doc-sec" aria-labelledby="s-net">
-    <h2 id="s-net">Connexions réseau</h2>
+    <h2 id="s-net">Windows&nbsp;: connexions réseau</h2>
     <div class="doc-body net-list">
-      <p><strong>Les seules connexions, et ce qu’elles envoient.</strong></p>
+      <p><strong>Les seules connexions de la version Windows, et ce qu’elles envoient.</strong> Pour Mac et iPhone, voir <a href="#s-apple">Mac et iPhone</a>.</p>
         <div class="net-item"><h3>Vérification des fuites</h3><dl class="net">
           <div><dt>Destination</dt><dd><strong>api.pwnedpasswords.com</strong></dd></div>
           <div><dt>Envoi</dt><dd>Seulement les 5 premiers caractères d’une empreinte du mot de passe (un résumé calculé). Le mot de passe ne quitte jamais l’ordinateur. Cette méthode s’appelle le k-anonymat : beaucoup de mots de passe partagent le même début d’empreinte, donc le service ne peut pas savoir lequel vous avez vérifié.</dd></div>
@@ -146,6 +146,59 @@
         </dl></div>
     </div>
   </section>
+  <section class="doc-sec" aria-labelledby="s-apple">
+    <h2 id="s-apple">Mac et iPhone&nbsp;: données sur votre appareil</h2>
+    <div class="doc-body">
+      <p><strong>Ce qui est propre aux applications Mac et iPhone.</strong> L’éditeur ne reçoit aucune de ces données.</p>
+      <dl class="net">
+          <div><dt>Le coffre</dt><dd>Le même fichier chiffré que sur Windows. Sur Mac, vous choisissez où l’enregistrer. Sur iPhone, un nouveau coffre est rangé dans Sur mon iPhone › asukey, et un coffre existant s’ouvre depuis l’app Fichiers.</dd></div>
+          <div><dt>Copie locale de l’iPhone</dt><dd>asukey garde sur l’iPhone une copie du fichier du coffre, chiffrée comme l’original, pour l’ouvrir en lecture seule quand le fichier n’est pas joignable. Cette copie ne contient pas les pièces jointes. Elle est protégée par le chiffrement de l’iPhone et exclue des sauvegardes de l’appareil. L’extension de remplissage automatique peut la lire. Elle est effacée quand vous choisissez « Ouvrir un autre coffre ».</dd></div>
+          <div><dt>Les réglages</dt><dd>Ils sont gardés sur l’appareil, hors du coffre. Sur Mac, ils contiennent l’emplacement du coffre et, si l’option est activée (Réglages › Sécurité, activée par défaut), une copie de votre photo de profil pour l’écran de verrouillage. Sur iPhone, ils contiennent un lien vers le fichier du coffre, une copie de votre photo de profil, vos dernières recherches (effaçables depuis la recherche), ainsi que les références des éléments ouverts récemment, des champs épinglés et du nombre d’ouvertures de chaque élément, sans leur contenu.</dd></div>
+          <div><dt>Trousseau</dt><dd>Si vous activez Touch ID ou Face ID, une clé qui ouvre le coffre est rangée dans le trousseau de l’appareil. Le mot de passe maître n’y est pas enregistré. Sur iPhone, cette clé est réservée à cet appareil et protégée par la biométrie. La clé secrète du coffre, si vous en utilisez une, est aussi gardée dans le trousseau.</dd></div>
+          <div><dt>Sauvegardes</dt><dd>Une sauvegarde chiffrée est créée au plus une fois par jour au déverrouillage. Sur Mac, elle va par défaut dans un dossier <code>Sauvegardes</code> à côté du coffre (Réglages › Sauvegardes). Sur iPhone, elle va dans Sur mon iPhone › asukey › Sauvegardes (Réglages › Données). Désactivable sur les deux.</dd></div>
+          <div><dt>Remplissage automatique</dt><dd>Une fois asukey activé comme fournisseur de remplissage dans les réglages du système, asukey confie à macOS ou à iOS la liste des sites et des noms d’utilisateur à proposer, ainsi que les identifiants de vos clés d’accès, <strong>sans mot de passe, sans code 2FA et sans clé privée</strong>. Si un nom d’utilisateur manque, le titre de la fiche peut le remplacer. Sur Mac, l’app laisse aussi à son extension de remplissage une copie chiffrée réduite aux identifiants, dans un dossier partagé entre les deux. Les clés d’accès créées depuis le remplissage attendent, chiffrées, d’être rangées dans le coffre. « Ouvrir un autre coffre » demande au système d’effacer la liste.</dd></div>
+          <div><dt>Spotlight, Raccourcis et Siri</dt><dd>Désactivé par défaut. Si vous activez « Mes fiches dans Spotlight et Siri » (Réglages › Confidentialité), asukey confie au système le titre, le site et la catégorie de vos fiches actives, et en garde une liste hors du coffre sur l’appareil. Cette liste reste disponible quand le coffre est verrouillé. Désactiver le réglage l’efface. Même quand ce réglage est coupé, une recherche de fiche dans Raccourcis peut renvoyer le titre et le site des fiches tant que le coffre est ouvert. Les actions de Raccourcis et de Siri ne renvoient aucun mot de passe ni code du coffre. Sur Mac, « Générer un mot de passe » copie un mot de passe neuf dans le presse-papiers.</dd></div>
+          <div><dt>Presse-papiers</dt><dd>Un secret copié est effacé du presse-papiers après le délai choisi dans Réglages › Sécurité, sauf si vous avez choisi « Jamais ». Sur iPhone, il reste sur cet appareil. Sur Mac, il est marqué confidentiel pour les gestionnaires de presse-papiers qui respectent cette convention, et l’effacement n’a lieu que si asukey est encore ouvert à la fin du délai.</dd></div>
+          <div><dt>Rappels d’échéance (iPhone)</dt><dd>Désactivés par défaut (Réglages › Confidentialité). Ce sont des notifications locales qui indiquent seulement la catégorie de l’élément concerné.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="doc-sec" aria-labelledby="s-apple-net">
+    <h2 id="s-apple-net">Mac et iPhone&nbsp;: connexions réseau</h2>
+    <div class="doc-body net-list">
+      <p><strong>Les connexions de ces applications, et ce qu’elles envoient.</strong> Quand vous ouvrez un site depuis asukey, son adresse est transmise à votre navigateur.</p>
+        <div class="net-item"><h3>Vérification des fuites</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>api.pwnedpasswords.com</strong></dd></div>
+          <div><dt>Envoi</dt><dd>Seulement les 5 premiers caractères d’une empreinte du mot de passe. Le mot de passe ne quitte jamais l’appareil.</dd></div>
+          <div><dt>Activation</dt><dd>Désactivée par défaut (Réglages › Confidentialité).</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Mises à jour (Mac)</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>sierrda-dev.github.io</strong> : lecture de <code>version.json</code> et de sa signature, puis téléchargement du fichier Mac sur GitHub si vous acceptez la mise à jour.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée du coffre. La demande indique la version d’asukey installée, et GitHub voit l’adresse IP.</dd></div>
+          <div><dt>Activation</dt><dd>Au plus une fois par jour au lancement, désactivable (Réglages › Confidentialité), ou quand vous lancez la recherche vous-même.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Logos des sites</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>Chaque site enregistré</strong> dans une fiche : sa page d’accueil, puis l’icône qu’il annonce.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée du coffre : seulement la demande de la page d’accueil et de l’icône, sans cookie (l’adresse IP est vue par le serveur contacté). Les logos sont gardés sur l’appareil.</dd></div>
+          <div><dt>Activation</dt><dd>Activé par défaut. À la création d’un coffre, asukey vous le demande ; si vous passez la question, les logos restent activés. Modifiable dans Réglages › Confidentialité sur Mac et Réglages › Apparence sur iPhone. Sur iPhone, l’extension de remplissage automatique affiche aussi les logos et ne suit pas ce réglage.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Alias e-mail</h3><dl class="net">
+          <div><dt>Destination</dt><dd><strong>SimpleLogin, addy.io, Fastmail</strong>, ou votre serveur auto-hébergé.</dd></div>
+          <div><dt>Envoi</dt><dd>Le nom du site et votre jeton d’API ; rien d’autre du coffre. Sur iPhone, le jeton est gardé dans le trousseau. Sur Mac, il est gardé dans les réglages de l’application.</dd></div>
+          <div><dt>Activation</dt><dd>Seulement si vous choisissez un service (Réglages › Générateur et alias sur Mac, Réglages › Alias e-mail sur iPhone), et seulement quand vous demandez un alias.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Changer le mot de passe sur le site</h3><dl class="net">
+          <div><dt>Destination</dt><dd>Le site de l’identifiant.</dd></div>
+          <div><dt>Envoi</dt><dd>Aucune donnée du coffre. Pour les sites connus d’une liste intégrée à l’application, la page s’ouvre directement. Sinon, asukey demande au site, sans cookie, l’adresse <code>/.well-known/change-password</code> et une adresse de contrôle.</dd></div>
+          <div><dt>Activation</dt><dd>Seulement quand vous demandez à changer le mot de passe sur le site.</dd></div>
+        </dl></div>
+        <div class="net-item"><h3>Synchronisation</h3><dl class="net">
+          <div><dt>Destination</dt><dd>Le service de synchronisation que vous utilisez déjà : un dossier synchronisé sur Mac, ou l’emplacement choisi dans l’app Fichiers sur iPhone.</dd></div>
+          <div><dt>Envoi</dt><dd>Le fichier du coffre, déjà chiffré. C’est ce service qui le transmet ; asukey ne s’y connecte pas lui-même.</dd></div>
+          <div><dt>Activation</dt><dd>Seulement si vous placez le coffre dans un emplacement synchronisé.</dd></div>
+        </dl></div>
+    </div>
+  </section>
   <section class="doc-sec" aria-labelledby="s-share">
     <h2 id="s-share">Partage et urgence</h2>
     <div class="doc-body">
@@ -175,6 +228,6 @@
   <p class="legal">© 2026 sierrda-dev</p>
 </footer>
 
-<script src="assets/site.js?v=7" defer></script>
+<script src="assets/site.js?v=8" defer></script>
 </body>
 </html>
