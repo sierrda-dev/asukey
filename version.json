@@ -18,7 +18,22 @@
     "setup":  "https://github.com/sierrda-dev/asukey/releases/download/v1.0.1/asukey-1.0.1-setup.exe",
     "download":  "https://github.com/sierrda-dev/asukey/releases/latest",
     "minimum":  "",
+    "mac":  "https://github.com/sierrda-dev/asukey/releases/download/v1.0.1/asukey-1.0.1-mac.dmg",
+    "macNotes":  [
+                     "asukey arrive sur Mac : une application native pour macOS 13 ou plus récent, sur Apple Silicon et Intel. Elle ouvre le même fichier .vault que la version Windows, avec le même mot de passe maître.",
+                     "Rien ne se perd en silence : si le fichier du coffre ne peut pas être écrit, asukey te le dit, garde ta modification et réessaie tout seul. Il te prévient aussi avant de quitter.",
+                     "Remplissage dans Safari et les apps : tes mots de passe sont proposés au bon endroit, avec Touch ID ou le mot de passe maître à chaque fois. À activer dans Réglages › Navigateur.",
+                     "Accueil : asukey s’ouvre sur une page qui rassemble tes champs épinglés, tes favoris et ce que tu utilises le plus.",
+                     "Recherche rapide : appelle-la depuis toutes les apps avec ⌥Espace, ou d’un clic sur l’icône d’asukey dans la barre des menus.",
+                     "Spotlight, Raccourcis et Siri : ouvre une fiche, demande à asukey, génère un mot de passe ou verrouille asukey.",
+                     "Coffres et partage : crée des coffres, partage-les avec tes proches et invite-les avec leur code de partage. Le Mac et Windows lisent et modifient les mêmes fichiers partagés.",
+                     "Fiches complètes : identifiants, codes 2FA, clés d’accès, cartes, identités, notes et pièces jointes. Un clic sur une valeur la copie.",
+                     "Sentinelle : tes comptes en ordre, ce qu’il faut changer d’abord, et une vérification facultative des fuites de mots de passe.",
+                     "Tes données : import depuis un navigateur ou un autre gestionnaire, export, sauvegardes automatiques, Mode voyage, kit d’urgence et envoi sécurisé.",
+                     "Interface : menus en liste sous leur bouton, Réglages en couleur, thème clair ou sombre, densité Compact, et une seule colonne dans une fenêtre étroite."
+                 ],
     "sha256":  {
-                   "asukey-1.0.1-setup.exe":  "e37c17c40f4b0e01e583e11ec1d685a2c5fdc0755f52cf1ba790a1333ec614dd"
+                   "asukey-1.0.1-setup.exe":  "e37c17c40f4b0e01e583e11ec1d685a2c5fdc0755f52cf1ba790a1333ec614dd",
+                   "asukey-1.0.1-mac.dmg":  "a1d8866c4fa5473d88a894a79844a2fd297e1ba661ae6b6c0548ae17e2a8b031"
                }
 }

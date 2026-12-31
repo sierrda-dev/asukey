@@ -1,11 +1,12 @@
 # asukey
 
-Gestionnaire de mots de passe **local** pour Windows 11. Tes mots de passe restent sur ton ordinateur, dans un fichier chiffré. Tu n’as pas de compte en ligne à créer.
+Gestionnaire de mots de passe **local** pour Windows 11 et macOS. Tes mots de passe restent sur ton ordinateur, dans un fichier chiffré. Tu n’as pas de compte en ligne à créer.
 
 **Dernière version : 1.0.1** (31 décembre 2026)
 
 - **Installer** : [Microsoft Store](https://apps.microsoft.com/detail/9PNJ014KZP63) (conseillé : mises à jour automatiques)
 
+- **macOS** : [asukey 1.0.1 pour Mac](https://github.com/sierrda-dev/asukey/releases/download/v1.0.1/asukey-1.0.1-mac.dmg) (`.dmg` notarisé, macOS 13 ou plus récent)
 - **Télécharger l’installateur** : [https://sierrda-dev.github.io/asukey](https://sierrda-dev.github.io/asukey) — double-clic sur `asukey-1.0.1-setup.exe`
 - **Déjà installé** (version qui lit l’installateur) : asukey propose les mises à jour tout seul.
 - **asukey 0.4.2 déjà installé hors du Microsoft Store** : cette copie ne pourra plus se mettre à jour toute seule. Télécharge l’installateur ci-dessous et double-clique dessus. Ton coffre est conservé.
@@ -86,6 +87,57 @@ Gestionnaire de mots de passe **local** pour Windows 11. Tes mots de passe reste
 
 
 
+## Nouveautés sur Mac
+
+- **asukey arrive sur Mac** : une application native pour macOS 13 ou plus récent, sur Apple Silicon et Intel. Elle ouvre le même fichier `.vault` que la version Windows, avec le même mot de passe maître.
+  - Range le coffre dans iCloud Drive, OneDrive, Dropbox ou un autre dossier synchronisé : les modifications du PC et du Mac sont fusionnées.
+  - Déverrouillage par mot de passe maître, clé secrète ou Touch ID. Verrouillage automatique et à la mise en veille.
+- **Rien ne se perd en silence** : si le fichier du coffre ne peut pas être écrit, asukey te le dit, garde ta modification et réessaie tout seul. Il te prévient aussi avant de quitter.
+  - Un mot de passe maître ou un kit d’urgence qui n’a pas pu être enregistré ne change rien au coffre.
+  - Dans l’éditeur, une saisie qui n’a pas pu être enregistrée reste ouverte avec la raison.
+  - Déplacer un élément d’un coffre à l’autre, ou arrêter un partage, ne le fait plus disparaître à la synchronisation suivante.
+  - Une sélection déplacée, taguée ou archivée s’enregistre en une seule fois.
+  - Un fichier devenu illisible ou remplacé par un autre coffre n’est pas écrasé : ta modification attend. S’il reste illisible, tu peux le mettre de côté et enregistrer.
+  - Un kit d’urgence créé sur un autre appareil est repris au lieu d’être annulé.
+  - Si le Mode voyage a été activé ou désactivé sur un autre appareil, asukey te demande quel état garder avant d’écrire.
+- **Remplissage dans Safari et les apps** : tes mots de passe sont proposés au bon endroit, avec Touch ID ou le mot de passe maître à chaque fois. À activer dans Réglages › Navigateur.
+  - Clés d’accès (macOS 14 et plus) : connexion et création. Une clé créée dans Safari rejoint le coffre au déverrouillage suivant d’asukey, et attend tant que le coffre n’est pas vraiment enregistré.
+  - Codes 2FA (macOS 15 et plus).
+  - Site trompeur : une alerte si l’adresse imite celle d’un site du coffre, et une confirmation avant de remplir.
+- **Accueil** : asukey s’ouvre sur une page qui rassemble tes champs épinglés, tes favoris et ce que tu utilises le plus.
+  - Épingle un mot de passe, un code 2FA ou un numéro de carte depuis la fiche. Range les champs et les favoris en les faisant glisser.
+  - Chaque section se replie, se masque ou change de place. Pour ouvrir asukey ailleurs : Réglages › Général.
+- **Recherche rapide** : appelle-la depuis toutes les apps avec ⌥Espace, ou d’un clic sur l’icône d’asukey dans la barre des menus.
+  - « code nébula », « ajoute une carte », « un mot de passe solide » : elle propose, Entrée copie. ⌥↩ copie le nom d’utilisateur, ⌃↩ le code 2FA, ⌘↩ ouvre la fiche.
+  - Changer un mot de passe : l’ancien et le nouveau restent au-dessus du site jusqu’à « C’est changé ».
+  - Le raccourci se change ou se retire dans Réglages › Général. Fermer la fenêtre laisse asukey ouverte, ⌘Q la quitte.
+- **Spotlight, Raccourcis et Siri** : ouvre une fiche, demande à asukey, génère un mot de passe ou verrouille asukey.
+  - Réglages › Confidentialité › Mes fiches dans Spotlight et Siri (coupé au départ) : macOS garde alors leur titre et leur site, jamais un identifiant, un mot de passe ni une note.
+- **Coffres et partage** : crée des coffres, partage-les avec tes proches et invite-les avec leur code de partage. Le Mac et Windows lisent et modifient les mêmes fichiers partagés.
+  - Chaque coffre a une pilule de couleur avec sa première lettre, ou une icône à choisir parmi 60, les mêmes que sous Windows et sur iPhone. Clic droit sur le coffre › Icône….
+  - Rôles Éditeur et Lecteur, empreinte de chaque membre à vérifier, arrêt du partage.
+  - Un nouveau coffre partagé n’écrase pas un fichier existant, et arrêter un partage enregistre d’abord ton coffre.
+  - Si un coffre partagé ne peut pas être écrit, asukey te le dit et annule la modification. Ses pièces jointes restent à côté du fichier partagé.
+- **Fiches complètes** : identifiants, codes 2FA, clés d’accès, cartes, identités, notes et pièces jointes. Un clic sur une valeur la copie.
+  - Un problème sur un compte s’affiche en tête de sa fiche, avec ce qu’il faut faire.
+  - Après une copie, un anneau se vide jusqu’à l’effacement du presse-papiers.
+  - 2FA : asukey lit le QR code affiché à l’écran (macOS 14 et plus) ou dans une image copiée.
+  - Dupliquer, archiver, mettre à la corbeille avec « Annuler », et retrouver une version précédente dans l’historique.
+  - La copie temporaire d’une pièce jointe ouverte est effacée au verrouillage et quand tu quittes asukey.
+  - Plusieurs éléments à la fois : déplacer, taguer, mettre en favoris, archiver ou mettre à la corbeille.
+  - Liste triée par titre, date de création, dernière modification ou usage, et filtrée par clé d’accès, 2FA ou mot de passe à changer.
+  - Recherche sans accents ni majuscules, avec les filtres `tag:`, `cat:` et `coffre:`.
+- **Sentinelle** : tes comptes en ordre, ce qu’il faut changer d’abord, et une vérification facultative des fuites de mots de passe.
+  - Changer un mot de passe en trois étapes. Le nouveau est enregistré dans le coffre avant d’être copié, la fiche garde l’ancien jusqu’à ta confirmation, et « Reprendre » retrouve un changement commencé.
+- **Tes données** : import depuis un navigateur ou un autre gestionnaire, export, sauvegardes automatiques, Mode voyage, kit d’urgence et envoi sécurisé.
+  - « Mot de passe oublié ? » rouvre le coffre avec la clé de récupération du kit d’urgence.
+  - Touch ID ou ton mot de passe maître est demandé avant un export en clair, le Mode voyage ou un nouveau kit d’urgence.
+  - Chaque restauration garde une copie du coffre d’avant, sans écraser la précédente.
+  - Les sauvegardes et les archives du Mode voyage sont compatibles avec la version Windows.
+- **Interface** : menus en liste sous leur bouton, Réglages en couleur, thème clair ou sombre, densité Compact, et une seule colonne dans une fenêtre étroite.
+  - Les logos des sites se coupent dans Réglages › Confidentialité.
+  - Réglages › À propos : politique de confidentialité et licence de la liste des pages de changement de mot de passe.
+
 ## Installer sous Windows avec l’installateur
 
 1. Télécharge `asukey-1.0.1-setup.exe` depuis la [page de téléchargement](https://sierrda-dev.github.io/asukey), ou depuis la [dernière version](https://github.com/sierrda-dev/asukey/releases/latest).
@@ -101,6 +153,14 @@ Le plus simple reste le Microsoft Store, quand le bouton est proposé plus haut 
 
 
 
+## Installer sur Mac
+
+1. Télécharge `asukey-1.0.1-mac.dmg` depuis la [page de téléchargement](https://sierrda-dev.github.io/asukey), ou depuis la [dernière version](https://github.com/sierrda-dev/asukey/releases/latest).
+2. Ouvre ce fichier et glisse asukey dans Applications.
+3. Crée ton coffre, ou ouvre celui de ton PC.
+
+Il faut macOS 13 ou plus récent, sur Apple Silicon ou Intel. asukey te propose ensuite chaque nouvelle version.
+
 ## Et sur iPhone ?
 
 La version iPhone est en test et n’est pas encore publiée.
@@ -108,6 +168,8 @@ La version iPhone est en test et n’est pas encore publiée.
 ## Sécurité
 
 Les paquets Windows sont signés par le certificat [asukey.cer](https://sierrda-dev.github.io/asukey/asukey.cer). Un **certificat** est une signature numérique : Windows s’en sert pour vérifier que la mise à jour vient bien du même éditeur. Windows refuse une mise à jour signée par un autre certificat.
+
+La version Mac est signée et notarisée par Apple.
 
 Le site ne reçoit rien de ton coffre. L’application y lit seulement [version.json](https://sierrda-dev.github.io/asukey/version.json), un petit fichier qui indique s’il existe une version plus récente.
 
