@@ -175,6 +175,6 @@ Le site ne reçoit rien de ton coffre. L’application y lit seulement [version.
 
 Politique de confidentialité : [confidentialite.html](confidentialite.html) · Conditions : [CONDITIONS.md](CONDITIONS.md).
 
-Ce dépôt contient le site de téléchargement et des mises à jour. Il est publié par `tools/release.ps1 -Publish`.
+Cette branche (`site`) contient le site de téléchargement et des mises à jour. Il est publié par `tools/release.ps1 -Publish`.
 
 **Code source** (licence GPLv3) : [sierrda-dev/asukey-app](https://github.com/sierrda-dev/asukey-app). Signaler une faille : [politique de sécurité](https://github.com/sierrda-dev/asukey-app/security/policy).
